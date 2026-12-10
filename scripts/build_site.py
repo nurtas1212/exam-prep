@@ -8,6 +8,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import shutil
 import sys
 from pathlib import Path
 from urllib.parse import quote
@@ -193,6 +194,9 @@ def main() -> int:
         theme = load_json(BASE / s["theme"])
         build_subject(s, subjects, theme)
     build_index(subjects)
+    ach_src = BASE / "ach"
+    if ach_src.is_dir():
+        shutil.copytree(ach_src, DIST / "ach", dirs_exist_ok=True)
     return 0
 
 
