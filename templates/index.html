@@ -57,6 +57,14 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
 .level-pill .dot{width:8px;height:8px;border-radius:50%;background:var(--accent); box-shadow:0 0 0 4px rgba(18,105,91,.25)}
 .streak-pill .flame{width:16px;height:16px; display:inline-block}
 .streak-pill b{font-variant-numeric:tabular-nums}
+.ach-tab{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:1px solid rgba(127,127,127,.4);background:rgba(127,127,127,.08);color:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.ach-tab:hover{filter:brightness(1.15)}
+.ach-panel{margin:4px 0 10px}
+.ach-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin:12px 0 4px}
+.ach-card{display:flex;align-items:center;gap:8px;padding:10px 12px;border-radius:12px;border:1px solid rgba(127,127,127,.35);background:rgba(127,127,127,.08);font-size:13px;font-weight:600}
+.ach-card svg{width:20px;height:20px;flex:0 0 auto}
+.ach-card.locked{opacity:.45;filter:grayscale(.7)}
+.ach-card .ach-state{margin-left:auto;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;opacity:.75}
 .achievements{display:flex; gap:8px}
 .ach-chip{
   display:inline-flex; align-items:center; gap:7px; border-radius:999px;
@@ -176,9 +184,14 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
     <div class="header-meta">
       <div class="level-pill"><span class="dot" aria-hidden="true"></span>Уровень <b id="headerLevel">1</b></div>
       <div class="streak-pill"><span class="flame" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50 6 C38 6 28 26 28 46 c0 24 22 54 22 54 s22-30 22-54 c0-20-12-40-22-46" fill="var(--accent)"></svg></span><b id="headerStreak">0</b><span style="opacity:.75; font-size:11px; margin-left:2px">дн.</span></div>
-      <div class="achievements" id="headerAchievements" aria-label="Достижения"></div>
+      <button type="button" class="ach-tab" id="achTabBtn" aria-expanded="false" aria-controls="achPanel">Achievements</button>
     </div>
   </header>
+
+  <section class="ach-panel" id="achPanel" hidden aria-label="Achievements">
+    <p class="eyebrow">Achievements</p>
+    <div class="ach-grid" id="achGrid"></div>
+  </section>
 
   <div class="days" id="days"></div>
 
@@ -257,18 +270,18 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
   }
 
   const ACHIEVEMENTS = [
-    { id: 'first_correct', title: 'Первый дұрыс', icon: '<svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 2.5 L7 7 L10.5 10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>' },
-    { id: 'streak_5', title: 'Серия 5', icon: '<svg viewBox="0 0 14 14"><path d="M2 12 L6 8 L8 11 L12 4 L10 2 L4 10 Z" fill="currentColor"/></svg>' },
-    { id: 'streak_10', title: 'Серия 10', icon: '<svg viewBox="0 0 14 14"><path d="M2 12 L6 8 L8 11 L12 4 L10 2 L4 10 Z" fill="currentColor"/><path d="M7 2 L7 12" stroke="rgba(0,0,0,.35)" stroke-width="1"/></svg>' },
-    { id: 'correct_20', title: '20 дұрыс', icon: '<svg viewBox="0 0 14 14"><rect x="2" y="2" width="10" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5 8 L7 10 L9 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' },
-    { id: 'exam_passed', title: 'Емтихан өткізің', icon: '<svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 3 L7 7 L10 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' },
+    { id: 'first_correct', title: 'First correct answer', icon: '<svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 2.5 L7 7 L10.5 10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>' },
+    { id: 'streak_5', title: '5 streak', icon: '<svg viewBox="0 0 14 14"><path d="M2 12 L6 8 L8 11 L12 4 L10 2 L4 10 Z" fill="currentColor"/></svg>' },
+    { id: 'streak_10', title: '10 streak', icon: '<svg viewBox="0 0 14 14"><path d="M2 12 L6 8 L8 11 L12 4 L10 2 L4 10 Z" fill="currentColor"/><path d="M7 2 L7 12" stroke="rgba(0,0,0,.35)" stroke-width="1"/></svg>' },
+    { id: 'correct_20', title: '20 correct', icon: '<svg viewBox="0 0 14 14"><rect x="2" y="2" width="10" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5 8 L7 10 L9 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' },
+    { id: 'exam_passed', title: 'Exam passed', icon: '<svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 3 L7 7 L10 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' },
     { id: 'correct_100', title: '100 XP', icon: '<svg viewBox="0 0 14 14"><path d="M7 1.5 L8.9 5.2 L13 5.6 L10 8.4 L10.8 12.5 L7 10.4 L3.2 12.5 L4 8.4 L1 5.6 L5.1 5.2 Z" fill="currentColor"/></svg>' },
-    { id: 'streak_20', title: 'Серия 20', icon: '<svg viewBox="0 0 14 14"><path d="M7 1 C8 4 11 5 11 8.5 A4 4 0 1 1 3 8.5 C3 5.5 5.5 4 7 1 Z" fill="currentColor"/></svg>' },
-    { id: 'exam_90', title: 'Емтихан 90%+', icon: '<svg viewBox="0 0 14 14"><path d="M7 2 L9 5.5 L13 6 L9.8 8.8 L10.7 12.8 L7 10.8 L3.3 12.8 L4.2 8.8 L1 6 L5 5.5 Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>' },
-    { id: 'exam_perfect', title: 'Емтихан 100%', icon: '<svg viewBox="0 0 14 14"><path d="M7 1.5 L12 5.5 L7 12.5 L2 5.5 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M2 5.5 L12 5.5 M7 1.5 L5 5.5 L7 12.5 L9 5.5 Z" fill="none" stroke="currentColor" stroke-width="1"/></svg>' },
-    { id: 'first_exam', title: 'Бірінші емтихан', icon: '<svg viewBox="0 0 14 14"><rect x="3" y="1.5" width="8" height="11" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5.5 5.5 L8.5 5.5 M5.5 8 L8.5 8 M5.5 10.5 L7.5 10.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>' },
-    { id: 'day_streak_7', title: '7 күн қатарынан', icon: '<svg viewBox="0 0 14 14"><rect x="2" y="2.5" width="10" height="10" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2 5.5 L12 5.5 M5 1.5 L5 4 M9 1.5 L9 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="5" cy="8.5" r="1" fill="currentColor"/><circle cx="9" cy="8.5" r="1" fill="currentColor"/></svg>' },
-    { id: 'all_subjects', title: 'Барлық 6 пән', icon: '<svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M1.5 7 L12.5 7 M7 1.5 C9 4 9 10 7 12.5 C5 10 5 4 7 1.5 Z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>' }
+    { id: 'streak_20', title: '20 streak', icon: '<svg viewBox="0 0 14 14"><path d="M7 1 C8 4 11 5 11 8.5 A4 4 0 1 1 3 8.5 C3 5.5 5.5 4 7 1 Z" fill="currentColor"/></svg>' },
+    { id: 'exam_90', title: 'Exam 90%+', icon: '<svg viewBox="0 0 14 14"><path d="M7 2 L9 5.5 L13 6 L9.8 8.8 L10.7 12.8 L7 10.8 L3.3 12.8 L4.2 8.8 L1 6 L5 5.5 Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>' },
+    { id: 'exam_perfect', title: 'Perfect exam', icon: '<svg viewBox="0 0 14 14"><path d="M7 1.5 L12 5.5 L7 12.5 L2 5.5 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M2 5.5 L12 5.5 M7 1.5 L5 5.5 L7 12.5 L9 5.5 Z" fill="none" stroke="currentColor" stroke-width="1"/></svg>' },
+    { id: 'first_exam', title: 'First exam', icon: '<svg viewBox="0 0 14 14"><rect x="3" y="1.5" width="8" height="11" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5.5 5.5 L8.5 5.5 M5.5 8 L8.5 8 M5.5 10.5 L7.5 10.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>' },
+    { id: 'day_streak_7', title: '7-day streak', icon: '<svg viewBox="0 0 14 14"><rect x="2" y="2.5" width="10" height="10" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2 5.5 L12 5.5 M5 1.5 L5 4 M9 1.5 L9 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="5" cy="8.5" r="1" fill="currentColor"/><circle cx="9" cy="8.5" r="1" fill="currentColor"/></svg>' },
+    { id: 'all_subjects', title: 'All 6 subjects', icon: '<svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M1.5 7 L12.5 7 M7 1.5 C9 4 9 10 7 12.5 C5 10 5 4 7 1.5 Z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>' }
   ];
 
   function levelFor(xp) {
@@ -565,12 +578,23 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
     const streakEl = $('#headerStreak');
     if (levelEl) levelEl.textContent = agg.level;
     if (streakEl) streakEl.textContent = agg.streak;
-    const box = $('#headerAchievements');
-    if (!box) return;
-    box.innerHTML = ACHIEVEMENTS.map(a => {
-      const on = agg.unlocked.has(a.id);
-      return `<span class="ach-chip ${on ? 'unlocked' : 'locked'}" aria-label="${esc(a.title)} ${on ? 'открыто' : 'заблокировано'}" title="${esc(a.title)}">${a.icon}<span>${esc(a.title)}</span></span>`;
-    }).join('');
+    const grid = $('#achGrid');
+    if (grid) {
+      grid.innerHTML = ACHIEVEMENTS.map(a => {
+        const on = agg.unlocked.has(a.id);
+        return `<div class="ach-card ${on ? 'unlocked' : 'locked'}">${a.icon}<span>${esc(a.title)}</span><span class="ach-state">${on ? 'Open' : 'Locked'}</span></div>`;
+      }).join('');
+    }
+    const tabBtn = $('#achTabBtn');
+    const panel = $('#achPanel');
+    if (tabBtn && panel && !tabBtn.dataset.bound) {
+      tabBtn.dataset.bound = '1';
+      tabBtn.addEventListener('click', () => {
+        const open = panel.hidden;
+        panel.hidden = !open;
+        tabBtn.setAttribute('aria-expanded', String(open));
+      });
+    }
   }
 
   function daysUntil(dateStr) {

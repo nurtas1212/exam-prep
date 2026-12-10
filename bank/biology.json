@@ -1,3248 +1,1140 @@
 {
-  "meta": {
-    "title": "Биология · БТС-Чалышма",
-    "subtitle": "БТС-Чалышма · Биология",
-    "storageKey": "kzprep.biology.v1",
-    "filePrefix": "kzprep-biology",
-    "examCount": 20,
-    "practiceCount": 20,
-    "minutes": 36,
-    "planTitle": "20 вопросов · 36 минут",
-    "planBadge": "BTS",
-    "planNote": "Материалы ещё не загружены. Пришли архив BTS — вопросы появятся здесь.",
-    "headline": "Biology.\n20 вопросов · 36 минут.",
-    "intro": "Готовимся к экзамену 14 декабря. Материалы ещё не загружены: пришли учебник или архив BTS с ключами.",
-    "eyebrow": "9 класс · BTS"
+ "meta": {
+  "title": "Биология · БТС-Чалышма",
+  "subtitle": "БТС-Чалышма · Биология",
+  "storageKey": "kzprep.biology.v1",
+  "filePrefix": "kzprep-biology",
+  "examCount": 20,
+  "practiceCount": 20,
+  "minutes": 36,
+  "planTitle": "20 вопросов · 36 минут",
+  "planBadge": "BTS",
+  "planNote": "Материалы ещё не загружены. Пришли архив BTS — вопросы появятся здесь.",
+  "headline": "Biology.\n20 вопросов · 36 минут.",
+  "intro": "Готовимся к экзамену 14 декабря. Материалы ещё не загружены: пришли учебник или архив BTS с ключами.",
+  "eyebrow": "9 класс · BTS"
+ },
+ "questions": [
+  {
+   "id": "bts2-bio-001",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§6.2",
+   "topic": "§6.2",
+   "difficulty": 2,
+   "stem": "Which one of these compounds is a product of aerobic cellular respiration?",
+   "options": [
+    "glucose",
+    "water",
+    "oxygen",
+    "table salt",
+    "lactic acid"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q24",
+    "key": "xlsx"
+   }
   },
-  "questions": [
-    {
-      "id": "bts2-bio-001",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§6.2",
-      "topic": "§6.2",
-      "difficulty": 2,
-      "stem": "Which one of these compounds is a product of aerobic cellular respiration?",
-      "options": [
-        "glucose",
-        "water",
-        "oxygen",
-        "table salt",
-        "lactic acid"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2093 Q24",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-002",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§6.2",
-      "topic": "§6.2",
-      "difficulty": 2,
-      "stem": "Three processes are shown here: I. Aerobic respiration II. Lactic acid fermentation III. Alcoholic fermentation Which one(s) of these processes occur(s) in cytoplasm only?",
-      "options": [
-        "only I",
-        "I and II",
-        "I and III",
-        "II and III",
-        "only III"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2093 Q25",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-003",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§6.2",
-      "topic": "§6.2",
-      "difficulty": 2,
-      "stem": "During intense physical exercise muscles switch from aerobic cellular respiration to the …",
-      "options": [
-        "photosynthesis",
-        "alcoholic fermentation",
-        "anabolism",
-        "lactic acid fermentation",
-        "glycogen synthesis"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2093 Q26",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-004",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§6.2",
-      "topic": "§6.2",
-      "difficulty": 2,
-      "stem": "During intense physical exercises muscles cannot continue aerobic respiration. Explain why?",
-      "options": [
-        "muscles work so hard, that incoming oxygen is not enough for aerobic respiration",
-        "aerobic respiration produces a lot of lactic acid, which is toxic for muscle cells",
-        "during intense physical exercises muscles don't need energy",
-        "aerobic respiration produces a lot of methane, which is toxic for muscle cells",
-        "aerobic respiration produces a lot of ethanol, which is toxic for muscle cells"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2093 Q27",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-005",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.1",
-      "topic": "§7.1",
-      "difficulty": 2,
-      "stem": "Nephrons are microscopic structures. They filter our blood and regulate water balance. Where nephrons are located?",
-      "options": [
-        "in stomach",
-        "in liver",
-        "in large intestine",
-        "in small intestine",
-        "in kidneys"
-      ],
-      "answers": [
-        4
-      ],
-      "explanation": "Correct answer: E.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2093 Q28",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-006",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.4",
-      "topic": "§7.4",
-      "difficulty": 2,
-      "stem": "In nephrons urine is formed in three stages: filtration, reabsorption and secretion. During filtration, relatively small molecules move from blood to the Bowman’s capsule. Which one of these will not move to the Bowman’s capsule from the blood?",
-      "options": [
-        "water",
-        "proteins",
-        "minerals",
-        "urea",
-        "glucose"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2093 Q29",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-007",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.2",
-      "topic": "§7.2",
-      "difficulty": 2,
-      "stem": "Which one of these is harmless to your kidneys? (it does not harm your kidneys)",
-      "options": [
-        "eating watermelon",
-        "using medications",
-        "eating salty food",
-        "bacteria of tooth decay",
-        "color dyes in fizzy drinks"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2093 Q30",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-008",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.4",
-      "topic": "§7.4",
-      "difficulty": 2,
-      "stem": "In a cold environment your organism reduces the amount of blood in your arms and legs, so that more blood stays in the body core. This leads to ...",
-      "options": [
-        "increased blood pressure.",
-        "kidney infections.",
-        "production of ammonia.",
-        "increase of the Na concentration in the blood.",
-        "increase in sweating."
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2093 Q31",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-009",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.3",
-      "topic": "§7.3",
-      "difficulty": 2,
-      "stem": "When someone eats food with an excess (more than normal) amount of minerals, it can lead to the",
-      "options": [
-        "pyelonephritis",
-        "cystitis",
-        "enuresis",
-        "kidney stones",
-        "diabetes insipidus"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2093 Q32",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-010",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.3",
-      "topic": "§7.3",
-      "difficulty": 2,
-      "stem": "Sometimes our kidneys get bacterial infections. How do these bacteria reach the kidneys?",
-      "options": [
-        "through the food",
-        "through the blood",
-        "they come from small intestine",
-        "they come from skin",
-        "they come from urethra and urinary bladder"
-      ],
-      "answers": [
-        4
-      ],
-      "explanation": "Correct answer: E.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2093 Q33",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-011",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.4",
-      "topic": "§7.4",
-      "difficulty": 2,
-      "stem": "Some organisms, like insects and reptiles, live in dry conditions. They need to keep water in the body. Which compound do they use as nitrogenous wastes?",
-      "options": [
-        "ammonia, which has high toxicity and high water solubility",
-        "urea, which has moderate toxicity and moderate water solubility",
-        "uric acid, which has low toxicity and low water solubility",
-        "amino acids, they have different toxicity and water solubility",
-        "proteins, which have low toxicity and high water solubility"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2093 Q34",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-012",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.4",
-      "topic": "§7.4",
-      "difficulty": 2,
-      "stem": "Nitrogenous waste products are produced by breakdown of N-containing macromolecules. These macromolecules are …",
-      "options": [
-        "carbohydrates",
-        "lipids",
-        "proteins and lipids",
-        "nucleic acids and carbohydrates",
-        "proteins and nucleic acids"
-      ],
-      "answers": [
-        4
-      ],
-      "explanation": "Correct answer: E.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2093 Q35",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-013",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§8.3",
-      "topic": "§8.3",
-      "difficulty": 2,
-      "stem": "The difference in charges between inside and outside of the membrane is called ...",
-      "options": [
-        "plasma membrane",
-        "membrane potential",
-        "repolarization",
-        "action potential",
-        "lipid bilayer"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2093 Q36",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-014",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§8.3",
-      "topic": "§8.3",
-      "difficulty": 2,
-      "stem": "What do electric ray and electric eel use to catch their prey?",
-      "options": [
-        "electroreceptors",
-        "fins",
-        "electricity",
-        "jaws",
-        "sting"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2093 Q37",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-015",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§8.3",
-      "topic": "§8.3",
-      "difficulty": 2,
-      "stem": "In which organ action-potential starts at the Sino-Atrial Node, and then spreads throughout the whole organ?",
-      "options": [
-        "brain",
-        "liver",
-        "skeletal muscles",
-        "heart",
-        "eyes"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2093 Q38",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-016",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§8.4",
-      "topic": "§8.4",
-      "difficulty": 2,
-      "stem": "Which one of these statements is FALSE about humoral regulation?",
-      "options": [
-        "regulation by hormones is an example",
-        "mostly, this regulation have a widespread effect on different tissues",
-        "responses take long periods of time",
-        "signals are transported by blood",
-        "signals travel very fast"
-      ],
-      "answers": [
-        4
-      ],
-      "explanation": "Correct answer: E.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2093 Q39",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-017",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§8.4",
-      "topic": "§8.4",
-      "difficulty": 2,
-      "stem": "Epinephrine is a hormone that is produced in response to stress. What does epinephrine do?",
-      "options": [
-        "it lowers blood glucose level",
-        "it lowers blood calcium level",
-        "it stimulates your bones to elongate, making us taller",
-        "it speeds up the heart rate",
-        "it makes you sleepy"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2093 Q40",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-018",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§5.3",
-      "topic": "§5.3",
-      "difficulty": 2,
-      "stem": "Phloem is the part of the plant body that transports organic compounds from one plant organ to another. What human system performs the same function?",
-      "options": [
-        "Nervous system",
-        "Circulatory system",
-        "Skeleton",
-        "Excretory system"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2091 Q21",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-019",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§5.3",
-      "topic": "§5.3",
-      "difficulty": 2,
-      "stem": "Phloem is the part of a plant that transports organic compounds from one plant organ to another. Which answer shows the correct direction of this transport?",
-      "options": [
-        "from fruits to roots",
-        "from flowers to roots",
-        "from soil to roots",
-        "from leaves to roots and fruits"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2091 Q22",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-020",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§6.1",
-      "topic": "§6.1",
-      "difficulty": 2,
-      "stem": "Unlike most other cells, the mature erythrocyte (red blood cell) does not contain a nucleus or mitochondria but still uses the energy of glucose. This allows erythrocytes to carry more hemoglobin, and therefore oxygen, through the bloodstream. Which statement is TRUE about the cellular respiration in erythrocyte?",
-      "options": [
-        "Possible byproducts of the reaction are carbon dioxide and water",
-        "Glucose is broken down in the cytoplasm without the use of oxygen",
-        "Aerobic cellular respiration occurs in red blood cells",
-        "As erythrocytes transport lots of oxygen molecules in the bloodstream, they produce lots of energy"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2091 Q23",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-021",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§6.2",
-      "topic": "§6.2",
-      "difficulty": 2,
-      "stem": "Which compound is an energy source in the processes of aerobic cellular respiration, lactic acid fermentation, and alcoholic fermentation?",
-      "options": [
-        "Water (H2O)",
-        "Carbon dioxide (CO2)",
-        "Glucose (C6H12O6)",
-        "Ethanol (C2H5OH)"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2091 Q24",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-022",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§6.2",
-      "topic": "§6.2",
-      "difficulty": 2,
-      "stem": "Muscle fatigue occurs due to the accumulation of _____ in muscles.",
-      "options": [
-        "Lactic acid",
-        "Ethyl alcohol",
-        "Carbon dioxide",
-        "Oxygen"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2091 Q25",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-023",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§6.2",
-      "topic": "§6.2",
-      "difficulty": 2,
-      "stem": "All human cells make",
-      "options": [
-        "aerobic respiration",
-        "lactic acid fermentation",
-        "alcohol fermentation",
-        "anaerobic fermentation"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2091 Q26",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-024",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§6.1",
-      "topic": "§6.1",
-      "difficulty": 2,
-      "stem": "In human tissues, where are organic molecules for aerobic and anaerobic respiration mostly taken from?",
-      "options": [
-        "from the air we breath",
-        "from the food we eat",
-        "from parasitic organisms that live in human body",
-        "these organic molecules were produced in our cells by using the energy of sunlight"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2091 Q27",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-025",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.1",
-      "topic": "§7.1",
-      "difficulty": 2,
-      "stem": "What is the correct order of urine formation by the nephron?",
-      "options": [
-        "Secretion, reabsorption, filtration",
-        "Reabsorption, secretion, filtration",
-        "Filtration, reabsorption, secretion",
-        "Secretion, filtration, reabsorption"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2091 Q29",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-026",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.1",
-      "topic": "§7.1",
-      "difficulty": 2,
-      "stem": "Which organ / structure is NOT involved in the excretion of urine?",
-      "options": [
-        "Stomach",
-        "Kidney",
-        "Ureter",
-        "Urinary bladder"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2091 Q30",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-027",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.2",
-      "topic": "§7.2",
-      "difficulty": 2,
-      "stem": "Which one of the following factors will affect your kidney function positively?",
-      "options": [
-        "Drinking alcohol",
-        "Overuse of medicines",
-        "Urinary infections",
-        "Regular physical exercise"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2091 Q31",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-028",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.3",
-      "topic": "§7.3",
-      "difficulty": 2,
-      "stem": "If someone gets inflammation of the urethra and urinary bladder, they are experiencing:",
-      "options": [
-        "Cystitis",
-        "Pyelonephritis",
-        "Enuresis",
-        "Kidney stones"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2091 Q32",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-029",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.2",
-      "topic": "§7.2",
-      "difficulty": 2,
-      "stem": "Zhandos did some research to make his own list of 5 Golden Rules on kidney health, but one of them seems to be doubtful. Which of the rules is inaccurate/incorrect to avoid kidney problems?",
-      "options": [
-        "Regular drinking of filtered water",
-        "Maintain a healthy diet",
-        "Losing excess weight and regular exercising",
-        "Regular drinking of fizzy drinks"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2091 Q33",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-030",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.4",
-      "topic": "§7.4",
-      "difficulty": 2,
-      "stem": "Mammals (including humans) get rid of nitrogenous waste in the form of ________.",
-      "options": [
-        "Urea",
-        "Ammonia",
-        "Uric acid",
-        "Tears"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2091 Q34",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-031",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.4",
-      "topic": "§7.4",
-      "difficulty": 2,
-      "stem": "What are the nitrogen-containing compounds we eat every day in our diet?",
-      "options": [
-        "Lipids and Steroids",
-        "Salt and sugar",
-        "Proteins and nucleic acids",
-        "Carbohydrates"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2091 Q35",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-032",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.3",
-      "topic": "§7.3",
-      "difficulty": 2,
-      "stem": "Sometimes bacteria can enter our urethra and cause inflammation in our excretory system. Which of these best protects us from this kind of bacterial infection?",
-      "options": [
-        "spend more time at the computer",
-        "take antiviral drugs",
-        "drink very little water",
-        "keeping the urethra clean"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2091 Q36",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-033",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§8.1",
-      "topic": "§8.1",
-      "difficulty": 2,
-      "stem": "What name is given to a non-neuronal cell that supports and protects neurons?",
-      "options": [
-        "Sensory neurons",
-        "Glial cells",
-        "Muscle cells",
-        "Erythrocytes"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2091 Q38",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-034",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§8.1",
-      "topic": "§8.1",
-      "difficulty": 2,
-      "stem": "Where does the sensory neuron receive signals from?",
-      "options": [
-        "sensory organs",
-        "interneuron",
-        "motor neuron",
-        "muscles"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2091 Q39",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-035",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.4",
-      "topic": "§7.4",
-      "difficulty": 2,
-      "stem": "Animals that live in dry conditions excrete water-insoluble uric acid as a nitrogenous waste. Which one of these animals excrete uric acid?",
-      "options": [
-        "fish",
-        "snake",
-        "shark",
-        "frog"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2091 Q40",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-036",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§5.1",
-      "topic": "§5.1",
-      "difficulty": 2,
-      "stem": "Active transport is different from passive transport because:",
-      "options": [
-        "It does not require ATP to move different molecules",
-        "It happens through the selectively permeable cell membrane",
-        "It is used to move small molecules through the cell membrane",
-        "It uses energy to move molecules from low to high concentration"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2091kz Q21",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-bio-037",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§5.2",
-      "topic": "§5.2",
-      "difficulty": 2,
-      "stem": "What would you observe if you placed a plastic bag around a leaf on a plant?",
-      "options": [
-        "The plant would wilt (weaken) and turn brown",
-        "The leaf would turn yellow due to lack of sunlight",
-        "Water vapor would collect inside the bag",
-        "Insects would be attracted to the bag"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2091kz Q24",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-bio-038",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§5.2",
-      "topic": "§5.2",
-      "difficulty": 2,
-      "stem": "Analyze the relationship between light availability and transpiration rate. How does light affect stomatal behavior?",
-      "options": [
-        "Light closes stomata and stops transpiration",
-        "Light increases stomatal opening, increasing transpiration",
-        "Light decreases stomatal opening, reducing transpiration",
-        "Light has no effect on stomata and does not affect transpiration"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2091kz Q25",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-bio-039",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§6.1",
-      "topic": "§6.1",
-      "difficulty": 2,
-      "stem": "Which process produces 18-19 times more energy than others?",
-      "options": [
-        "Aerobic respiration",
-        "Alcoholic fermentation",
-        "Anaerobic respiration",
-        "Lactic acid fermentation"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2091kz Q26",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-bio-040",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§6.2",
-      "topic": "§6.2",
-      "difficulty": 2,
-      "stem": "Which process is represented by a given formula? C6H12O6 → 2C3H6O3 + energy",
-      "options": [
-        "Aerobic respiration",
-        "Alcoholic fermentation",
-        "Lactic acid fermentation",
-        "Chemosynthesis"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2091kz Q27",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-bio-041",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§6.2",
-      "topic": "§6.2",
-      "difficulty": 2,
-      "stem": "Analyze the following scenario: A yeast culture is kept in a sealed container with limited oxygen supply. Predict the primary metabolic pathway and justify your answer based on the end products.",
-      "options": [
-        "Aerobic respiration with CO2 and water as end products",
-        "Alcoholic fermentation with ethanol and CO2 as end products",
-        "Lactic acid fermentation with lactic acid as the end product",
-        "Anaerobic respiration with no end products"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2091kz Q28",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-bio-042",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.1",
-      "topic": "§7.1",
-      "difficulty": 2,
-      "stem": "How does the structure of the glomerulus facilitate its function in filtration?",
-      "options": [
-        "It has thick walls to prevent fluid movement.",
-        "It has a large surface area and thin walls.",
-        "It is surrounded by smooth muscle.",
-        "It secretes hormones to control filtration."
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2091kz Q30",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-bio-043",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.3",
-      "topic": "§7.3",
-      "difficulty": 2,
-      "stem": "What would be a likely consequence of long- term untreated tonsillitis (inflammation of tonsils) on the kidneys?",
-      "options": [
-        "It causes faster kidney filtering",
-        "It causes infection in kidney",
-        "It causes kidney stones",
-        "It causes urine to be more acidic"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2091kz Q32",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-bio-044",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.3",
-      "topic": "§7.3",
-      "difficulty": 2,
-      "stem": "What is enuresis commonly known as?",
-      "options": [
-        "Bedwetting",
-        "Bladder inflammation",
-        "Kidney infection",
-        "Urinary stones"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2091kz Q33",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-bio-045",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§7.2",
-      "topic": "§7.2",
-      "difficulty": 2,
-      "stem": "Assess which lifestyle change is most effective in preventing kidney stones.",
-      "options": [
-        "Avoiding green and red vegetables",
-        "Drinking water and balanced diet",
-        "Increasing salt in the diet",
-        "Reducing water intake"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2091kz Q34",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-bio-046",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "§8.3",
-      "topic": "§8.3",
-      "difficulty": 2,
-      "stem": "What is membrane potential?",
-      "options": [
-        "The positive charge that myelinated or unmyelinated neuron has inside of the cell",
-        "The difference in charges between inside and outside of the neuron",
-        "The signal transmitted through the neuron",
-        "The resting state of a cell"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2091kz Q39",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-bio-047",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What does the nitrifying bacteria do?",
-      "options": [
-        "They convert nitrate ions into nitrogen gas",
-        "They convert nitrogen gas into ammonium ions",
-        "They convert ammonium ions into nitrate ions",
-        "They convert nitrogen gas into nitrate ions",
-        "They convert nitrate ions into ammonium ions"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1093 Q21",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-048",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Show the order of air pollution by using keywords. I - Emission of SO2 into the atmosphere II - Air pollution III - Coal burning IV - Acid rain",
-      "options": [
-        "I - IV - II - III",
-        "III - I - IV - II",
-        "IV - II - I - III",
-        "II - IV - III - I",
-        "I - II - III – IV"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1093 Q23",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-049",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "The soil erosion leads to?",
-      "options": [
-        "Deforestation",
-        "Air pollution",
-        "Desertification",
-        "Wood pollution",
-        "Oil spill"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1093 Q24",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-050",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What do we use insecticides for?",
-      "options": [
-        "to kill parasitic plants",
-        "to kill crop-giving plants",
-        "to kill plant-eating insects",
-        "to kill weed",
-        "to kill birds"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1093 Q25",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-051",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Read the text below. Which of the following conclusions is the correct one? “Pesticides are used to protect crops. They can also be used to reduce the number of harmful insects. But at the same time, they have a negative impact on the environment. Overuse of pesticides can lead to the destruction of biodiversity in ecosystems.”",
-      "options": [
-        "Farmers must use a lot more pesticides",
-        "We need to get rid of pesticides",
-        "Use pesticides in a small amount",
-        "New types of pesticides are needed",
-        "None all of the above"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1093 Q26",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-052",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What can harm humans and plants if there is no ozone layer?",
-      "options": [
-        "Ultraviolet rays",
-        "Water evaporation",
-        "Light of the moon",
-        "Oxygen",
-        "Carbon dioxide"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1093 Q27",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-053",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Which enzyme is present in the stomach?",
-      "options": [
-        "Trypsin",
-        "Pepsin",
-        "Maltase",
-        "Peptidase",
-        "Lipase"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1093 Q28",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-054",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "You ate a meal, which contains proteins, water, starch, salt and lipids. Which one of them will be the first chemically digested among them?",
-      "options": [
-        "water",
-        "salt",
-        "lipids",
-        "proteins",
-        "starch"
-      ],
-      "answers": [
-        4
-      ],
-      "explanation": "Correct answer: E",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1093 Q29",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-055",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "When organisms in a population have access to unlimited resources, there are no predators, competitors or parasites and all other conditions are ideal, the population will have …",
-      "options": [
-        "carrying capacity",
-        "experimental growth",
-        "exponential growth",
-        "sigmoid growth",
-        "carrying out"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1093 Q30",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-056",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "If the disease, which destroys barley plants, will spread over an ecosystem, what would happen to the barley eating bird population?",
-      "options": [
-        "The bird population would stay the same",
-        "The bird population would infinitely increase",
-        "The bird population would decrease",
-        "The bird population will immediately disappear",
-        "None of the above"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1093 Q31",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-057",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "The accumulation of which gases is heating our atmosphere? I - CO2 II - O2 III - CH4 IV - N2",
-      "options": [
-        "IV, I, III",
-        "II and IV",
-        "I, III",
-        "Only III",
-        "All of the above"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1093 Q32",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-058",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Mostly, only 10% of energy is transferred from one level to another in a food chain. If grass has accumulated 60000 kJ of energy, how much energy will reach owl?",
-      "options": [
-        "600 kJ",
-        "100 kJ",
-        "60 kJ",
-        "8 kJ",
-        "6 kJ"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1093 Q33",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-059",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "A tiger's scientific name is Panthera tigris. Which genus does it belong to?",
-      "options": [
-        "Panthera",
-        "Tigris",
-        "Felidae",
-        "Tiger",
-        "Felis"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1093 Q34",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-060",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "If two organisms are in the same phylum, they must also be in the same …",
-      "options": [
-        "class",
-        "species",
-        "family",
-        "kingdom",
-        "order"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1093 Q35",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-061",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Which organelle produces energy in the form of ATP?",
-      "options": [
-        "vacuole",
-        "ribosome",
-        "lysosome",
-        "Golgi body",
-        "mitochondria"
-      ],
-      "answers": [
-        4
-      ],
-      "explanation": "Correct answer: E",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1093 Q36",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-062",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Smooth endoplasmic reticulum (ER) does not have any ribosomes, while rough ER has. That’s why smooth ER cannot …",
-      "options": [
-        "transport materials",
-        "detoxify drugs",
-        "synthesize lipids",
-        "synthesize proteins",
-        "produce energy"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1093 Q37",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-063",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Which one of these increases the size of the population?",
-      "options": [
-        "Predators",
-        "Parasites",
-        "Death rate",
-        "Emigration",
-        "Immigration"
-      ],
-      "answers": [
-        4
-      ],
-      "explanation": "Correct answer: E",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1093 Q40",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-064",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "If two organisms are in the same class, they must also be in the same …",
-      "options": [
-        "phylum",
-        "species",
-        "family",
-        "genus",
-        "order"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1094 Q23",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-065",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "In general, only 10% of energy is transferred from one level of a food chain to the next level. If a grass accumulated 6000 kJ of the energy, how much energy will reach the owl?",
-      "options": [
-        "600 kJ",
-        "100 kJ",
-        "60 kJ",
-        "8 kJ",
-        "6 kJ"
-      ],
-      "answers": [
-        4
-      ],
-      "explanation": "Correct answer: E",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1094 Q24",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-066",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "If you eat a meal, which contains proteins, water, starch, salt and lipids. Which one of them will be the first chemically digested among them?",
-      "options": [
-        "water",
-        "salt",
-        "lipids",
-        "starch",
-        "proteins"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2021 1094 Q25",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-067",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "How large is the actual cell (in micrometers)",
-      "options": [
-        "23 μm",
-        "10 μm",
-        "13 μm",
-        "100 μm"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2022 1091 Q21",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-068",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Binomial nomenclature was proposed for the first time by Swedish scientist Carlus Linnaeus in ...",
-      "options": [
-        "634",
-        "2003",
-        "1915",
-        "1753"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2022 1091 Q22",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-069",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "There are five species with their latin names: Wolf – Canis lupus Dolphin – Tursiops truncatus Cow – Bos taurus Dog – Canis lupus familiaris Lion – Panthera leo Which animals are close relatives to one another?",
-      "options": [
-        "Cow, dolphin",
-        "Lion, dolphin.",
-        "Wolf, lion",
-        "Dog, wolf"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2022 1091 Q23",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-070",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Organisms of species A were introduced into a new place. Firstly, their number was increased, and then it became stable. What is the carrying capacity for the species A in this environment?",
-      "options": [
-        "150 organisms",
-        "200 organisms",
-        "250 organisms",
-        "300 organisms"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2022 1091 Q24",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-071",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Which organelle of the cell is surrounded by a double membrane?",
-      "options": [
-        "Endoplasmic reticulum",
-        "Centrosome",
-        "Lysosome",
-        "Mitochondria"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2022 1091 Q26",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-072",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What is the product of photosynthesis?",
-      "options": [
-        "Sunlight",
-        "Water",
-        "Carbon dioxide",
-        "Organic compounds"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2022 1091 Q27",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-073",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Nitrogen is a very important element; it is part of proteins and nucleic acids. Where do we get nitrogen from?",
-      "options": [
-        "food",
-        "air",
-        "soil",
-        "blue-green algae"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2022 1091 Q28",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-074",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Which of these is most likely to lead to the extinction of the entire food chain?",
-      "options": [
-        "human extinction",
-        "building parks",
-        "death of pollinating insects",
-        "reducing the use of pesticides"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2022 1091 Q29",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-075",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What protects Earth from Sun’s Ultraviolet radiation?",
-      "options": [
-        "Greenhouse gases",
-        "Ozone layer",
-        "Forests",
-        "Oceans"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2022 1091 Q30",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-076",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "A scientist is looking for chloroplasts for her experiment. Where can she get them?",
-      "options": [
-        "Red apple",
-        "Human skin",
-        "Green leaves",
-        "Orange carrot"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2022 1091 Q31",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-077",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "The gradual heating of Earth’s surface, oceans, and atmosphere is caused by",
-      "options": [
-        "Burning of fuels",
-        "Human activity",
-        "Air pollution",
-        "All answers are correct"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2022 1091 Q32",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-078",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Mostly, in ecosystems the producers are",
-      "options": [
-        "animals",
-        "humans",
-        "plants",
-        "fungi"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2022 1091 Q35",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-079",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What is a good side of using pesticides?",
-      "options": [
-        "Killing of pests which attack crops and damage them",
-        "Destruction of biodiversity",
-        "Negative impact on environment",
-        "Spreading of toxic chemicals to atmosphere"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2022 1091 Q36",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-080",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What kind of growth in population needs an infinite amount of resources and is unsustainable.",
-      "options": [
-        "Population",
-        "Exponential",
-        "Sigmoid growth",
-        "Constant"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2022 1091 Q37",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-081",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Which one of these leads to soil erosion?",
-      "options": [
-        "Fishing",
-        "Tree planting",
-        "Protection of endangered animals",
-        "Deforestation"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2022 1091 Q38",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-082",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "A widely distributed element that forms organic compounds in combination with hydrogen, oxygen, etc.",
-      "options": [
-        "Nitrate",
-        "Water",
-        "Sulfate",
-        "Carbon"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2022 1091 Q39",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-083",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Which one of these is selective permeable?",
-      "options": [
-        "Centrosome",
-        "Cell wall",
-        "Enzymes",
-        "Cell membrane"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2022 1091 Q40",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-084",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What was the name of the profounder of Genetics (“The Father of genetics”)?",
-      "options": [
-        "Alfred Hitchcock",
-        "Dmitri Mendeleev",
-        "Gregor Mendel",
-        "Tomas Schwann"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-3 2022 3091 Q21",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-085",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "We cross a yellow-seeded pea plant with a green-seeded one and get all yellow-seeded plants. Then we cross these yellow-seeded offspring with each other and get 6022 of yellow-seeded peas and 2001 of green-seeded peas. What conclusion can be drawn from this experiment?",
-      "options": [
-        "The trait of green colors of seeds completely disappeared after first crossing",
-        "Yellow color of seeds is a dominant trait",
-        "The color of seeds in pea plants is controlled not by genes, but by environment",
-        "If we will cross two green-seeded pea plants, we will get 6022 of green-seeded peas and 2001 of yellow-seeded pea plants in offspring"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-3 2022 3091 Q22",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-086",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "The color of flowers of some plants is determined by incomplete dominance. For example, red and white colors are homozygous, while pink coloured flowers are heterozygous. Red - R1R1 White - R2R2 Pink - R1R2 If two pink coloured flowers were crossed, how many percent of the offspring will have white flowers?",
-      "options": [
-        "25%",
-        "50%",
-        "10%",
-        "15%"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-3 2022 3091 Q24",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-087",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "In mice the white (a) color of fur is recessive to black color of fur (A). Two heterozygous mice are mated. Identify the percentage of the Black and White mice in their offspring.",
-      "options": [
-        "75%-white, 25%-Black",
-        "50%-white, 50%-black",
-        "25%-white, 75%-black",
-        "All black"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-3 2022 3091 Q25",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-088",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What do we call the monomer of DNA that has sugar, phosphate, and nitrogenous base?",
-      "options": [
-        "Nucleus",
-        "Lysosome",
-        "RNA",
-        "Nucleotide To answer question 29 and 30 use this information: The length of pea plants is controlled by two alleles: T - long plant, t - short plant. You have a long pea plant whose genotype you want to know. You cross it with a short plant. As a result, one half (50%) of the offspring are long and the other half (50%) are short."
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-3 2022 3091 Q28",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-089",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "This crossing is an example of a method for finding the genotype of an organism. This method is called …",
-      "options": [
-        "Incomplete dominance",
-        "Complete dominance",
-        "Codominance",
-        "Testcross"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-3 2022 3091 Q30",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-090",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "During meiosis one diploid cell produces ….",
-      "options": [
-        "two diploid cells",
-        "four diploid cells",
-        "four haploid cells",
-        "two haploid cells"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-3 2022 3091 Q31",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-091",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Imagine you are standing at the bus stop and waiting for the bus. What work are your back (spine) muscles doing at this moment?",
-      "options": [
-        "Active work",
-        "Dynamic work",
-        "Static work",
-        "Muscle fatigue"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-3 2022 3091 Q32",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-092",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Which muscle of your body moves your forearm down and straightens it?",
-      "options": [
-        "Biceps",
-        "Trapezius",
-        "Cardiac muscle",
-        "Triceps"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-3 2022 3091 Q33",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-093",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "The principle when alleles of one trait are inherited independently from alleles of another trait.",
-      "options": [
-        "Principle of Dominance",
-        "Principle of Independent assortment",
-        "Principle of Codominance",
-        "Principle of segregation"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-3 2022 3091 Q36",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-094",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "90% of the cell cycle is interphase. Which of these definitions best fits the concept of \"interphase\"?",
-      "options": [
-        "The division of the cell",
-        "Programmed cell’s death",
-        "The time period when cell does mitosis",
-        "The time period between two cell divisions 6 НҰСҚА 3091 You will need this picture for questions 38 and 39:"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-3 2022 3091 Q37",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-095",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Find these stages. I. Metaphase II. Anaphase",
-      "options": [
-        "I-A, II-B",
-        "I-D, II-F",
-        "I-B, II-E",
-        "I-C, II-E"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-3 2022 3091 Q38",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-096",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Which stage indicates the division of cytoplasm (cytokinesis)?",
-      "options": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-3 2022 3091 Q39",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-097",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What kind of cells does Meiosis produce?",
-      "options": [
-        "Neurons",
-        "Nephrons",
-        "Red Blood Cells",
-        "Reproductive (sex) cells"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-3 2022 3091 Q40",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-098",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Cells #2 are called …",
-      "options": [
-        "Primary spermatocyte",
-        "Secondary spermatocytes",
-        "Polar cells",
-        "Spermatids"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4091 Q21",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-099",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "How many chromosomes are there in cell #1?",
-      "options": [
-        "23",
-        "24",
-        "46",
-        "43"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4091 Q22",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-100",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "The placenta does NOT perform the function of this organ. Which one?",
-      "options": [
-        "Lungs",
-        "Muscles",
-        "Kidneys",
-        "Digestive organs"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4091 Q23",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-101",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Which one of these is not a sexually transmitted disease?",
-      "options": [
-        "Hepatitis",
-        "Covid-19",
-        "Gonorrhea",
-        "Syphilis"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4091 Q24",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-102",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Contraception is the use of different methods and techniques to prevent pregnancy. Which hormone is used as hormonal contraception?",
-      "options": [
-        "Progestin",
-        "Insulin",
-        "Thyroxin",
-        "Epinephrin"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4091 Q25",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-103",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "The use of biological processes or organisms to produce different products is called …",
-      "options": [
-        "IT (information technologies)",
-        "Construction Technologies",
-        "Political Technologies",
-        "Biotechnologies"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4091 Q26",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-104",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What is the secondary sex characteristic that differentiates males and females during puberty?",
-      "options": [
-        "Enlargement of the larynx (Adam's apple) and deepening of the voice in males.",
-        "Widening of the hip in females.",
-        "The growth of facial hair in males.",
-        "All of the above."
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4091 Q27",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-105",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Why do gametes (sperm cells and egg cells) have half as many chromosomes as somatic cells?",
-      "options": [
-        "Because they are too small: all the genetic material does not fit in the nucleus",
-        "Because the genetic material of gametes is not used anywhere and is destroyed after a while",
-        "Because gametes fuse into one cell during fertilization, which should have two sets of chromosomes",
-        "There is no scientific explanation for this phenomenon."
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4091 Q28",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-106",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "AIDS disease is caused by HIV virus. This virus affects human lymphocytes. Decreasing the number of lymphocytes firstly causes the weakening of …",
-      "options": [
-        "muscles.",
-        "heart.",
-        "immune system.",
-        "nervous system."
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4091 Q29",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-107",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "How do hormones play a role in triggering and controlling puberty?",
-      "options": [
-        "Hormones released by the hypothalamus trigger the start of puberty period.",
-        "Hormones released by the adrenal glands trigger the start of puberty period.",
-        "Hormones released by the pancreas trigger the start of puberty period.",
-        "Hormones released by the thyroid gland trigger the start of puberty period."
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4091 Q30",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-108",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Where are sperm cells produced?",
-      "options": [
-        "Ovaries",
-        "Seminal vesicle",
-        "Cervix",
-        "Testes"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4091 Q32",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-109",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Many diseases of the reproductive system may lead to …",
-      "options": [
-        "Infertility - not being able to get pregnant or to have children",
-        "Сough - expelling air from the lungs with a sudden sharp sound",
-        "Poisoning - illness caused by bacteria or other toxins in food",
-        "Blindness - the loss of sight"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4091 Q33",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-110",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Some poor countries have high birth rates and frequent cases of AIDS. To reduce these indicators, international organizations recommend increasing the use of __________ by the local population.",
-      "options": [
-        "Antibiotics",
-        "Contraception",
-        "Vaccines",
-        "Vitamins"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4091 Q34",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-111",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Using biotechnology methods, humans can transfer certain genes into plants, giving them new characteristics. Which plant is not an example of such genetic modification?",
-      "options": [
-        "Pest resistant grapes",
-        "Sequoia tree that can be 115 meters height",
-        "Enlarged strawberry",
-        "Tomatoes that stay fresh for a very long time For question 36 and 37 use this information: In this picture you can see the process of combining DNA from a human cell (so called “gene donor”) with DNA from bacteria (plasmid donor)."
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4091 Q35",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-112",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What was the first “protein product” yielded from a modified bacterial cell in 1980?",
-      "options": [
-        "Insulin",
-        "Somatotropic (or growth hormone)",
-        "Some types of antibiotics",
-        "Yogurt"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4091 Q36",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-113",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Which one is a human embryo?",
-      "options": [
-        "5",
-        "2",
-        "3",
-        "1"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4091 Q38",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-114",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Which one is the place where food and oxygen pass from mother’s blood into embryo’s blood?",
-      "options": [
-        "1",
-        "2",
-        "5",
-        "6"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4091 Q39",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-115",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What type of hormones trigger the start of puberty period and act on reproductive glands in both males and females, leading to the development of secondary sex characteristics?",
-      "options": [
-        "Estrogen in females and testosterone in males",
-        "Testosterone in females and estrogen in males",
-        "Progesterone in females and estrogen in males",
-        "Estrogen in females and progesterone in males"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4091 Q40",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-116",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "AIDS disease is caused by HIV virus. This virus affects human lymphocytes. Decreasing the number of lymphocytes firstly causes weakening of …",
-      "options": [
-        "muscles.",
-        "heart.",
-        "immune system.",
-        "nervous system."
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-4 2022 4092 Q25",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-117",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Caterpillars are destroying the tomato garden. What could be used to protect tomatoes?",
-      "options": [
-        "Herbicide",
-        "Insecticide",
-        "Bactericide",
-        "Fungicide"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2023 1091 Q21",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-118",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "A lysosome measures 0,4 μm in diameter. What is the diameter in nm?",
-      "options": [
-        "4 nm",
-        "40 nm",
-        "400 nm",
-        "4000 nm"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2023 1091 Q22",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-119",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "In which part of the digestive tract do most of the chemical digestion and absorption of food occur?",
-      "options": [
-        "Stomach",
-        "Small intestine",
-        "Mouth",
-        "Large intestine"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2023 1091 Q23",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-120",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "These are different digestive secretions: I- Secretion of enzymes II- Secretion of saliva III- Secretion of stomach juice Which one directly causes the breakdown of nutrients chemically in the human intestine?",
-      "options": [
-        "I",
-        "II",
-        "III",
-        "I – II - III"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2023 1091 Q24",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-121",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Which greenhouse gas is released from factories and by herbivores (plant eating animals)?",
-      "options": [
-        "carbon dioxide",
-        "nitrogen",
-        "nitrogen dioxide",
-        "sulfur dioxide"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2023 1091 Q26",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-122",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Why might global warming lead to the extinction of many amphibian species?",
-      "options": [
-        "These animals are adapted to life in cold conditions",
-        "Carbon dioxide is poisonous to these animals",
-        "These animals need water to reproduce",
-        "Due to the fact that with global warming the number of some insects is increasing"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2023 1091 Q27",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-123",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What happens to most of the energy when it passes in a food chain?",
-      "options": [
-        "it is lost from the system as heat",
-        "it is recycled by decomposers",
-        "it is used by the producers",
-        "it is used by the top carnivore"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2023 1091 Q28",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-124",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Let's consider two species: Wolf (Canis lupus) and Cat (Felis domesticus): These species definitely belong to different …",
-      "options": [
-        "Genera (plural form of Genus)",
-        "Families",
-        "Orders",
-        "Classes"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2023 1091 Q29",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-125",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What might happen if all farmers stopped using pesticides?",
-      "options": [
-        "pollinating insects will disappear",
-        "more people will get liver cancer",
-        "more people will have reproductive malfunctions",
-        "there will be fewer fruits and vegetables, which will lead to higher prices for them"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2023 1091 Q30",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-126",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "The liver is involved in the detoxification of many poisons and drugs. In which organelle does this process primarily take place?",
-      "options": [
-        "rough ER",
-        "smooth ER",
-        "Golgi apparatus",
-        "nuclear envelope"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2023 1091 Q33",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-127",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What is the term for a scientific name of an organism made up of two Latin names?",
-      "options": [
-        "Linnaeus system",
-        "Kingdom",
-        "Family name",
-        "Binomial nomenclature"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2023 1091 Q34",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-128",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What is the term used to describe the number of organisms in a population dying each year?",
-      "options": [
-        "Birth Rate",
-        "Death Rate",
-        "Immigration",
-        "Emigration"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2023 1091 Q35",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-129",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Shagan, in Semey, had a population of 1,100 individuals. They had a birth rate of 132 in one year, a death rate of 88 in one year, and an emigration (individuals leaving the population) rate of 22. How Shagan's population is changed in one year?",
-      "options": [
-        "+242",
-        "+66",
-        "-20",
-        "+22"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2023 1091 Q36",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-130",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Consider the food chain: grass → grasshopper → mouse → snake → hawk. What percentage of energy in the grass (100%) is expected to pass to the hawk?",
-      "options": [
-        "0.01%",
-        "0.1%",
-        "1%",
-        "60%"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2023 1091 Q37",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-131",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What converts nitrogen gas into a usable form for plants?",
-      "options": [
-        "some microorganisms",
-        "lightning",
-        "fungi",
-        "acid rain"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2023 1091 Q38",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-132",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "What is the major cause for air pollution?",
-      "options": [
-        "factories",
-        "cigarettes",
-        "denitrification",
-        "oil spills"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2023 1091 Q39",
-        "keySource": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-bio-133",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Biology",
-      "topic": "Biology",
-      "difficulty": 2,
-      "stem": "Why is soil erosion bad?",
-      "options": [
-        "it is impossible to extract oil after it",
-        "it promotes the spread of weeds",
-        "it contributes to the spread of infections among people",
-        "no plants grow after it"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-1 2023 1091 Q40",
-        "keySource": "xlsx"
-      }
-    }
-  ]
+  {
+   "id": "bts2-bio-002",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§6.2",
+   "topic": "§6.2",
+   "difficulty": 2,
+   "stem": "Three processes are shown here: I. Aerobic respiration II. Lactic acid fermentation III. Alcoholic fermentation Which one(s) of these processes occur(s) in cytoplasm only?",
+   "options": [
+    "only I",
+    "I and II",
+    "I and III",
+    "II and III",
+    "only III"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q25",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-003",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§6.2",
+   "topic": "§6.2",
+   "difficulty": 2,
+   "stem": "During intense physical exercise muscles switch from aerobic cellular respiration to the …",
+   "options": [
+    "photosynthesis",
+    "alcoholic fermentation",
+    "anabolism",
+    "lactic acid fermentation",
+    "glycogen synthesis"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q26",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-004",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§6.2",
+   "topic": "§6.2",
+   "difficulty": 2,
+   "stem": "During intense physical exercises muscles cannot continue aerobic respiration. Explain why?",
+   "options": [
+    "muscles work so hard, that incoming oxygen is not enough for aerobic respiration",
+    "aerobic respiration produces a lot of lactic acid, which is toxic for muscle cells",
+    "during intense physical exercises muscles don't need energy",
+    "aerobic respiration produces a lot of methane, which is toxic for muscle cells",
+    "aerobic respiration produces a lot of ethanol, which is toxic for muscle cells"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q27",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-005",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.1",
+   "topic": "§7.1",
+   "difficulty": 2,
+   "stem": "Nephrons are microscopic structures. They filter our blood and regulate water balance. Where nephrons are located?",
+   "options": [
+    "in stomach",
+    "in liver",
+    "in large intestine",
+    "in small intestine",
+    "in kidneys"
+   ],
+   "answers": [
+    4
+   ],
+   "explanation": "Correct answer: E.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q28",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-006",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.4",
+   "topic": "§7.4",
+   "difficulty": 2,
+   "stem": "In nephrons urine is formed in three stages: filtration, reabsorption and secretion. During filtration, relatively small molecules move from blood to the Bowman’s capsule. Which one of these will not move to the Bowman’s capsule from the blood?",
+   "options": [
+    "water",
+    "proteins",
+    "minerals",
+    "urea",
+    "glucose"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q29",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-007",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.2",
+   "topic": "§7.2",
+   "difficulty": 2,
+   "stem": "Which one of these is harmless to your kidneys? (it does not harm your kidneys)",
+   "options": [
+    "eating watermelon",
+    "using medications",
+    "eating salty food",
+    "bacteria of tooth decay",
+    "color dyes in fizzy drinks"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q30",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-008",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.4",
+   "topic": "§7.4",
+   "difficulty": 2,
+   "stem": "In a cold environment your organism reduces the amount of blood in your arms and legs, so that more blood stays in the body core. This leads to ...",
+   "options": [
+    "increased blood pressure.",
+    "kidney infections.",
+    "production of ammonia.",
+    "increase of the Na concentration in the blood.",
+    "increase in sweating."
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q31",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-009",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.3",
+   "topic": "§7.3",
+   "difficulty": 2,
+   "stem": "When someone eats food with an excess (more than normal) amount of minerals, it can lead to the",
+   "options": [
+    "pyelonephritis",
+    "cystitis",
+    "enuresis",
+    "kidney stones",
+    "diabetes insipidus"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q32",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-010",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.3",
+   "topic": "§7.3",
+   "difficulty": 2,
+   "stem": "Sometimes our kidneys get bacterial infections. How do these bacteria reach the kidneys?",
+   "options": [
+    "through the food",
+    "through the blood",
+    "they come from small intestine",
+    "they come from skin",
+    "they come from urethra and urinary bladder"
+   ],
+   "answers": [
+    4
+   ],
+   "explanation": "Correct answer: E.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q33",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-011",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.4",
+   "topic": "§7.4",
+   "difficulty": 2,
+   "stem": "Some organisms, like insects and reptiles, live in dry conditions. They need to keep water in the body. Which compound do they use as nitrogenous wastes?",
+   "options": [
+    "ammonia, which has high toxicity and high water solubility",
+    "urea, which has moderate toxicity and moderate water solubility",
+    "uric acid, which has low toxicity and low water solubility",
+    "amino acids, they have different toxicity and water solubility",
+    "proteins, which have low toxicity and high water solubility"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q34",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-012",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.4",
+   "topic": "§7.4",
+   "difficulty": 2,
+   "stem": "Nitrogenous waste products are produced by breakdown of N-containing macromolecules. These macromolecules are …",
+   "options": [
+    "carbohydrates",
+    "lipids",
+    "proteins and lipids",
+    "nucleic acids and carbohydrates",
+    "proteins and nucleic acids"
+   ],
+   "answers": [
+    4
+   ],
+   "explanation": "Correct answer: E.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q35",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-013",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§8.3",
+   "topic": "§8.3",
+   "difficulty": 2,
+   "stem": "The difference in charges between inside and outside of the membrane is called ...",
+   "options": [
+    "plasma membrane",
+    "membrane potential",
+    "repolarization",
+    "action potential",
+    "lipid bilayer"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q36",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-014",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§8.3",
+   "topic": "§8.3",
+   "difficulty": 2,
+   "stem": "What do electric ray and electric eel use to catch their prey?",
+   "options": [
+    "electroreceptors",
+    "fins",
+    "electricity",
+    "jaws",
+    "sting"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q37",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-015",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§8.3",
+   "topic": "§8.3",
+   "difficulty": 2,
+   "stem": "In which organ action-potential starts at the Sino-Atrial Node, and then spreads throughout the whole organ?",
+   "options": [
+    "brain",
+    "liver",
+    "skeletal muscles",
+    "heart",
+    "eyes"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q38",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-016",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§8.4",
+   "topic": "§8.4",
+   "difficulty": 2,
+   "stem": "Which one of these statements is FALSE about humoral regulation?",
+   "options": [
+    "regulation by hormones is an example",
+    "mostly, this regulation have a widespread effect on different tissues",
+    "responses take long periods of time",
+    "signals are transported by blood",
+    "signals travel very fast"
+   ],
+   "answers": [
+    4
+   ],
+   "explanation": "Correct answer: E.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q39",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-017",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§8.4",
+   "topic": "§8.4",
+   "difficulty": 2,
+   "stem": "Epinephrine is a hormone that is produced in response to stress. What does epinephrine do?",
+   "options": [
+    "it lowers blood glucose level",
+    "it lowers blood calcium level",
+    "it stimulates your bones to elongate, making us taller",
+    "it speeds up the heart rate",
+    "it makes you sleepy"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q40",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-018",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§5.3",
+   "topic": "§5.3",
+   "difficulty": 2,
+   "stem": "Phloem is the part of the plant body that transports organic compounds from one plant organ to another. What human system performs the same function?",
+   "options": [
+    "Nervous system",
+    "Circulatory system",
+    "Skeleton",
+    "Excretory system"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q21",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-019",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§5.3",
+   "topic": "§5.3",
+   "difficulty": 2,
+   "stem": "Phloem is the part of a plant that transports organic compounds from one plant organ to another. Which answer shows the correct direction of this transport?",
+   "options": [
+    "from fruits to roots",
+    "from flowers to roots",
+    "from soil to roots",
+    "from leaves to roots and fruits"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q22",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-020",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§6.1",
+   "topic": "§6.1",
+   "difficulty": 2,
+   "stem": "Unlike most other cells, the mature erythrocyte (red blood cell) does not contain a nucleus or mitochondria but still uses the energy of glucose. This allows erythrocytes to carry more hemoglobin, and therefore oxygen, through the bloodstream. Which statement is TRUE about the cellular respiration in erythrocyte?",
+   "options": [
+    "Possible byproducts of the reaction are carbon dioxide and water",
+    "Glucose is broken down in the cytoplasm without the use of oxygen",
+    "Aerobic cellular respiration occurs in red blood cells",
+    "As erythrocytes transport lots of oxygen molecules in the bloodstream, they produce lots of energy"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q23",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-021",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§6.2",
+   "topic": "§6.2",
+   "difficulty": 2,
+   "stem": "Which compound is an energy source in the processes of aerobic cellular respiration, lactic acid fermentation, and alcoholic fermentation?",
+   "options": [
+    "Water (H2O)",
+    "Carbon dioxide (CO2)",
+    "Glucose (C6H12O6)",
+    "Ethanol (C2H5OH)"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q24",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-022",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§6.2",
+   "topic": "§6.2",
+   "difficulty": 2,
+   "stem": "Muscle fatigue occurs due to the accumulation of _____ in muscles.",
+   "options": [
+    "Lactic acid",
+    "Ethyl alcohol",
+    "Carbon dioxide",
+    "Oxygen"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q25",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-023",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§6.2",
+   "topic": "§6.2",
+   "difficulty": 2,
+   "stem": "All human cells make",
+   "options": [
+    "aerobic respiration",
+    "lactic acid fermentation",
+    "alcohol fermentation",
+    "anaerobic fermentation"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q26",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-024",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§6.1",
+   "topic": "§6.1",
+   "difficulty": 2,
+   "stem": "In human tissues, where are organic molecules for aerobic and anaerobic respiration mostly taken from?",
+   "options": [
+    "from the air we breath",
+    "from the food we eat",
+    "from parasitic organisms that live in human body",
+    "these organic molecules were produced in our cells by using the energy of sunlight"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q27",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-025",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.1",
+   "topic": "§7.1",
+   "difficulty": 2,
+   "stem": "What is the correct order of urine formation by the nephron?",
+   "options": [
+    "Secretion, reabsorption, filtration",
+    "Reabsorption, secretion, filtration",
+    "Filtration, reabsorption, secretion",
+    "Secretion, filtration, reabsorption"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q29",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-026",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.1",
+   "topic": "§7.1",
+   "difficulty": 2,
+   "stem": "Which organ / structure is NOT involved in the excretion of urine?",
+   "options": [
+    "Stomach",
+    "Kidney",
+    "Ureter",
+    "Urinary bladder"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q30",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-027",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.2",
+   "topic": "§7.2",
+   "difficulty": 2,
+   "stem": "Which one of the following factors will affect your kidney function positively?",
+   "options": [
+    "Drinking alcohol",
+    "Overuse of medicines",
+    "Urinary infections",
+    "Regular physical exercise"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q31",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-028",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.3",
+   "topic": "§7.3",
+   "difficulty": 2,
+   "stem": "If someone gets inflammation of the urethra and urinary bladder, they are experiencing:",
+   "options": [
+    "Cystitis",
+    "Pyelonephritis",
+    "Enuresis",
+    "Kidney stones"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q32",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-029",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.2",
+   "topic": "§7.2",
+   "difficulty": 2,
+   "stem": "Zhandos did some research to make his own list of 5 Golden Rules on kidney health, but one of them seems to be doubtful. Which of the rules is inaccurate/incorrect to avoid kidney problems?",
+   "options": [
+    "Regular drinking of filtered water",
+    "Maintain a healthy diet",
+    "Losing excess weight and regular exercising",
+    "Regular drinking of fizzy drinks"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q33",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-030",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.4",
+   "topic": "§7.4",
+   "difficulty": 2,
+   "stem": "Mammals (including humans) get rid of nitrogenous waste in the form of ________.",
+   "options": [
+    "Urea",
+    "Ammonia",
+    "Uric acid",
+    "Tears"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q34",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-031",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.4",
+   "topic": "§7.4",
+   "difficulty": 2,
+   "stem": "What are the nitrogen-containing compounds we eat every day in our diet?",
+   "options": [
+    "Lipids and Steroids",
+    "Salt and sugar",
+    "Proteins and nucleic acids",
+    "Carbohydrates"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q35",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-032",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.3",
+   "topic": "§7.3",
+   "difficulty": 2,
+   "stem": "Sometimes bacteria can enter our urethra and cause inflammation in our excretory system. Which of these best protects us from this kind of bacterial infection?",
+   "options": [
+    "spend more time at the computer",
+    "take antiviral drugs",
+    "drink very little water",
+    "keeping the urethra clean"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q36",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-033",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§8.1",
+   "topic": "§8.1",
+   "difficulty": 2,
+   "stem": "What name is given to a non-neuronal cell that supports and protects neurons?",
+   "options": [
+    "Sensory neurons",
+    "Glial cells",
+    "Muscle cells",
+    "Erythrocytes"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q38",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-034",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§8.1",
+   "topic": "§8.1",
+   "difficulty": 2,
+   "stem": "Where does the sensory neuron receive signals from?",
+   "options": [
+    "sensory organs",
+    "interneuron",
+    "motor neuron",
+    "muscles"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q39",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-035",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.4",
+   "topic": "§7.4",
+   "difficulty": 2,
+   "stem": "Animals that live in dry conditions excrete water-insoluble uric acid as a nitrogenous waste. Which one of these animals excrete uric acid?",
+   "options": [
+    "fish",
+    "snake",
+    "shark",
+    "frog"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q40",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-bio-036",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§5.1",
+   "topic": "§5.1",
+   "difficulty": 2,
+   "stem": "Active transport is different from passive transport because:",
+   "options": [
+    "It does not require ATP to move different molecules",
+    "It happens through the selectively permeable cell membrane",
+    "It is used to move small molecules through the cell membrane",
+    "It uses energy to move molecules from low to high concentration"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q21",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-bio-037",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§5.2",
+   "topic": "§5.2",
+   "difficulty": 2,
+   "stem": "What would you observe if you placed a plastic bag around a leaf on a plant?",
+   "options": [
+    "The plant would wilt (weaken) and turn brown",
+    "The leaf would turn yellow due to lack of sunlight",
+    "Water vapor would collect inside the bag",
+    "Insects would be attracted to the bag"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q24",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-bio-038",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§5.2",
+   "topic": "§5.2",
+   "difficulty": 2,
+   "stem": "Analyze the relationship between light availability and transpiration rate. How does light affect stomatal behavior?",
+   "options": [
+    "Light closes stomata and stops transpiration",
+    "Light increases stomatal opening, increasing transpiration",
+    "Light decreases stomatal opening, reducing transpiration",
+    "Light has no effect on stomata and does not affect transpiration"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q25",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-bio-039",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§6.1",
+   "topic": "§6.1",
+   "difficulty": 2,
+   "stem": "Which process produces 18-19 times more energy than others?",
+   "options": [
+    "Aerobic respiration",
+    "Alcoholic fermentation",
+    "Anaerobic respiration",
+    "Lactic acid fermentation"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q26",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-bio-040",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§6.2",
+   "topic": "§6.2",
+   "difficulty": 2,
+   "stem": "Which process is represented by a given formula? C6H12O6 → 2C3H6O3 + energy",
+   "options": [
+    "Aerobic respiration",
+    "Alcoholic fermentation",
+    "Lactic acid fermentation",
+    "Chemosynthesis"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q27",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-bio-041",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§6.2",
+   "topic": "§6.2",
+   "difficulty": 2,
+   "stem": "Analyze the following scenario: A yeast culture is kept in a sealed container with limited oxygen supply. Predict the primary metabolic pathway and justify your answer based on the end products.",
+   "options": [
+    "Aerobic respiration with CO2 and water as end products",
+    "Alcoholic fermentation with ethanol and CO2 as end products",
+    "Lactic acid fermentation with lactic acid as the end product",
+    "Anaerobic respiration with no end products"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q28",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-bio-042",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.1",
+   "topic": "§7.1",
+   "difficulty": 2,
+   "stem": "How does the structure of the glomerulus facilitate its function in filtration?",
+   "options": [
+    "It has thick walls to prevent fluid movement.",
+    "It has a large surface area and thin walls.",
+    "It is surrounded by smooth muscle.",
+    "It secretes hormones to control filtration."
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q30",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-bio-043",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.3",
+   "topic": "§7.3",
+   "difficulty": 2,
+   "stem": "What would be a likely consequence of long- term untreated tonsillitis (inflammation of tonsils) on the kidneys?",
+   "options": [
+    "It causes faster kidney filtering",
+    "It causes infection in kidney",
+    "It causes kidney stones",
+    "It causes urine to be more acidic"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q32",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-bio-044",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.3",
+   "topic": "§7.3",
+   "difficulty": 2,
+   "stem": "What is enuresis commonly known as?",
+   "options": [
+    "Bedwetting",
+    "Bladder inflammation",
+    "Kidney infection",
+    "Urinary stones"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q33",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-bio-045",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§7.2",
+   "topic": "§7.2",
+   "difficulty": 2,
+   "stem": "Assess which lifestyle change is most effective in preventing kidney stones.",
+   "options": [
+    "Avoiding green and red vegetables",
+    "Drinking water and balanced diet",
+    "Increasing salt in the diet",
+    "Reducing water intake"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q34",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-bio-046",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "§8.3",
+   "topic": "§8.3",
+   "difficulty": 2,
+   "stem": "What is membrane potential?",
+   "options": [
+    "The positive charge that myelinated or unmyelinated neuron has inside of the cell",
+    "The difference in charges between inside and outside of the neuron",
+    "The signal transmitted through the neuron",
+    "The resting state of a cell"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q39",
+    "key": "derived"
+   }
+  }
+ ]
 }
