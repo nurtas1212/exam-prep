@@ -1372,6 +1372,534 @@
     "ref": "Physics.pdf §2.3"
    },
    "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-057",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Graph reading: v-t area",
+   "difficulty": 3,
+   "stem": "Graph (velocity vs time): a car's speed rises linearly from 0 to 20 m/s during the first 10 s, then stays at 20 m/s for the next 5 s. What total distance does the car cover in 15 s?",
+   "options": [
+    "100 m",
+    "200 m",
+    "300 m",
+    "150 m"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: distance = area under the v-t graph. Step 2: first part is a triangle: 1/2 x 10 s x 20 m/s = 100 m. Step 3: second part is a rectangle: 5 s x 20 m/s = 100 m. Total = 100 + 100 = 200 m.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-058",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Graph reading: F-t impulse",
+   "difficulty": 3,
+   "stem": "Graph (force vs time): a force grows linearly from 0 to 30 N over 5 s, then drops to zero. It acts on a 5 kg cart that was at rest. What is the cart's final speed?",
+   "options": [
+    "5 m/s",
+    "15 m/s",
+    "30 m/s",
+    "75 m/s"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: impulse = area under the F-t graph = 1/2 x 5 s x 30 N = 75 N*s (trap: 75 is the impulse, not the speed). Step 2: impulse = change of momentum = m x delta-v. Step 3: delta-v = 75 / 5 = 15 m/s.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-059",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Context: elevator apparent weight up",
+   "difficulty": 3,
+   "stem": "Context: a 60 kg student stands on a scale in a lift. The lift accelerates upward with a = 2 m/s^2 (take g = 10 m/s^2). What does the scale show?",
+   "options": [
+    "600 N",
+    "480 N",
+    "720 N",
+    "60 N"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: scale shows apparent weight N = m(g + a) when accelerating upward. Step 2: N = 60 x (10 + 2) = 720 N. Traps: 600 N is the static weight, 480 N would be for downward acceleration.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-060",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Context: elevator apparent weight decelerating",
+   "difficulty": 3,
+   "stem": "Context: the same lift with the 60 kg student now slows down while rising, decelerating at 2 m/s^2 (take g = 10 m/s^2). What does the scale show now?",
+   "options": [
+    "720 N",
+    "600 N",
+    "480 N",
+    "120 N"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: when rising and slowing down, acceleration points DOWN, so apparent weight N = m(g - a). Step 2: N = 60 x (10 - 2) = 480 N. The direction of acceleration, not the direction of motion, decides.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-061",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Static vs kinetic friction: box stays",
+   "difficulty": 3,
+   "stem": "Context: a 10 kg box rests on the floor (g = 10 m/s^2). mu_s = 0.6, mu_k = 0.4. You push it horizontally with 50 N. What is the friction force?",
+   "options": [
+    "40 N",
+    "50 N",
+    "60 N",
+    "100 N"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: maximum static friction = mu_s x m x g = 0.6 x 10 x 10 = 60 N. Step 2: your 50 N is below the maximum, so the box does NOT move. Step 3: static friction adjusts to the push: friction = 50 N. Trap: 40 N is kinetic friction, it acts only once sliding starts.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-062",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Static vs kinetic friction: box slides",
+   "difficulty": 3,
+   "stem": "Context: the same 10 kg box (mu_s = 0.6, mu_k = 0.4, g = 10 m/s^2) is now pushed with 80 N and it starts sliding. What is the friction force now?",
+   "options": [
+    "60 N",
+    "80 N",
+    "40 N",
+    "100 N"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: 80 N exceeds the max static friction 60 N, so the box slides. Step 2: once sliding, friction is kinetic: mu_k x m x g = 0.4 x 10 x 10 = 40 N. Trap: 60 N was only the static limit before motion.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-063",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Two-body system: tension",
+   "difficulty": 3,
+   "stem": "Context: blocks of 2 kg and 3 kg are tied with a light rope on a frictionless floor. A horizontal force of 20 N pulls the 3 kg block away from the 2 kg block. What is the tension in the rope?",
+   "options": [
+    "8 N",
+    "12 N",
+    "20 N",
+    "5 N"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Step 1: whole system acceleration a = F / (m1 + m2) = 20 / 5 = 4 m/s^2. Step 2: the rope pulls only the 2 kg block, tension T = m1 x a = 2 x 4 = 8 N. Traps: 20 N is the applied force, 12 N would be for the other block.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-064",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Incline: gravity component",
+   "difficulty": 3,
+   "stem": "Context: a 4 kg block slides down a frictionless incline at 30 degrees to the horizontal (g = 10 m/s^2). What is the component of gravity along the incline?",
+   "options": [
+    "40 N",
+    "20 N",
+    "34.6 N",
+    "10 N"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: weight = m x g = 40 N (trap A). Step 2: the along-incline component is weight x sin(30 deg) = 40 x 0.5 = 20 N. Step 3: acceleration down the plane = 20 / 4 = 5 m/s^2.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-065",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Circular motion: speed doubling",
+   "difficulty": 3,
+   "stem": "Context: a car goes round a corner of radius 50 m at 10 m/s. The driver doubles the speed to 20 m/s on the same corner. What happens to the centripetal acceleration?",
+   "options": [
+    "4 m/s^2 (unchanged)",
+    "8 m/s^2 (x4)",
+    "2 m/s^2 (x2)",
+    "16 m/s^2 (x8)"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: a = v^2 / R = 100 / 50 = 2 m/s^2 at 10 m/s. Step 2: a depends on v SQUARED, so doubling v multiplies a by 4: a = 400 / 50 = 8 m/s^2. Trap: acceleration does not double, it quadruples.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-066",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Satellite orbit scaling: speed",
+   "difficulty": 3,
+   "stem": "Context: a satellite orbits Earth in a circle. Its orbit radius is increased 4 times (same central mass). How does its orbital speed change?",
+   "options": [
+    "Halves",
+    "Doubles",
+    "x4",
+    "Unchanged"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Step 1: gravity provides centripetal force: GMm/r^2 = m v^2 / r, so v = sqrt(GM/r) — speed goes as 1/sqrt(r). Step 2: r x4 means v / sqrt(4) = v/2. Step 3: the satellite moves HALF as fast, and its period grows by 4^1.5 = 8 times.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-067",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Satellite orbit scaling: period",
+   "difficulty": 3,
+   "stem": "Context: the satellite above is moved to an orbit 4 times farther from Earth. Its period was 90 min. What is the new period?",
+   "options": [
+    "180 min",
+    "360 min",
+    "720 min",
+    "1440 min"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: Kepler's third law: T^2 proportional to r^3, so T proportional to r^1.5. Step 2: r x4 gives T x (4^1.5) = x8. Step 3: new period = 8 x 90 = 720 min. Trap: period does not grow x4 or x16.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-068",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Moon gravity scaling",
+   "difficulty": 3,
+   "stem": "The Moon's mass is about 81 times smaller than Earth's, and its radius is about 3.7 times smaller. Estimate the Moon's surface gravity (take Earth g = 10 m/s^2).",
+   "options": [
+    "About 1.7 m/s^2",
+    "About 6 m/s^2",
+    "About 0.12 m/s^2",
+    "About 10 m/s^2"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Step 1: g proportional to M / R^2. Step 2: mass factor 1/81, radius factor (3.7)^2 ≈ 13.7 in the denominator inverted: g_moon = 10 x 13.7 / 81 ≈ 1.7 m/s^2. Traps: dividing only by mass (0.12) forgets the smaller radius.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-069",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Stellar magnitudes: brightness ratio",
+   "difficulty": 3,
+   "stem": "Star A has apparent magnitude 2, star B has magnitude 7. About how many times brighter is star A than star B?",
+   "options": [
+    "5 times",
+    "25 times",
+    "100 times",
+    "2.5 times"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: every step of 1 magnitude is a factor of about 2.51 in brightness. Step 2: the difference is 7 - 2 = 5 magnitudes. Step 3: 2.51^5 ≈ 100. So star A is about 100 times brighter. Trap: magnitudes are logarithmic, not linear (not 5 or 25 times).",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-070",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Stellar magnitudes: distance shift",
+   "difficulty": 3,
+   "stem": "A star at 10 pc has apparent magnitude 4. The same star is moved to 40 pc (4 times farther). What is its new apparent magnitude?",
+   "options": [
+    "About 7",
+    "About 5.5",
+    "About 10",
+    "About 1"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Step 1: brightness falls as 1/d^2, so at 4x distance it is 16 times dimmer. Step 2: 16 times dimmer = 3 magnitudes (100x = 5 mag, so 16x ≈ 3 mag; precisely delta-m = 5 x log10(4) ≈ 3.0). Step 3: new magnitude = 4 + 3 = 7. A bigger number means dimmer.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-071",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Matching: Newton's laws",
+   "difficulty": 3,
+   "stem": "Matching. I. A body keeps its velocity when the net force is zero. II. Acceleration is proportional to the net force. III. Action and reaction are equal and opposite.\nMatch the laws: a) Newton's second law, b) Newton's third law, c) Newton's first law.",
+   "options": [
+    "I-a, II-b, III-c",
+    "I-c, II-a, III-b",
+    "I-b, II-c, III-a",
+    "I-c, II-b, III-a"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step by step: I describes inertia / velocity unchanged with zero net force = FIRST law (c). II is a proportional to F = SECOND law (a). III is action-reaction pairs = THIRD law (b). So I-c, II-a, III-b.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-072",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Matching: laws in life situations",
+   "difficulty": 3,
+   "stem": "Matching situations to laws. I. A passenger lurches forward when the bus brakes sharply. II. A loaded cart accelerates more when pushed harder. III. A rocket moves up by pushing gas down.\nMatch: a) Newton's first law (inertia), b) Newton's second law, c) Newton's third law.",
+   "options": [
+    "I-b, II-c, III-a",
+    "I-a, II-b, III-c",
+    "I-c, II-a, III-b",
+    "I-a, II-c, III-b"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step by step: I — the body tends to keep its motion (inertia) = FIRST law (a). II — bigger force, bigger acceleration = SECOND law (b). III — rocket pushes gas, gas pushes rocket back = THIRD law (c). So I-a, II-b, III-c.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-073",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Graph reading: a-t area",
+   "difficulty": 3,
+   "stem": "Graph (acceleration vs time): acceleration is 4 m/s^2 for the first 5 s, then 0 for the next 5 s. The object starts from rest. What is its speed at t = 10 s?",
+   "options": [
+    "10 m/s",
+    "20 m/s",
+    "40 m/s",
+    "0 m/s"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: change of velocity = area under the a-t graph. Step 2: rectangle: 4 m/s^2 x 5 s = 20 m/s. Step 3: after t = 5 s acceleration is zero, velocity stays 20 m/s. Final speed = 20 m/s.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-074",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Weightlessness trap statement",
+   "difficulty": 3,
+   "stem": "Which statement about weightlessness on the ISS is correct?",
+   "options": [
+    "Gravity at the ISS is zero",
+    "Astronauts have no mass in orbit",
+    "The ISS falls toward Earth continuously; gravity there is still about 90% of the surface value",
+    "Weightlessness means no forces act on the station"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: the ISS is only ~400 km up, gravity is still ≈90% of surface gravity — not zero (trap A). Step 2: mass does not depend on location (trap B). Step 3: the station and crew fall toward Earth together while moving sideways fast, so they keep missing the ground — that free fall IS weightlessness (correct, C).",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-075",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Newton 2 with friction",
+   "difficulty": 3,
+   "stem": "Context: a 5 kg sled is pulled on snow by a 50 N horizontal force. Kinetic friction is 10 N. What is the sled's acceleration?",
+   "options": [
+    "10 m/s^2",
+    "8 m/s^2",
+    "2 m/s^2",
+    "12 m/s^2"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: apply Newton's second law with friction opposing motion: net force = 50 - 10 = 40 N. Step 2: a = F_net / m = 40 / 5 = 8 m/s^2. Trap: 10 m/s^2 ignores friction entirely.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-076",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Free fall context: floating phone",
+   "difficulty": 3,
+   "stem": "Context: an elevator cable is cut. A passenger and a phone inside fall freely together (air resistance neglected). Why does the phone seem to float in front of the passenger?",
+   "options": [
+    "Gravity switches off during the fall",
+    "Both passenger and phone accelerate at g, so apparent weight is zero for both",
+    "Air resistance holds the phone in place",
+    "The phone becomes massless while falling"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: in free fall everything accelerates at g (cable no longer pulls). Step 2: apparent weight = m(g - a) = m(g - g) = 0 for BOTH passenger and phone. Step 3: relative to each other they do not accelerate — the phone hangs in air. Gravity never switched off (trap A).",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-077",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Angular speed from revolutions",
+   "difficulty": 3,
+   "stem": "Context: a wheel makes 120 turns in 60 s. What is its angular speed?",
+   "options": [
+    "2pi rad/s",
+    "4pi rad/s",
+    "pi rad/s",
+    "120 rad/s"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: frequency n = 120 turns / 60 s = 2 Hz, period T = 1/n = 0.5 s (trap: turns are not radians). Step 2: angular speed omega = 2pi / T = 2pi / 0.5 = 4pi rad/s.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-078",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Centripetal acceleration from omega",
+   "difficulty": 3,
+   "stem": "Context: that same wheel (omega = 4pi rad/s) has radius 0.5 m. What is the centripetal acceleration of a point on its rim?",
+   "options": [
+    "About 79 m/s^2",
+    "About 39.5 m/s^2",
+    "About 6.3 m/s^2",
+    "About 12.6 m/s^2"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Step 1: a = omega^2 x R. Step 2: omega^2 = (4pi)^2 ≈ 157.9. Step 3: a ≈ 157.9 x 0.5 ≈ 79 m/s^2. Trap: using v = omega x R = 6.3 m/s as the answer mixes speed with acceleration.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
   }
  ]
 }

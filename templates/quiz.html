@@ -484,6 +484,12 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
           <p>1, 3, 7, 16, 35 күн аралығымен қайталау. Ұмытуға жол бермеу үшін.</p>
           <button class="btn btn-soft btn-sm" data-action="srs">Қайталау → <span class="chip" id="dueCountCard" style="padding:2px 7px;margin-left:2px">0</span></button>
         </article>
+        <article class="mode-card" id="sabitCard" hidden>
+          <div class="mode-icon"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 14.3 7.2 16.9l.9-5.4L4.2 7.7l5.4-.8z"/></svg></div>
+          <h3>Сабит ағайдың деңгейі</h3>
+          <p>Критикалық ойлау: графиктер, контекст, матчинг. BTS деңгейінен қиын сұрақтар.</p>
+          <button class="btn btn-soft btn-sm" data-action="sabit">Бастау → <span class="chip" id="sabitCount" style="padding:2px 7px;margin-left:2px">0</span></button>
+        </article>
       </div>
 
       <div class="section-head">
@@ -1205,6 +1211,13 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     const dueCard = $('#dueCountCard');
     if (mistakes) mistakes.textContent = mistakeCount();
     if (dueCard) dueCard.textContent = dueCount();
+    const sabitCard = $('#sabitCard');
+    if (sabitCard) {
+      const sabitN = QUESTIONS.filter(q => q.chapter === 'Сабит ағайдың деңгейі').length;
+      sabitCard.hidden = sabitN === 0;
+      const sabitCount = $('#sabitCount');
+      if (sabitCount) sabitCount.textContent = sabitN;
+    }
 
     const last = store.history[0];
     $('#homePlanNote').textContent = META.planNote || (last
@@ -1333,6 +1346,11 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     });
   }
 
+  function startSabit() {
+    const hard = QUESTIONS.filter(q => q.chapter === 'Сабит ағайдың деңгейі');
+    if (!hard.length) { toast('Бұл бөлімде сұрақ жоқ.'); return; }
+    startSession('practice', shuffle(hard.slice()), { label: 'Сабит ағайдың деңгейі' });
+  }
   function snapshotKey() { return `${LS_KEY}.session.v1`; }
   function saveSessionSnapshot() {
     if (!session || session.finished) return;
@@ -2144,6 +2162,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
         const kind = action.dataset.action;
         if (kind === 'mistakes') startMistakes();
         else if (kind === 'srs') startSrs();
+        else if (kind === 'sabit') startSabit();
         else openSetup(kind);
         return;
       }
