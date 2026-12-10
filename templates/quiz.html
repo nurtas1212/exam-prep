@@ -164,6 +164,11 @@ p{margin:0}
 .check{display:flex;align-items:center;gap:9px;font-size:13.5px;color:var(--muted);padding-top:8px}
 .check input{accent-color:var(--accent);width:17px;height:17px}
 .setup-note{background:var(--surface2);border-radius:12px;padding:12px 14px;color:var(--muted);font-size:12.5px;margin:18px 0}
+.subject-stats{background:var(--surface2);border-radius:12px;padding:12px 14px;margin:0 0 18px}
+.subject-stats .ss-title{font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.subject-stats .ss-table{width:100%;border-collapse:collapse;font-size:13px}
+.subject-stats .ss-table td{padding:5px 4px;border-top:1px solid color-mix(in srgb,var(--muted) 25%,transparent);color:var(--muted)}
+.subject-stats .ss-table td:last-child{text-align:right;color:var(--accent);font-weight:700}
 .setup-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px}
 .quiz-top{display:flex;align-items:center;gap:14px;margin:14px 0 16px}
 .quiz-exit{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:8px 11px;color:var(--muted);font-size:12px}
@@ -519,6 +524,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
           </div>
           <div class="setup-note" id="setupNote"></div>
           <div id="guideBox" class="guide-box" hidden></div>
+          <div id="subjectStats" class="subject-stats" hidden></div>
           <div class="setup-actions">
             <span class="src" id="setupHint">Клавиатура: 1–6 — таңдау, Enter — жалғастыру.</span>
             <button class="btn btn-primary" id="startBtn">Бастау →</button>
@@ -1131,6 +1137,30 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     showScreen(name);
   }
 
+  function renderSubjectStats() {
+    const box = $('#subjectStats');
+    if (!box) return;
+    const totals = overall();
+    const g = store.gamification || {};
+    const seen = Object.keys(store.srs || {}).filter(id => byId.has(id)).length;
+    const mistakes = Object.keys(store.mistakes || {}).length;
+    const rows = [
+      ['Отвечено вопросов', totals.total],
+      ['Уникальных пройдено', seen],
+      ['Точность', totals.acc == null ? '—' : totals.acc + '%'],
+      ['Ошибок в работе', mistakes],
+      ['XP предмета', g.xp || 0],
+      ['Уровень', 'Lv ' + (g.level || 1)],
+      ['Лучшая серия', g.bestStreak || 0],
+      ['Сессий', store.history.length]
+    ];
+    box.innerHTML = '<div class="ss-title">Моя статистика · ' + esc(META.title || 'предмет') + '</div>' +
+      '<table class="ss-table"><tbody>' +
+      rows.map(r => `<tr><td>${r[0]}</td><td><b>${r[1]}</b></td></tr>`).join('') +
+      '</tbody></table>';
+    box.hidden = false;
+  }
+
   function renderHome() {
     const totals = overall();
     $('#homeQuestions').textContent = QUESTIONS.length;
@@ -1156,6 +1186,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
         `<span class="chip"><b>${esc(item.name)}</b> ${item.count} сұрақ</span>`
       ).join('');
     }
+    renderSubjectStats();
   }
 
   function setupPool() {

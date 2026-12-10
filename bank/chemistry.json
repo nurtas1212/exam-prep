@@ -269,8 +269,8 @@
    "id": "bts2-chem-011",
    "book": "bts2",
    "grade": 9,
-   "chapter": "UNCLASS",
-   "topic": "UNCLASS",
+   "chapter": "Metals and alloys",
+   "topic": "Alloys: bronze",
    "difficulty": 2,
    "stem": "Find the composition of bronze",
    "options": [
@@ -369,8 +369,8 @@
    "id": "bts2-chem-015",
    "book": "bts2",
    "grade": 9,
-   "chapter": "UNCLASS",
-   "topic": "UNCLASS",
+   "chapter": "Calculations",
+   "topic": "Purity and mass fraction",
    "difficulty": 2,
    "stem": "CaCO3(s)  CaO(s) + CO2(g) Find percentage of impurities in 125 g of CaCO3, if 22,4 L of CO2 gas at STP might be produced from the decomposition of CaCO3.",
    "options": [
@@ -589,8 +589,8 @@
    "id": "bts2-chem-024",
    "book": "bts2",
    "grade": 9,
-   "chapter": "UNCLASS",
-   "topic": "UNCLASS",
+   "chapter": "Redox reactions",
+   "topic": "Oxidizer and reducer",
    "difficulty": 2,
    "stem": "Choose correct statements I. Oxidizing agent is substance which oxidizes other substance by reducing itself II. Oxidizing agent is substance which reduces other substance by oxidizing itself III. Reducing agent is substance which oxidizes other substance by reducing itself IV. Reducing agent is substance which reduces other substance by oxidizing itself",
    "options": [
@@ -781,8 +781,8 @@
    "id": "bts2-chem-032",
    "book": "bts2",
    "grade": 9,
-   "chapter": "UNCLASS",
-   "topic": "UNCLASS",
+   "chapter": "Metals and alloys",
+   "topic": "Steel uses",
    "difficulty": 2,
    "stem": "Which one of the following areas of usage is not essential for steel?",
    "options": [
@@ -829,8 +829,8 @@
    "id": "bts2-chem-034",
    "book": "bts2",
    "grade": 9,
-   "chapter": "UNCLASS",
-   "topic": "UNCLASS",
+   "chapter": "Metals and alloys",
+   "topic": "Alloys: bronze",
    "difficulty": 2,
    "stem": "What are the main components of Bronze",
    "options": [
@@ -840,12 +840,9 @@
     "Cu, Sn"
    ],
    "answers": [
-    0,
-    1,
-    2,
     3
    ],
-   "explanation": "Correct answer: ABCD.",
+   "explanation": "Correct answer: D — Cu, Sn. Bronze is an alloy of copper and tin.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q17",
@@ -1264,8 +1261,8 @@
    "id": "bts2-chem-052",
    "book": "bts2",
    "grade": 9,
-   "chapter": "UNCLASS",
-   "topic": "UNCLASS",
+   "chapter": "Calculations",
+   "topic": "Purity and mass fraction",
    "difficulty": 2,
    "stem": "What is the mass of MgO produced by magnesium which is obtained from 64 g of sample with 25% impurities. (Mg:24, O:16) 2Mg + O2 → 2MgO",
    "options": [
@@ -1336,8 +1333,8 @@
    "id": "bts2-chem-055",
    "book": "bts2",
    "grade": 9,
-   "chapter": "UNCLASS",
-   "topic": "UNCLASS",
+   "chapter": "Calculations",
+   "topic": "Purity and mass fraction",
    "difficulty": 2,
    "stem": "How many grams of pure iron (Fe) can be obtained from a 240 kg of sample which contains 20% impurities.",
    "options": [
@@ -1360,8 +1357,8 @@
    "id": "bts2-chem-056",
    "book": "bts2",
    "grade": 9,
-   "chapter": "UNCLASS",
-   "topic": "UNCLASS",
+   "chapter": "Calculations",
+   "topic": "Purity and mass fraction",
    "difficulty": 2,
    "stem": "How many kilograms of pure iron (Fe) can be obtained from a 240 kg of sample which contains 20% impurities.",
    "options": [
@@ -1384,8 +1381,8 @@
    "id": "bts2-chem-057",
    "book": "bts2",
    "grade": 9,
-   "chapter": "UNCLASS",
-   "topic": "UNCLASS",
+   "chapter": "Calculations",
+   "topic": "Purity and mass fraction",
    "difficulty": 2,
    "stem": "What is the mass of MgO produced by magnesium which is obtained from 64 g of Mg sample with 25% impurities. (Mg:24, O:16) 2Mg + O2 → 2MgO",
    "options": [
@@ -1576,8 +1573,8 @@
    "id": "bts2-chem-065",
    "book": "bts2",
    "grade": 9,
-   "chapter": "UNCLASS",
-   "topic": "UNCLASS",
+   "chapter": "Metallurgy",
+   "topic": "Iron production",
    "difficulty": 2,
    "stem": "Iron is produced from its ore (Fe3O4) in the blast furnace. Which gas is produced as a waste product?",
    "options": [
