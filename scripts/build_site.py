@@ -197,6 +197,9 @@ def main() -> int:
     ach_src = BASE / "ach"
     if ach_src.is_dir():
         shutil.copytree(ach_src, DIST / "ach", dirs_exist_ok=True)
+    img_src = BASE / "img"
+    if img_src.is_dir():
+        shutil.copytree(img_src, DIST / "img", dirs_exist_ok=True)
     return 0
 
 

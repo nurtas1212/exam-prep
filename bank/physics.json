@@ -1,19 +1,4 @@
 {
- "meta": {
-  "title": "Физика · БТС-Чалышма",
-  "subtitle": "БТС-Чалышма · Физика",
-  "storageKey": "kzprep.physics.v1",
-  "filePrefix": "kzprep-physics",
-  "examCount": 20,
-  "practiceCount": 20,
-  "minutes": 36,
-  "planTitle": "20 вопросов · 36 минут",
-  "planBadge": "BTS",
-  "planNote": "Материалы ещё не загружены. Пришли архив BTS — вопросы появятся здесь.",
-  "headline": "Physics.\n20 вопросов · 36 минут.",
-  "intro": "Готовимся к экзамену 15 декабря. Материалы ещё не загружены: пришли учебник или архив BTS с ключами.",
-  "eyebrow": "9 класс · BTS"
- },
  "questions": [
   {
    "id": "bts2-phys-001",
@@ -1476,7 +1461,7 @@
    "chapter": "Сабит ағайдың деңгейі",
    "topic": "Static vs kinetic friction: box stays",
    "difficulty": 3,
-   "stem": "Context: a 10 kg box rests on the floor (g = 10 m/s^2). mu_s = 0.6, mu_k = 0.4. You push it horizontally with 50 N. What is the friction force?",
+   "stem": "Context: a 10 kg box rests on the floor (g = 10 m/s^2). mu_s = 0.6, mu_k = 0.4. You push it horizontally with 50 N. What is the friction force? Note: mu_s = coefficient of static friction (box at rest), mu_k = coefficient of kinetic friction (box sliding).",
    "options": [
     "40 N",
     "50 N",
@@ -1486,7 +1471,7 @@
    "answers": [
     1
    ],
-   "explanation": "Step 1: maximum static friction = mu_s x m x g = 0.6 x 10 x 10 = 60 N. Step 2: your 50 N is below the maximum, so the box does NOT move. Step 3: static friction adjusts to the push: friction = 50 N. Trap: 40 N is kinetic friction, it acts only once sliding starts.",
+   "explanation": "Step 1: maximum static friction = mu_s x m x g = 0.6 x 10 x 10 = 60 N. Step 2: your 50 N is below the maximum, so the box does NOT move. Step 3: static friction adjusts to the push: friction = 50 N. Trap: 40 N is kinetic friction, it acts only once sliding starts. Remember: mu_s = coefficient of static friction (friction while the box is at rest), mu_k = coefficient of kinetic friction (friction while the box slides).",
    "source": {
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
@@ -1500,7 +1485,7 @@
    "chapter": "Сабит ағайдың деңгейі",
    "topic": "Static vs kinetic friction: box slides",
    "difficulty": 3,
-   "stem": "Context: the same 10 kg box (mu_s = 0.6, mu_k = 0.4, g = 10 m/s^2) is now pushed with 80 N and it starts sliding. What is the friction force now?",
+   "stem": "Context: the same 10 kg box (mu_s = 0.6, mu_k = 0.4, g = 10 m/s^2) is now pushed with 80 N and it starts sliding. What is the friction force now? Note: mu_s = coefficient of static friction (box at rest), mu_k = coefficient of kinetic friction (box sliding).",
    "options": [
     "60 N",
     "80 N",
@@ -1510,7 +1495,7 @@
    "answers": [
     2
    ],
-   "explanation": "Step 1: 80 N exceeds the max static friction 60 N, so the box slides. Step 2: once sliding, friction is kinetic: mu_k x m x g = 0.4 x 10 x 10 = 40 N. Trap: 60 N was only the static limit before motion.",
+   "explanation": "Step 1: 80 N exceeds the max static friction 60 N, so the box slides. Step 2: once sliding, friction is kinetic: mu_k x m x g = 0.4 x 10 x 10 = 40 N. Trap: 60 N was only the static limit before motion. Remember: mu_s = coefficient of static friction (friction while the box is at rest), mu_k = coefficient of kinetic friction (friction while the box slides).",
    "source": {
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
@@ -1692,7 +1677,7 @@
    "chapter": "Сабит ағайдың деңгейі",
    "topic": "Stellar magnitudes: distance shift",
    "difficulty": 3,
-   "stem": "A star at 10 pc has apparent magnitude 4. The same star is moved to 40 pc (4 times farther). What is its new apparent magnitude?",
+   "stem": "A star at 10 pc has apparent magnitude 4. The same star is moved to 40 pc (4 times farther). What is its new apparent magnitude? Note: pc = parsec — a unit of distance used in astronomy; 10 pc is the standard distance for absolute magnitude, so at 10 pc apparent magnitude equals absolute magnitude.",
    "options": [
     "About 7",
     "About 5.5",
@@ -1702,7 +1687,7 @@
    "answers": [
     0
    ],
-   "explanation": "Step 1: brightness falls as 1/d^2, so at 4x distance it is 16 times dimmer. Step 2: 16 times dimmer = 3 magnitudes (100x = 5 mag, so 16x ≈ 3 mag; precisely delta-m = 5 x log10(4) ≈ 3.0). Step 3: new magnitude = 4 + 3 = 7. A bigger number means dimmer.",
+   "explanation": "Step 1: brightness falls as 1/d^2, so at 4x distance it is 16 times dimmer. Step 2: 16 times dimmer = 3 magnitudes (100x = 5 mag, so 16x ≈ 3 mag; precisely delta-m = 5 x log10(4) ≈ 3.0). Step 3: new magnitude = 4 + 3 = 7. A bigger number means dimmer. pc = parsec, the astronomy unit of distance (1 pc ≈ 3.26 light-years). At 40 pc the star is 4 times farther than at the standard 10 pc, so its light flux drops 16 times; the magnitude grows by 2.5*log10(16) ≈ 3, hence 4 + 3 = 7.",
    "source": {
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
@@ -1898,6 +1883,104 @@
    "source": {
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "stem": "Match the items. Column I: I — velocity, II — force, III — energy. Column II: a — m/s, b — N (newton), c — J (joule). Choose the correct combination.",
+   "options": [
+    "I-a, II-b, III-c",
+    "I-b, II-a, III-c",
+    "I-a, II-c, III-b",
+    "I-c, II-b, III-a"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Step 1: velocity is measured in m/s, so I-a. Step 2: force is measured in newtons, so II-b. Step 3: energy (and work) is measured in joules, so III-c. Combination: I-a, II-b, III-c.",
+   "id": "bts2-phys-079",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Matching and graph questions",
+   "difficulty": 3,
+   "source": {
+    "type": "custom",
+    "ref": "authored: matching/image practice",
+    "keySource": "authored"
+   }
+  },
+  {
+   "stem": "Match the items. Column I: I — Newton's first law, II — Newton's second law, III — Newton's third law. Column II: a — a body keeps its velocity when the net force is zero, b — acceleration is proportional to the net force (F = ma), c — forces act in equal opposite pairs. Choose the correct combination.",
+   "options": [
+    "I-b, II-a, III-c",
+    "I-a, II-c, III-b",
+    "I-a, II-b, III-c",
+    "I-c, II-b, III-a"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: the first law is inertia — velocity stays constant without net force, so I-a. Step 2: the second law gives F = ma, so II-b. Step 3: the third law is action–reaction pairs, so III-c. Combination: I-a, II-b, III-c.",
+   "id": "bts2-phys-080",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Matching and graph questions",
+   "difficulty": 3,
+   "source": {
+    "type": "custom",
+    "ref": "authored: matching/image practice",
+    "keySource": "authored"
+   }
+  },
+  {
+   "stem": "The graph shows velocity vs time: v rises in a straight line from 0 to 16 m/s in 8 s. What distance does the body cover in these 8 seconds?",
+   "options": [
+    "64 m",
+    "128 m",
+    "32 m",
+    "16 m"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Step 1: distance = area under the v–t graph. Step 2: the graph is a triangle with base 8 s and height 16 m/s. Step 3: area = 1/2 * 8 * 16 = 64 m.",
+   "image": "img/vt.svg",
+   "id": "bts2-phys-081",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Matching and graph questions",
+   "difficulty": 3,
+   "source": {
+    "type": "custom",
+    "ref": "authored: matching/image practice",
+    "keySource": "authored"
+   }
+  },
+  {
+   "stem": "The graph shows a constant force of 20 N acting for 3 s. What is the impulse of the force (change of momentum)?",
+   "options": [
+    "60 N*s",
+    "23 N*s",
+    "6.7 N*s",
+    "20 N*s"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Step 1: impulse = area under the F–t graph = F * t for a constant force. Step 2: 20 N * 3 s = 60 N*s.",
+   "image": "img/ft.svg",
+   "id": "bts2-phys-082",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Matching and graph questions",
+   "difficulty": 3,
+   "source": {
+    "type": "custom",
+    "ref": "authored: matching/image practice",
     "keySource": "authored"
    }
   }

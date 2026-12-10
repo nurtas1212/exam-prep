@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="300" viewBox="0 0 460 300">
+<rect width="460" height="300" fill="#ffffff"/>
+<line x1="60" y1="250" x2="420" y2="250" stroke="#111" stroke-width="2"/>
+<line x1="60" y1="250" x2="60" y2="30" stroke="#111" stroke-width="2"/>
+<polygon points="60,250 420,70 420,250" fill="#bcd7ff" stroke="#2456a6" stroke-width="2"/>
+<text x="400" y="52" font-family="Arial" font-size="18" fill="#111">16 m/s</text>
+<text x="380" y="272" font-family="Arial" font-size="18" fill="#111">8 s</text>
+<text x="18" y="45" font-family="Arial" font-size="18" fill="#111">v</text>
+<text x="425" y="255" font-family="Arial" font-size="18" fill="#111">t</text>
+<text x="150" y="170" font-family="Arial" font-size="15" fill="#2456a6">v grows linearly</text>
+</svg>

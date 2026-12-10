@@ -222,6 +222,16 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
       </table>
     </div>
   </section>
+  <section class="leaderboard" id="ownerPanel" hidden>
+    <h2>Панель владельца</h2>
+    <p class="lb-sub">Управление игроками в таблице лидеров и своим прогрессом. Видна только вам (ник Нұртас).</p>
+    <div class="lb-controls">
+      <button type="button" id="ownerRename">Переименовать игрока</button>
+      <button type="button" id="ownerDelete">Удалить игрока</button>
+      <button type="button" id="ownerReset">Сбросить мой прогресс</button>
+    </div>
+    <p class="lb-status" id="ownerStatus" role="status"></p>
+  </section>
 
 <main class="grid" id="grid"></main>
 
@@ -348,6 +358,54 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
       'Content-Type': 'application/json'
     }, extra || {});
   }
+  /* ---------- Owner panel (visible only to Нұртас) ---------- */
+  (function initOwnerPanel() {
+    const panel = document.getElementById('ownerPanel');
+    if (!panel) return;
+    const mine = canonicalNick(lbProfile(false).name);
+    if (!mine || nickKey(mine) !== nickKey('Нұртас')) return;
+    panel.hidden = false;
+    const status = document.getElementById('ownerStatus');
+    const say = t => { if (status) status.textContent = t; };
+    const restUrl = name => {
+      const cfg = lbConfig();
+      return cfg.enabled ? cfg.url + '/rest/v1/' + cfg.table + '?display_name=eq.' + encodeURIComponent(name) : null;
+    };
+    const refresh = async () => { try { const rows = await lbFetch(); if (rows) renderLeaderboard(rows, lbProfile(false).id, 'all'); } catch (e) { /* ignore */ } };
+    const bRename = document.getElementById('ownerRename');
+    const bDelete = document.getElementById('ownerDelete');
+    const bReset = document.getElementById('ownerReset');
+    if (bRename) bRename.addEventListener('click', async () => {
+      const oldName = canonicalNick(prompt('Старое имя игрока (из списка разрешённых):') || '');
+      if (!oldName) { say('Такое имя не в списке разрешённых.'); return; }
+      const newName = canonicalNick(prompt('Новое имя для игрока «' + oldName + '»:') || '');
+      if (!newName) { say('Новое имя должно быть из списка разрешённых.'); return; }
+      const url = restUrl(oldName);
+      if (!url) { say('Таблица лидеров не настроена.'); return; }
+      try {
+        const r = await fetch(url, { method: 'PATCH', headers: lbHeaders({ Prefer: 'return=representation' }), body: JSON.stringify({ display_name: newName }) });
+        say(r.ok ? 'Готово: ' + oldName + ' → ' + newName + '.' : 'Ошибка ' + r.status + ': сервер отклонил запрос (проверьте политики RLS в Supabase).');
+        if (r.ok) refresh();
+      } catch (e) { say('Сеть недоступна.'); }
+    });
+    if (bDelete) bDelete.addEventListener('click', async () => {
+      const name = canonicalNick(prompt('Имя игрока для удаления из таблицы:') || '');
+      if (!name) { say('Такое имя не в списке разрешённых.'); return; }
+      if (!confirm('Удалить игрока «' + name + '» из таблицы лидеров?')) return;
+      const url = restUrl(name);
+      if (!url) { say('Таблица лидеров не настроена.'); return; }
+      try {
+        const r = await fetch(url, { method: 'DELETE', headers: lbHeaders() });
+        say(r.ok ? 'Готово: игрок ' + name + ' удалён.' : 'Ошибка ' + r.status + ': сервер отклонил запрос (для удаления нужна DELETE-политика RLS в Supabase).');
+        if (r.ok) refresh();
+      } catch (e) { say('Сеть недоступна.'); }
+    });
+    if (bReset) bReset.addEventListener('click', () => {
+      if (!confirm('Сбросить весь ваш локальный прогресс по всем предметам?')) return;
+      SUBJECTS.forEach(s => { try { localStorage.removeItem(s.storageKey); } catch (e) { /* ignore */ } });
+      location.reload();
+    });
+  })();
   function aggregateLeaderboard() {
     let xp = 0, bestStreak = 0, totalCorrect = 0, totalAnswered = 0, subjectsStarted = 0;
     const unlocked = new Set();

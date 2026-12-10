@@ -1,1789 +1,1822 @@
 {
-  "meta": {
-    "title": "Химия · БТС-Чалышма",
-    "subtitle": "БТС-Чалышма · Химия",
-    "storageKey": "kzprep.chemistry.v1",
-    "filePrefix": "kzprep-chemistry",
-    "examCount": 20,
-    "practiceCount": 20,
-    "minutes": 36,
-    "planTitle": "20 вопросов · 36 минут",
-    "planBadge": "BTS",
-    "planNote": "Материалы ещё не загружены. Пришли архив BTS — вопросы появятся здесь.",
-    "headline": "Chemistry.\n20 вопросов · 36 минут.",
-    "intro": "Готовимся к экзамену 15 декабря. Материалы ещё не загружены: пришли учебник или архив BTS с ключами.",
-    "eyebrow": "9 класс · BTS"
+ "questions": [
+  {
+   "id": "bts2-chem-001",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "oxygen",
+   "topic": "oxygen",
+   "difficulty": 2,
+   "stem": "Which one of the following is TRUE about oxidation number?",
+   "options": [
+    "Hydrogen(H) has an oxidation state -2 in compounds",
+    "Oxidation state of an individual atom is 0",
+    "The total oxidation state of all atoms in a neutral compound is 1",
+    "The total oxidation state of all atoms in ion is equal to 0",
+    "Oxygen(O) generally has an oxidation state +2 in compounds"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q21",
+    "key": "xlsx"
+   }
   },
-  "questions": [
-    {
-      "id": "bts2-chem-001",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "oxygen",
-      "topic": "oxygen",
-      "difficulty": 2,
-      "stem": "Which one of the following is TRUE about oxidation number?",
-      "options": [
-        "Hydrogen(H) has an oxidation state -2 in compounds",
-        "Oxidation state of an individual atom is 0",
-        "The total oxidation state of all atoms in a neutral compound is 1",
-        "The total oxidation state of all atoms in ion is equal to 0",
-        "Oxygen(O) generally has an oxidation state +2 in compounds"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2091 Q21",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-002",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "oxidation",
-      "topic": "oxidation",
-      "difficulty": 2,
-      "stem": "Determine the oxidation number of Manganese (Mn) in potassium manganate K2MnO4?",
-      "options": [
-        "+7",
-        "+6",
-        "+5",
-        "+4",
-        "+3"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2091 Q22",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-003",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "reaction",
-      "topic": "reaction",
-      "difficulty": 2,
-      "stem": "Which half-reaction correctly represents an oxidation?",
-      "options": [
-        "Fe(s) = Fe2+ (aq) + 2e-",
-        "Fe2+ (aq) = Fe(s) + 2e-",
-        "Fe(s) + 2e- = Fe2+ (aq)",
-        "Fe2+ (aq) + 2e- = Fe(s)",
-        "Fe(s) - 3e- = Fe2+ (aq)"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2091 Q23",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-004",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "reaction",
-      "topic": "reaction",
-      "difficulty": 2,
-      "stem": "Which one of the following NOT a REDOX reaction?",
-      "options": [
-        "C+O2 = CO2",
-        "KMnO4 + K2SO3 + H2O = MnO2 + K2SO4 + KOH",
-        "KOH +HCl =KCl+H2O",
-        "Na + FeCl2 = NaCl + Fe",
-        "Cu + HNO3 = Cu(NO3)2 + NO + H2O"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2091 Q24",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-005",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "reaction",
-      "topic": "reaction",
-      "difficulty": 2,
-      "stem": "In an oxidation-reduction reaction, reduction defined as …",
-      "options": [
-        "Loss of protons",
-        "Gain of protons",
-        "Loss of electrons",
-        "Gain of electrons",
-        "Transfer of electrons"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2091 Q26",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-006",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "reaction",
-      "topic": "reaction",
-      "difficulty": 2,
-      "stem": "6NaOH +3Cl2 = 5NaCl + NaClO2 + 3H2O In the given reaction, which element (s) is/are both oxidized and reduced at the same time?",
-      "options": [
-        "Cl",
-        "O",
-        "H",
-        "Na",
-        "Cl and O"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2091 Q27",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-007",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "reaction",
-      "topic": "reaction",
-      "difficulty": 2,
-      "stem": "According to the following reaction KClO3 (aq) + H2S(g) = KCl(aq) + S(s) + H2O(l) What is the sum of coefficients?",
-      "options": [
-        "14",
-        "12",
-        "13",
-        "7",
-        "11"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2091 Q28",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-008",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "Which one of the statements is TRUE about metals? I. 80% of elements in the Periodic Table are metals II. All metals have same melting point III. Metals have different value of hardness and malleability IV. All metals are solid at room temperature except mercury",
-      "options": [
-        "Only I",
-        "I, II and III",
-        "II, III and IV",
-        "I, II and IV",
-        "All of the above"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2091 Q29",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-009",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "What property of metal makes it easy to be shaped?",
-      "options": [
-        "The free movement of electrons",
-        "The quantity of electrons of metal",
-        "The valance electrons of metal",
-        "Formation of metallic lattice",
-        "Stability of electrons"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2091 Q31",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-010",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "Where are the ferrous (black) metallurgy factories are located in Kazakhstan? I. Temirtau II. Lisakovsk III. Kashagan IV. Ekibastuz",
-      "options": [
-        "II and III",
-        "I and III",
-        "IV and II",
-        "1 and II",
-        "All of them"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2091 Q32",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-011",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Metals and alloys",
-      "topic": "Alloys: bronze",
-      "difficulty": 2,
-      "stem": "Find the composition of bronze",
-      "options": [
-        "Copper and Tin",
-        "Copper and Zinc",
-        "Iron and Nickel",
-        "Iron and Chromiun",
-        "Nickel and Titanium"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2091 Q33",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-012",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "carbon",
-      "topic": "carbon",
-      "difficulty": 2,
-      "stem": "Cast iron iron - 95%, carbon 5% Steel iron - 99%, carbon 1% What is the mass of steel that is produced from 1000 kg of cast iron. Round to integer number.",
-      "options": [
-        "950 kg",
-        "955 kg",
-        "960 kg",
-        "965 kg",
-        "970 kg"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2091 Q34",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-013",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "Which one of the statements below describes the flotation process",
-      "options": [
-        "Using magnetic properties of certain ferromagnetic metals",
-        "Separation of dirrerent minerals using their tendency to sink",
-        "Reduction process with more active metals",
-        "Using electrodes to get pure metal",
-        "None of the above"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2091 Q35",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-014",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "electrolysis",
-      "topic": "electrolysis",
-      "difficulty": 2,
-      "stem": "How many grams of Sodium (Na) can be obtained from electrolysis of 62 kg of Na2O? The mass percentage of impurities in Na2O is 50%. 2Na2O(molten)  4Na(s) + O2(g)",
-      "options": [
-        "23 kg",
-        "46 kg",
-        "31 kg",
-        "11,5 kg",
-        "62 kg"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2091 Q36",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-015",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Calculations",
-      "topic": "Purity and mass fraction",
-      "difficulty": 2,
-      "stem": "CaCO3(s)  CaO(s) + CO2(g) Find percentage of impurities in 125 g of CaCO3, if 22,4 L of CO2 gas at STP might be produced from the decomposition of CaCO3.",
-      "options": [
-        "30",
-        "25",
-        "20",
-        "40",
-        "50"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2091 Q37",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-016",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "Identify the order with an increase in the metallic properties?",
-      "options": [
-        "Li < Na < K < Rb < Cs",
-        "Na < K < Li < Cs < Rb",
-        "Li < Rb < Cs < K < Na",
-        "Cs < Rb < K < Na < Li",
-        "Li< Na < K < Cs < Rb"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2091 Q38",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-017",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "solution",
-      "topic": "solution",
-      "difficulty": 2,
-      "stem": "If we put a piece of Sodium (Na) into water, a gas would be released. What is the released gas and color of the solution after adding the phenolphthalein to it?",
-      "options": [
-        "H2 and violet",
-        "H2 and colorless",
-        "H2 and blue",
-        "O2 and red",
-        "O2 and blue"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2091 Q39",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-018",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "base",
-      "topic": "base",
-      "difficulty": 2,
-      "stem": "I. Cannot be found in elemental form in nature II. Have one valence electron III. Can react with amphoteric base solution IV. Can react with water Which of statement(s) is/are true for alkali metals?",
-      "options": [
-        "I only",
-        "II and III",
-        "I, II, and IV",
-        "II and IV",
-        "All of them"
-      ],
-      "answers": [
-        4
-      ],
-      "explanation": "Correct answer: E.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2021 2091 Q40",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-019",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "oxidation",
-      "topic": "oxidation",
-      "difficulty": 2,
-      "stem": "Iron has oxidation states II and III. What does term “oxidation state” mean?",
-      "options": [
-        "Element’s tendency to donate or accept electrons to stabilize their last energy level of electrons",
-        "Element’s tendency to donate electrons to stabilize their last energy level of electrons",
-        "Element’s tendency to accept electrons to stabilize their last energy level of electrons",
-        "Element’s tendency to upgrade electrons to stabilize their last energy level of electrons"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q1",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-020",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "oxidation",
-      "topic": "oxidation",
-      "difficulty": 2,
-      "stem": "What is oxidation state of Aluminium in its compounds",
-      "options": [
-        "0",
-        "+1",
-        "+2",
-        "+3"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q2",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-021",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "oxidation",
-      "topic": "oxidation",
-      "difficulty": 2,
-      "stem": "Find oxidation state of Manganese (Mn) in K2MnO4",
-      "options": [
-        "+2",
-        "+4",
-        "+5",
-        "+6"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q3",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-022",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "oxidation",
-      "topic": "oxidation",
-      "difficulty": 2,
-      "stem": "Choose correct statements I. Oxidation is process of losing electrons II. Reduction is process of losing electrons III. Reduction is process of gaining electrons IV. Oxidation is process of gaining electrons",
-      "options": [
-        "II and IV",
-        "I and III",
-        "Only I",
-        "None of the above"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q4",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-023",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "sulfur",
-      "topic": "sulfur",
-      "difficulty": 2,
-      "stem": "Find oxidation state of Sulfur (S) in SO4 -2",
-      "options": [
-        "-2",
-        "+2",
-        "+4",
-        "+6"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q5",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-024",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Redox reactions",
-      "topic": "Oxidizer and reducer",
-      "difficulty": 2,
-      "stem": "Choose correct statements I. Oxidizing agent is substance which oxidizes other substance by reducing itself II. Oxidizing agent is substance which reduces other substance by oxidizing itself III. Reducing agent is substance which oxidizes other substance by reducing itself IV. Reducing agent is substance which reduces other substance by oxidizing itself",
-      "options": [
-        "I and IV",
-        "I and III",
-        "II and III",
-        "Only I"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q6",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-025",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "reaction",
-      "topic": "reaction",
-      "difficulty": 2,
-      "stem": "Find oxidizing agent in the following reaction Cu(NO3)2 + Zn  Zn(NO3)2 + Cu",
-      "options": [
-        "Zn",
-        "Cu",
-        "N",
-        "O"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q7",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-026",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "reaction",
-      "topic": "reaction",
-      "difficulty": 2,
-      "stem": "6KOH + 3Br2 → 5KBr + KBrO3+ 3H2O In the given reaction, which element is both oxidized and reduced at the same time?",
-      "options": [
-        "Br",
-        "O",
-        "H",
-        "K"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q8",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-027",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "reaction",
-      "topic": "reaction",
-      "difficulty": 2,
-      "stem": "What is the change in oxidation state of nitrogen (N) in the following redox reaction? 4NH3 + 5O2 → 4NO + 6H2O",
-      "options": [
-        "N0  N-3",
-        "N-3  N+2",
-        "N+3  N+2",
-        "N+4  N+2"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q9",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-028",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "reaction",
-      "topic": "reaction",
-      "difficulty": 2,
-      "stem": "In which of the following reactions does an oxidation-reduction occur?",
-      "options": [
-        "Mg + 2HCl → MgCl2 + H2",
-        "AgNO3+ NaCl → AgCl + NaNO3",
-        "H2SO4+ Ca(OH)2 → CaSO4 + 2H2O",
-        "CO2+ NaOH → NaHCO3"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q10",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-029",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "Which statement is/are true for metals",
-      "options": [
-        "They are good conductors of electricity.",
-        "They have a metallic, shiny color.",
-        "They can be hammered into sheets and drawn into wires.",
-        "All of the above"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q11",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-030",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "acid",
-      "topic": "acid",
-      "difficulty": 2,
-      "stem": "Which one of the following reactions is not essential for metals?",
-      "options": [
-        "Metal + dilute acid",
-        "Metal + Oxygen (O2)",
-        "Metal + Hydrogen (H2)",
-        "Metal + concentrated acid"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q12",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-031",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "Which of the following descriptions best describes the term “alloy”?",
-      "options": [
-        "Homogeneous mixture of non-metals",
-        "Homogeneous mixture of liquids",
-        "Homogeneous mixture of gases",
-        "Homogeneous mixture of different metals"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q13",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-032",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Metals and alloys",
-      "topic": "Steel uses",
-      "difficulty": 2,
-      "stem": "Which one of the following areas of usage is not essential for steel?",
-      "options": [
-        "Construction",
-        "Transport",
-        "Packaging",
-        "Clothes"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q15",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-033",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "Which one of the followings is NOT type of metallic lattice?",
-      "options": [
-        "Body centered cubic",
-        "Face centered cubic",
-        "Hexagonal closest packing",
-        "Nonpolar covalent"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q16",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-034",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Metals and alloys",
-      "topic": "Alloys: bronze",
-      "difficulty": 2,
-      "stem": "What are the main components of Bronze",
-      "options": [
-        "Cu, Fe",
-        "Zn, Ca",
-        "Mg, Ni",
-        "Cu, Sn"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D — Cu, Sn. Bronze is an alloy of copper and tin.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q17",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-035",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "Which one of the following statements describes environmental effect of mining processes? Mining factories give majority of income to Kazakhstan by selling metals and their ores...",
-      "options": [
-        "While extracting metal factories produce chemical pollutants only to air.",
-        "While extracting metal factories produce chemical pollutants which are recycled thus factories are environmentally safe.",
-        "While extracting metal factories produce chemical pollutants only to air and soil. Water is safe from environmental effects of chemical pollutants in mining factories.",
-        "While extracting metal factories produce chemical pollutants to air, soil and water."
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q18",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-036",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "acid",
-      "topic": "acid",
-      "difficulty": 2,
-      "stem": "Calculate the volume of a gas (at STP) obtained at the end of reaction of 100 g of CaCO3 containing 20% impurities in reaction with excess hydrochloric acid HCl CaCO3 + 2HCl  CaCl2 + H2O + CO2",
-      "options": [
-        "22.4 L",
-        "11,2 L",
-        "5,6 L",
-        "17,92 L"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q19",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-037",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "oxide",
-      "topic": "oxide",
-      "difficulty": 2,
-      "stem": "When 40 g of iron is reacted with excess oxygen. 40 g of iron (III) oxide (Fe2O3) is formed. What is percent of impurities in iron sample ? Fe = 56, O = 16 4Fe + 3O2  2Fe2O3",
-      "options": [
-        "10",
-        "20",
-        "30",
-        "40 2 PERIODIC TABLE"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2022 2093 Q20",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-038",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "alkali",
-      "topic": "alkali",
-      "difficulty": 2,
-      "stem": "What is the oxidation state of Alkali metals: Li, Na, K?",
-      "options": [
-        "-3",
-        "+1",
-        "+2",
-        "-1"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2091 Q21",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-039",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "Which property is NOT considered a typical metallic property?",
-      "options": [
-        "good conductors of electricity",
-        "can be drawn into wires",
-        "they are brittle",
-        "malleable (can be hammered into shape)"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2091 Q22",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-040",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "What are types of metallurgy?",
-      "options": [
-        "Black and white",
-        "Pure and impure",
-        "Colored and colorless",
-        "Ferrous and non-ferrous"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2091 Q23",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-041",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "Indicate the group of metals only.",
-      "options": [
-        "Brass, Bromine, Calcium",
-        "Steel, Carbon, iron",
-        "Cobalt, Copper, Nickel",
-        "Sodium, Sulfur, Potassium"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2091 Q24",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-042",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "oxidation",
-      "topic": "oxidation",
-      "difficulty": 2,
-      "stem": "Find the oxidation state of C in CaCO3?",
-      "options": [
-        "-3",
-        "+2",
-        "+4",
-        "-4"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2091 Q25",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-043",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "salt",
-      "topic": "salt",
-      "difficulty": 2,
-      "stem": "Which name is given to mixtures of metals?",
-      "options": [
-        "alloys",
-        "compounds",
-        "ores",
-        "salts"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2091 Q26",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-044",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "oxide",
-      "topic": "oxide",
-      "difficulty": 2,
-      "stem": "Aluminum reacts with Chromium (III) oxide as shown. Cr2O3 + 2Al → 2Cr + Al2O3 Which statement about this reaction is correct?",
-      "options": [
-        "Aluminum is oxidized.",
-        "Aluminum oxide is reduced.",
-        "Chromium (III) oxide is a reducing agent.",
-        "Chromium is oxidized."
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2091 Q27",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-045",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "oxidation",
-      "topic": "oxidation",
-      "difficulty": 2,
-      "stem": "In the reduction process, the oxidation state (charge) of an element ______ ?",
-      "options": [
-        "Increases",
-        "Decreases",
-        "Remains constant",
-        "Can increase or decrease depending on the element"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2091 Q28",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-046",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "Stainless steel is an alloy of iron and other metals. It is strong and does not rust but it costs much more than normal steel. What are the other components of stainless steel?",
-      "options": [
-        "Chromium, Nickel",
-        "Gold, Nickel",
-        "Copper, Zinc",
-        "Carbon, Chromium"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2091 Q29",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-047",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "Valence electrons in metals can move freely between ions and form ____. This phenomenon is called metallic bond.",
-      "options": [
-        "electron sea",
-        "metallic lattice",
-        "shape of metal",
-        "covalent bond"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2091 Q30",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-048",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "What is the name of the method of separation of minerals from waste materials in metallurgy?",
-      "options": [
-        "Hydrotreatment",
-        "Fluctuation",
-        "Oxidation",
-        "Flotation"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2091 Q31",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-049",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "reaction",
-      "topic": "reaction",
-      "difficulty": 2,
-      "stem": "Which of the following is an example of a redox reaction?",
-      "options": [
-        "2H2 + O2 → 2H2O",
-        "2NaCl + Pb(NO3)2 → PbCl2 + 2NaNO3",
-        "CaO+ 2HCl → CaCl2 + H2O",
-        "2NaOH + H2SO4 → 2H2O + Na2SO4"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2091 Q32",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-050",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "Which property do all metals have?",
-      "options": [
-        "They are soluble in water.",
-        "They conduct electricity.",
-        "They have low densities.",
-        "They are attracted to a magnet"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2091 Q33",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-051",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "reaction",
-      "topic": "reaction",
-      "difficulty": 2,
-      "stem": "How many electrons are transferred in the following redox reaction. N+5 → N-",
-      "options": [
-        "2",
-        "4",
-        "5",
-        "6"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2091 Q34",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-053",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "reaction",
-      "topic": "reaction",
-      "difficulty": 2,
-      "stem": "Balance the following redox reaction. What is the sum of all coefficients? _ CO + _ Fe2O3 → _ Fe + _ CO2",
-      "options": [
-        "7",
-        "9",
-        "5",
-        "6"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2091 Q37",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-054",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "Brass is used in electrical equipment. It is made of two metals: ___1___ and ___2___. Together they form ___3___. 1 2 3",
-      "options": [
-        "Copper Iron a Covalent compound",
-        "Iron Zinc an Alloy",
-        "Copper Zinc an Alloy",
-        "Iron Carbon a Polymer"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2091 Q38",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-055",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Calculations",
-      "topic": "Purity and mass fraction",
-      "difficulty": 2,
-      "stem": "How many grams of pure iron (Fe) can be obtained from a 240 kg of sample which contains 20% impurities.",
-      "options": [
-        "220 kg",
-        "92 kg",
-        "192 kg",
-        "48 kg"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2091 Q39",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-056",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Calculations",
-      "topic": "Purity and mass fraction",
-      "difficulty": 2,
-      "stem": "How many kilograms of pure iron (Fe) can be obtained from a 240 kg of sample which contains 20% impurities.",
-      "options": [
-        "220 kg",
-        "92 kg",
-        "192 kg",
-        "48 kg"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2092 Q36",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-057",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Calculations",
-      "topic": "Purity and mass fraction",
-      "difficulty": 2,
-      "stem": "What is the mass of MgO produced by magnesium which is obtained from 64 g of Mg sample with 25% impurities. (Mg:24, O:16) 2Mg + O2 → 2MgO",
-      "options": [
-        "48g",
-        "80g",
-        "27g",
-        "40g"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2023 2092 Q38",
-        "key": "xlsx"
-      }
-    },
-    {
-      "id": "bts2-chem-058",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "acid",
-      "topic": "acid",
-      "difficulty": 2,
-      "stem": "What is the oxidation state of carbon in oxalic acid H2C2O4?",
-      "options": [
-        "+3",
-        "-3",
-        "+4",
-        "-4"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2093kz Q1",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-chem-059",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "oxidation",
-      "topic": "oxidation",
-      "difficulty": 2,
-      "stem": "Which element has variable oxidation states in its compounds?",
-      "options": [
-        "sodium",
-        "magnesium",
-        "copper",
-        "zinc"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2093kz Q2",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-chem-060",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "reaction",
-      "topic": "reaction",
-      "difficulty": 2,
-      "stem": "Which of the following reactions is a reduction process?",
-      "options": [
-        "Ca → Ca2+ + 2e-",
-        "Na – e- → Na+",
-        "H2 → 2H+ + 2e-",
-        "Br2 + 2e- → 2Br-"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2093kz Q3",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-chem-061",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "reaction",
-      "topic": "reaction",
-      "difficulty": 2,
-      "stem": "Which reaction is not redox?",
-      "options": [
-        "CaSO3 → CaO + SO2",
-        "2H2 + O2 → 2H2O",
-        "H2 + Cl2 → 2HCl",
-        "2NaBr + Cl2 → 2NaCl + Br2"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2093kz Q4",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-chem-062",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "reaction",
-      "topic": "reaction",
-      "difficulty": 2,
-      "stem": "Which one is oxidizer in the following redox reaction? FeO(s) + C(s) → Fe(s) + CO(g)",
-      "options": [
-        "FeO",
-        "C",
-        "Fe",
-        "CO"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2093kz Q5",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-chem-063",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "reaction",
-      "topic": "reaction",
-      "difficulty": 2,
-      "stem": "What is the coefficient in front of oxidizer in the given unbalanced redox reaction? __C + __HNO3 → __CO2 + __NO2 + __H2O",
-      "options": [
-        "2",
-        "3",
-        "4",
-        "5"
-      ],
-      "answers": [
-        2
-      ],
-      "explanation": "Correct answer: C.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2093kz Q6",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-chem-064",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "What is a metallic bond?",
-      "options": [
-        "The electrostatic attraction between positive metal ions and a sea of delocalized electrons",
-        "The bond formed by the sharing of electrons between non-metal atoms",
-        "The attraction between oppositely charged ions",
-        "The overlap of atomic orbitals to form a covalent bond"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2093kz Q7",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-chem-065",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "Metallurgy",
-      "topic": "Iron production",
-      "difficulty": 2,
-      "stem": "Iron is produced from its ore (Fe3O4) in the blast furnace. Which gas is produced as a waste product?",
-      "options": [
-        "CO2",
-        "H2",
-        "O2",
-        "N2"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2093kz Q8",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-chem-066",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "Which characteristic of metallic bonds gives metals their malleability?",
-      "options": [
-        "Fixed position of ions",
-        "Ability of layers to slide over each other",
-        "High melting point",
-        "Strength of ionic bonds"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2093kz Q9",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-chem-067",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "Which of the following metals reacts vigorously with water?",
-      "options": [
-        "Copper",
-        "Sodium",
-        "Aluminum",
-        "Iron"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2093kz Q10",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-chem-068",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "What is the main advantage of using alloys over pure metals?",
-      "options": [
-        "Alloys are less expensive than pure metals",
-        "Alloys have improved mechanical properties, such as strength and resistance",
-        "Alloys are more abundant in nature so they are purified by reduction methods",
-        "Alloys are lighter than all metals so they are used in the different fields"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2093kz Q11",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-chem-069",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "oxide",
-      "topic": "oxide",
-      "difficulty": 2,
-      "stem": "All metals can be extracted from their ores by heating metal oxides with carbon except",
-      "options": [
-        "Fe",
-        "Zn",
-        "Cu",
-        "Ca"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2093kz Q12",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-chem-070",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "oxide",
-      "topic": "oxide",
-      "difficulty": 2,
-      "stem": "Sodium hydroxide (NaOH) reacts with all the given below except",
-      "options": [
-        "HCl",
-        "CO2",
-        "Al",
-        "Fe"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2093kz Q14",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-chem-071",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "carbon",
-      "topic": "carbon",
-      "difficulty": 2,
-      "stem": "In Kazakhstan, aluminum plant is located in Pavlodar city. Which method is used to extract aluminum from its ores?",
-      "options": [
-        "Combustion",
-        "Electrolysis",
-        "Reduction with carbon",
-        "Distillation"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2093kz Q16",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-chem-072",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "oxide",
-      "topic": "oxide",
-      "difficulty": 2,
-      "stem": "What happens when water is added to CaO?",
-      "options": [
-        "It forms calcium carbonate and water",
-        "It produces calcium hydroxide and releases heat",
-        "It forms gypsum",
-        "It forms a precipitate of calcium sulfate"
-      ],
-      "answers": [
-        1
-      ],
-      "explanation": "Correct answer: B.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2093kz Q17",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-chem-073",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "alkali",
-      "topic": "alkali",
-      "difficulty": 2,
-      "stem": "General formula of oxides and hydroxides for alkali metals? Oxides Hydroxides",
-      "options": [
-        "X2O XOH",
-        "X2O X(OH)2",
-        "XO XOH",
-        "XO X(OH)2"
-      ],
-      "answers": [
-        0
-      ],
-      "explanation": "Correct answer: A.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2093kz Q18",
-        "key": "derived"
-      }
-    },
-    {
-      "id": "bts2-chem-074",
-      "book": "bts2",
-      "grade": 9,
-      "chapter": "metal",
-      "topic": "metal",
-      "difficulty": 2,
-      "stem": "Which of the following best describes cast iron?",
-      "options": [
-        "An alloy with a low percentage of carbon and high ductility",
-        "A pure form of iron",
-        "A non-metallic material",
-        "An alloy with a high percentage of carbon"
-      ],
-      "answers": [
-        3
-      ],
-      "explanation": "Correct answer: D.",
-      "source": {
-        "type": "bts",
-        "ref": "BTS-2 2024 2093kz Q20",
-        "key": "derived"
-      }
-    }
-  ]
+  {
+   "id": "bts2-chem-002",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "oxidation",
+   "topic": "oxidation",
+   "difficulty": 2,
+   "stem": "Determine the oxidation number of Manganese (Mn) in potassium manganate K2MnO4?",
+   "options": [
+    "+7",
+    "+6",
+    "+5",
+    "+4",
+    "+3"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q22",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-003",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "reaction",
+   "topic": "reaction",
+   "difficulty": 2,
+   "stem": "Which half-reaction correctly represents an oxidation?",
+   "options": [
+    "Fe(s) = Fe2+ (aq) + 2e-",
+    "Fe2+ (aq) = Fe(s) + 2e-",
+    "Fe(s) + 2e- = Fe2+ (aq)",
+    "Fe2+ (aq) + 2e- = Fe(s)",
+    "Fe(s) - 3e- = Fe2+ (aq)"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q23",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-004",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "reaction",
+   "topic": "reaction",
+   "difficulty": 2,
+   "stem": "Which one of the following NOT a REDOX reaction?",
+   "options": [
+    "C+O2 = CO2",
+    "KMnO4 + K2SO3 + H2O = MnO2 + K2SO4 + KOH",
+    "KOH +HCl =KCl+H2O",
+    "Na + FeCl2 = NaCl + Fe",
+    "Cu + HNO3 = Cu(NO3)2 + NO + H2O"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q24",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-005",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "reaction",
+   "topic": "reaction",
+   "difficulty": 2,
+   "stem": "In an oxidation-reduction reaction, reduction defined as …",
+   "options": [
+    "Loss of protons",
+    "Gain of protons",
+    "Loss of electrons",
+    "Gain of electrons",
+    "Transfer of electrons"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q26",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-006",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "reaction",
+   "topic": "reaction",
+   "difficulty": 2,
+   "stem": "6NaOH +3Cl2 = 5NaCl + NaClO2 + 3H2O In the given reaction, which element (s) is/are both oxidized and reduced at the same time?",
+   "options": [
+    "Cl",
+    "O",
+    "H",
+    "Na",
+    "Cl and O"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q27",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-007",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "reaction",
+   "topic": "reaction",
+   "difficulty": 2,
+   "stem": "According to the following reaction KClO3 (aq) + H2S(g) = KCl(aq) + S(s) + H2O(l) What is the sum of coefficients?",
+   "options": [
+    "14",
+    "12",
+    "13",
+    "7",
+    "11"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q28",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-008",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "Which one of the statements is TRUE about metals? I. 80% of elements in the Periodic Table are metals II. All metals have same melting point III. Metals have different value of hardness and malleability IV. All metals are solid at room temperature except mercury",
+   "options": [
+    "Only I",
+    "I, II and III",
+    "II, III and IV",
+    "I, II and IV",
+    "All of the above"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q29",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-009",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "What property of metal makes it easy to be shaped?",
+   "options": [
+    "The free movement of electrons",
+    "The quantity of electrons of metal",
+    "The valance electrons of metal",
+    "Formation of metallic lattice",
+    "Stability of electrons"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q31",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-010",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "Where are the ferrous (black) metallurgy factories are located in Kazakhstan? I. Temirtau II. Lisakovsk III. Kashagan IV. Ekibastuz",
+   "options": [
+    "II and III",
+    "I and III",
+    "IV and II",
+    "1 and II",
+    "All of them"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q32",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-011",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Metals and alloys",
+   "topic": "Alloys: bronze",
+   "difficulty": 2,
+   "stem": "Find the composition of bronze",
+   "options": [
+    "Copper and Tin",
+    "Copper and Zinc",
+    "Iron and Nickel",
+    "Iron and Chromiun",
+    "Nickel and Titanium"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q33",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-012",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "carbon",
+   "topic": "carbon",
+   "difficulty": 2,
+   "stem": "Cast iron iron - 95%, carbon 5% Steel iron - 99%, carbon 1% What is the mass of steel that is produced from 1000 kg of cast iron. Round to integer number.",
+   "options": [
+    "950 kg",
+    "955 kg",
+    "960 kg",
+    "965 kg",
+    "970 kg"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q34",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-013",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "Which one of the statements below describes the flotation process",
+   "options": [
+    "Using magnetic properties of certain ferromagnetic metals",
+    "Separation of dirrerent minerals using their tendency to sink",
+    "Reduction process with more active metals",
+    "Using electrodes to get pure metal",
+    "None of the above"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q35",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-014",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "electrolysis",
+   "topic": "electrolysis",
+   "difficulty": 2,
+   "stem": "How many grams of Sodium (Na) can be obtained from electrolysis of 62 kg of Na2O? The mass percentage of impurities in Na2O is 50%. 2Na2O(molten)  4Na(s) + O2(g)",
+   "options": [
+    "23 kg",
+    "46 kg",
+    "31 kg",
+    "11,5 kg",
+    "62 kg"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q36",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-015",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Calculations",
+   "topic": "Purity and mass fraction",
+   "difficulty": 2,
+   "stem": "CaCO3(s)  CaO(s) + CO2(g) Find percentage of impurities in 125 g of CaCO3, if 22,4 L of CO2 gas at STP might be produced from the decomposition of CaCO3.",
+   "options": [
+    "30",
+    "25",
+    "20",
+    "40",
+    "50"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q37",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-016",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "Identify the order with an increase in the metallic properties?",
+   "options": [
+    "Li < Na < K < Rb < Cs",
+    "Na < K < Li < Cs < Rb",
+    "Li < Rb < Cs < K < Na",
+    "Cs < Rb < K < Na < Li",
+    "Li< Na < K < Cs < Rb"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q38",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-017",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "solution",
+   "topic": "solution",
+   "difficulty": 2,
+   "stem": "If we put a piece of Sodium (Na) into water, a gas would be released. What is the released gas and color of the solution after adding the phenolphthalein to it?",
+   "options": [
+    "H2 and violet",
+    "H2 and colorless",
+    "H2 and blue",
+    "O2 and red",
+    "O2 and blue"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q39",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-018",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "base",
+   "topic": "base",
+   "difficulty": 2,
+   "stem": "I. Cannot be found in elemental form in nature II. Have one valence electron III. Can react with amphoteric base solution IV. Can react with water Which of statement(s) is/are true for alkali metals?",
+   "options": [
+    "I only",
+    "II and III",
+    "I, II, and IV",
+    "II and IV",
+    "All of them"
+   ],
+   "answers": [
+    4
+   ],
+   "explanation": "Correct answer: E.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q40",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-019",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "oxidation",
+   "topic": "oxidation",
+   "difficulty": 2,
+   "stem": "Iron has oxidation states II and III. What does term “oxidation state” mean?",
+   "options": [
+    "Element’s tendency to donate or accept electrons to stabilize their last energy level of electrons",
+    "Element’s tendency to donate electrons to stabilize their last energy level of electrons",
+    "Element’s tendency to accept electrons to stabilize their last energy level of electrons",
+    "Element’s tendency to upgrade electrons to stabilize their last energy level of electrons"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q1",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-020",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "oxidation",
+   "topic": "oxidation",
+   "difficulty": 2,
+   "stem": "What is oxidation state of Aluminium in its compounds",
+   "options": [
+    "0",
+    "+1",
+    "+2",
+    "+3"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q2",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-021",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "oxidation",
+   "topic": "oxidation",
+   "difficulty": 2,
+   "stem": "Find oxidation state of Manganese (Mn) in K2MnO4",
+   "options": [
+    "+2",
+    "+4",
+    "+5",
+    "+6"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q3",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-022",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "oxidation",
+   "topic": "oxidation",
+   "difficulty": 2,
+   "stem": "Choose correct statements I. Oxidation is process of losing electrons II. Reduction is process of losing electrons III. Reduction is process of gaining electrons IV. Oxidation is process of gaining electrons",
+   "options": [
+    "II and IV",
+    "I and III",
+    "Only I",
+    "None of the above"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q4",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-023",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "sulfur",
+   "topic": "sulfur",
+   "difficulty": 2,
+   "stem": "Find oxidation state of Sulfur (S) in SO4 -2",
+   "options": [
+    "-2",
+    "+2",
+    "+4",
+    "+6"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q5",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-024",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Redox reactions",
+   "topic": "Oxidizer and reducer",
+   "difficulty": 2,
+   "stem": "Choose correct statements I. Oxidizing agent is substance which oxidizes other substance by reducing itself II. Oxidizing agent is substance which reduces other substance by oxidizing itself III. Reducing agent is substance which oxidizes other substance by reducing itself IV. Reducing agent is substance which reduces other substance by oxidizing itself",
+   "options": [
+    "I and IV",
+    "I and III",
+    "II and III",
+    "Only I"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q6",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-025",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "reaction",
+   "topic": "reaction",
+   "difficulty": 2,
+   "stem": "Find oxidizing agent in the following reaction Cu(NO3)2 + Zn  Zn(NO3)2 + Cu",
+   "options": [
+    "Zn",
+    "Cu",
+    "N",
+    "O"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q7",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-026",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "reaction",
+   "topic": "reaction",
+   "difficulty": 2,
+   "stem": "6KOH + 3Br2 → 5KBr + KBrO3+ 3H2O In the given reaction, which element is both oxidized and reduced at the same time?",
+   "options": [
+    "Br",
+    "O",
+    "H",
+    "K"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q8",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-027",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "reaction",
+   "topic": "reaction",
+   "difficulty": 2,
+   "stem": "What is the change in oxidation state of nitrogen (N) in the following redox reaction? 4NH3 + 5O2 → 4NO + 6H2O",
+   "options": [
+    "N0  N-3",
+    "N-3  N+2",
+    "N+3  N+2",
+    "N+4  N+2"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q9",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-028",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "reaction",
+   "topic": "reaction",
+   "difficulty": 2,
+   "stem": "In which of the following reactions does an oxidation-reduction occur?",
+   "options": [
+    "Mg + 2HCl → MgCl2 + H2",
+    "AgNO3+ NaCl → AgCl + NaNO3",
+    "H2SO4+ Ca(OH)2 → CaSO4 + 2H2O",
+    "CO2+ NaOH → NaHCO3"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q10",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-029",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "Which statement is/are true for metals",
+   "options": [
+    "They are good conductors of electricity.",
+    "They have a metallic, shiny color.",
+    "They can be hammered into sheets and drawn into wires.",
+    "All of the above"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q11",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-030",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "acid",
+   "topic": "acid",
+   "difficulty": 2,
+   "stem": "Which one of the following reactions is not essential for metals?",
+   "options": [
+    "Metal + dilute acid",
+    "Metal + Oxygen (O2)",
+    "Metal + Hydrogen (H2)",
+    "Metal + concentrated acid"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q12",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-031",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "Which of the following descriptions best describes the term “alloy”?",
+   "options": [
+    "Homogeneous mixture of non-metals",
+    "Homogeneous mixture of liquids",
+    "Homogeneous mixture of gases",
+    "Homogeneous mixture of different metals"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q13",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-032",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Metals and alloys",
+   "topic": "Steel uses",
+   "difficulty": 2,
+   "stem": "Which one of the following areas of usage is not essential for steel?",
+   "options": [
+    "Construction",
+    "Transport",
+    "Packaging",
+    "Clothes"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q15",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-033",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "Which one of the followings is NOT type of metallic lattice?",
+   "options": [
+    "Body centered cubic",
+    "Face centered cubic",
+    "Hexagonal closest packing",
+    "Nonpolar covalent"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q16",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-034",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Metals and alloys",
+   "topic": "Alloys: bronze",
+   "difficulty": 2,
+   "stem": "What are the main components of Bronze",
+   "options": [
+    "Cu, Fe",
+    "Zn, Ca",
+    "Mg, Ni",
+    "Cu, Sn"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D — Cu, Sn. Bronze is an alloy of copper and tin.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q17",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-035",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "Which one of the following statements describes environmental effect of mining processes? Mining factories give majority of income to Kazakhstan by selling metals and their ores...",
+   "options": [
+    "While extracting metal factories produce chemical pollutants only to air.",
+    "While extracting metal factories produce chemical pollutants which are recycled thus factories are environmentally safe.",
+    "While extracting metal factories produce chemical pollutants only to air and soil. Water is safe from environmental effects of chemical pollutants in mining factories.",
+    "While extracting metal factories produce chemical pollutants to air, soil and water."
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q18",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-036",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "acid",
+   "topic": "acid",
+   "difficulty": 2,
+   "stem": "Calculate the volume of a gas (at STP) obtained at the end of reaction of 100 g of CaCO3 containing 20% impurities in reaction with excess hydrochloric acid HCl CaCO3 + 2HCl  CaCl2 + H2O + CO2",
+   "options": [
+    "22.4 L",
+    "11,2 L",
+    "5,6 L",
+    "17,92 L"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q19",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-037",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "oxide",
+   "topic": "oxide",
+   "difficulty": 2,
+   "stem": "When 40 g of iron is reacted with excess oxygen. 40 g of iron (III) oxide (Fe2O3) is formed. What is percent of impurities in iron sample ? Fe = 56, O = 16. 4Fe + 3O2  2Fe2O3",
+   "options": [
+    "10",
+    "20",
+    "30",
+    "40"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "40 g of Fe2O3 contains 40 x 112/160 = 28 g of Fe. The sample was 40 g, so impurities = (40-28)/40 = 30%. Answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q20",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-038",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "alkali",
+   "topic": "alkali",
+   "difficulty": 2,
+   "stem": "What is the oxidation state of Alkali metals: Li, Na, K?",
+   "options": [
+    "-3",
+    "+1",
+    "+2",
+    "-1"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q21",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-039",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "Which property is NOT considered a typical metallic property?",
+   "options": [
+    "good conductors of electricity",
+    "can be drawn into wires",
+    "they are brittle",
+    "malleable (can be hammered into shape)"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q22",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-040",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "What are types of metallurgy?",
+   "options": [
+    "Black and white",
+    "Pure and impure",
+    "Colored and colorless",
+    "Ferrous and non-ferrous"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q23",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-041",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "Indicate the group of metals only.",
+   "options": [
+    "Brass, Bromine, Calcium",
+    "Steel, Carbon, iron",
+    "Cobalt, Copper, Nickel",
+    "Sodium, Sulfur, Potassium"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q24",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-042",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "oxidation",
+   "topic": "oxidation",
+   "difficulty": 2,
+   "stem": "Find the oxidation state of C in CaCO3?",
+   "options": [
+    "-3",
+    "+2",
+    "+4",
+    "-4"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q25",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-043",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "salt",
+   "topic": "salt",
+   "difficulty": 2,
+   "stem": "Which name is given to mixtures of metals?",
+   "options": [
+    "alloys",
+    "compounds",
+    "ores",
+    "salts"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q26",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-044",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "oxide",
+   "topic": "oxide",
+   "difficulty": 2,
+   "stem": "Aluminum reacts with Chromium (III) oxide as shown. Cr2O3 + 2Al → 2Cr + Al2O3 Which statement about this reaction is correct?",
+   "options": [
+    "Aluminum is oxidized.",
+    "Aluminum oxide is reduced.",
+    "Chromium (III) oxide is a reducing agent.",
+    "Chromium is oxidized."
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q27",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-045",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "oxidation",
+   "topic": "oxidation",
+   "difficulty": 2,
+   "stem": "In the reduction process, the oxidation state (charge) of an element ______ ?",
+   "options": [
+    "Increases",
+    "Decreases",
+    "Remains constant",
+    "Can increase or decrease depending on the element"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q28",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-046",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "Stainless steel is an alloy of iron and other metals. It is strong and does not rust but it costs much more than normal steel. What are the other components of stainless steel?",
+   "options": [
+    "Chromium, Nickel",
+    "Gold, Nickel",
+    "Copper, Zinc",
+    "Carbon, Chromium"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q29",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-047",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "Valence electrons in metals can move freely between ions and form ____. This phenomenon is called metallic bond.",
+   "options": [
+    "electron sea",
+    "metallic lattice",
+    "shape of metal",
+    "covalent bond"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q30",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-048",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "What is the name of the method of separation of minerals from waste materials in metallurgy?",
+   "options": [
+    "Hydrotreatment",
+    "Fluctuation",
+    "Oxidation",
+    "Flotation"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q31",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-049",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "reaction",
+   "topic": "reaction",
+   "difficulty": 2,
+   "stem": "Which of the following is an example of a redox reaction?",
+   "options": [
+    "2H2 + O2 → 2H2O",
+    "2NaCl + Pb(NO3)2 → PbCl2 + 2NaNO3",
+    "CaO+ 2HCl → CaCl2 + H2O",
+    "2NaOH + H2SO4 → 2H2O + Na2SO4"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q32",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-050",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "Which property do all metals have?",
+   "options": [
+    "They are soluble in water.",
+    "They conduct electricity.",
+    "They have low densities.",
+    "They are attracted to a magnet"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q33",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-051",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "reaction",
+   "topic": "reaction",
+   "difficulty": 2,
+   "stem": "How many electrons are transferred in the following redox reaction. N+5 → N-",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "6"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q34",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-053",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "reaction",
+   "topic": "reaction",
+   "difficulty": 2,
+   "stem": "Balance the following redox reaction. What is the sum of all coefficients? _ CO + _ Fe2O3 → _ Fe + _ CO2",
+   "options": [
+    "7",
+    "9",
+    "5",
+    "6"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q37",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-054",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "Brass is used in electrical equipment. It is made of two metals: ___1___ and ___2___. Together they form ___3___. 1 2 3",
+   "options": [
+    "Copper Iron a Covalent compound",
+    "Iron Zinc an Alloy",
+    "Copper Zinc an Alloy",
+    "Iron Carbon a Polymer"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q38",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-055",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Calculations",
+   "topic": "Purity and mass fraction",
+   "difficulty": 2,
+   "stem": "How many grams of pure iron (Fe) can be obtained from a 240 kg of sample which contains 20% impurities.",
+   "options": [
+    "220 kg",
+    "92 kg",
+    "192 kg",
+    "48 kg"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q39",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-056",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Calculations",
+   "topic": "Purity and mass fraction",
+   "difficulty": 2,
+   "stem": "How many kilograms of pure iron (Fe) can be obtained from a 240 kg of sample which contains 20% impurities.",
+   "options": [
+    "220 kg",
+    "92 kg",
+    "192 kg",
+    "48 kg"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2092 Q36",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-057",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Calculations",
+   "topic": "Purity and mass fraction",
+   "difficulty": 2,
+   "stem": "What is the mass of MgO produced by magnesium which is obtained from 64 g of Mg sample with 25% impurities. (Mg:24, O:16) 2Mg + O2 → 2MgO",
+   "options": [
+    "48g",
+    "80g",
+    "27g",
+    "40g"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2092 Q38",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-chem-058",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "acid",
+   "topic": "acid",
+   "difficulty": 2,
+   "stem": "What is the oxidation state of carbon in oxalic acid H2C2O4?",
+   "options": [
+    "+3",
+    "-3",
+    "+4",
+    "-4"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q1",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-chem-059",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "oxidation",
+   "topic": "oxidation",
+   "difficulty": 2,
+   "stem": "Which element has variable oxidation states in its compounds?",
+   "options": [
+    "sodium",
+    "magnesium",
+    "copper",
+    "zinc"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q2",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-chem-060",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "reaction",
+   "topic": "reaction",
+   "difficulty": 2,
+   "stem": "Which of the following reactions is a reduction process?",
+   "options": [
+    "Ca → Ca2+ + 2e-",
+    "Na – e- → Na+",
+    "H2 → 2H+ + 2e-",
+    "Br2 + 2e- → 2Br-"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q3",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-chem-061",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "reaction",
+   "topic": "reaction",
+   "difficulty": 2,
+   "stem": "Which reaction is not redox?",
+   "options": [
+    "CaSO3 → CaO + SO2",
+    "2H2 + O2 → 2H2O",
+    "H2 + Cl2 → 2HCl",
+    "2NaBr + Cl2 → 2NaCl + Br2"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q4",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-chem-062",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "reaction",
+   "topic": "reaction",
+   "difficulty": 2,
+   "stem": "Which one is oxidizer in the following redox reaction? FeO(s) + C(s) → Fe(s) + CO(g)",
+   "options": [
+    "FeO",
+    "C",
+    "Fe",
+    "CO"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q5",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-chem-063",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "reaction",
+   "topic": "reaction",
+   "difficulty": 2,
+   "stem": "What is the coefficient in front of oxidizer in the given unbalanced redox reaction? __C + __HNO3 → __CO2 + __NO2 + __H2O",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q6",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-chem-064",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "What is a metallic bond?",
+   "options": [
+    "The electrostatic attraction between positive metal ions and a sea of delocalized electrons",
+    "The bond formed by the sharing of electrons between non-metal atoms",
+    "The attraction between oppositely charged ions",
+    "The overlap of atomic orbitals to form a covalent bond"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q7",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-chem-065",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Metallurgy",
+   "topic": "Iron production",
+   "difficulty": 2,
+   "stem": "Iron is produced from its ore (Fe3O4) in the blast furnace. Which gas is produced as a waste product?",
+   "options": [
+    "CO2",
+    "H2",
+    "O2",
+    "N2"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q8",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-chem-066",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "Which characteristic of metallic bonds gives metals their malleability?",
+   "options": [
+    "Fixed position of ions",
+    "Ability of layers to slide over each other",
+    "High melting point",
+    "Strength of ionic bonds"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q9",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-chem-067",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "Which of the following metals reacts vigorously with water?",
+   "options": [
+    "Copper",
+    "Sodium",
+    "Aluminum",
+    "Iron"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q10",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-chem-068",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "What is the main advantage of using alloys over pure metals?",
+   "options": [
+    "Alloys are less expensive than pure metals",
+    "Alloys have improved mechanical properties, such as strength and resistance",
+    "Alloys are more abundant in nature so they are purified by reduction methods",
+    "Alloys are lighter than all metals so they are used in the different fields"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q11",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-chem-069",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "oxide",
+   "topic": "oxide",
+   "difficulty": 2,
+   "stem": "All metals can be extracted from their ores by heating metal oxides with carbon except",
+   "options": [
+    "Fe",
+    "Zn",
+    "Cu",
+    "Ca"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q12",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-chem-070",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "oxide",
+   "topic": "oxide",
+   "difficulty": 2,
+   "stem": "Sodium hydroxide (NaOH) reacts with all the given below except",
+   "options": [
+    "HCl",
+    "CO2",
+    "Al",
+    "Fe"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q14",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-chem-071",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "carbon",
+   "topic": "carbon",
+   "difficulty": 2,
+   "stem": "In Kazakhstan, aluminum plant is located in Pavlodar city. Which method is used to extract aluminum from its ores?",
+   "options": [
+    "Combustion",
+    "Electrolysis",
+    "Reduction with carbon",
+    "Distillation"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q16",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-chem-072",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "oxide",
+   "topic": "oxide",
+   "difficulty": 2,
+   "stem": "What happens when water is added to CaO?",
+   "options": [
+    "It forms calcium carbonate and water",
+    "It produces calcium hydroxide and releases heat",
+    "It forms gypsum",
+    "It forms a precipitate of calcium sulfate"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q17",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-chem-073",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "alkali",
+   "topic": "alkali",
+   "difficulty": 2,
+   "stem": "General formula of oxides and hydroxides for alkali metals? Oxides Hydroxides",
+   "options": [
+    "X2O XOH",
+    "X2O X(OH)2",
+    "XO XOH",
+    "XO X(OH)2"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q18",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-chem-074",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "metal",
+   "topic": "metal",
+   "difficulty": 2,
+   "stem": "Which of the following best describes cast iron?",
+   "options": [
+    "An alloy with a low percentage of carbon and high ductility",
+    "A pure form of iron",
+    "A non-metallic material",
+    "An alloy with a high percentage of carbon"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q20",
+    "key": "derived"
+   }
+  },
+  {
+   "stem": "Match the items. Column I: I — H2O, II — CO2, III — NaCl. Column II: a — sodium chloride, table salt, b — carbon dioxide, the gas plants absorb, c — water. Choose the correct combination.",
+   "options": [
+    "I-a, II-b, III-c",
+    "I-c, II-b, III-a",
+    "I-c, II-a, III-b",
+    "I-b, II-c, III-a"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: H2O is water, so I-c. Step 2: CO2 is carbon dioxide, absorbed by plants, so II-b. Step 3: NaCl is sodium chloride (table salt), so III-a.",
+   "id": "bts2-chem-075",
+   "book": "chemistry",
+   "grade": 9,
+   "chapter": "Chemistry basics",
+   "topic": "Matching",
+   "difficulty": 2,
+   "source": {
+    "type": "custom",
+    "ref": "authored: matching/image practice",
+    "keySource": "authored"
+   }
+  },
+  {
+   "stem": "Match the items. Column I: I — acidic oxide, II — basic oxide, III — amphoteric oxide. Column II: a — SO2, b — CaO, c — Al2O3. Choose the correct combination.",
+   "options": [
+    "I-a, II-b, III-c",
+    "I-b, II-a, III-c",
+    "I-a, II-c, III-b",
+    "I-c, II-b, III-a"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Step 1: SO2 is an acidic oxide (forms an acid with water), so I-a. Step 2: CaO is a basic oxide (forms a base), so II-b. Step 3: Al2O3 is amphoteric — reacts with both acids and bases — so III-c.",
+   "id": "bts2-chem-076",
+   "book": "chemistry",
+   "grade": 9,
+   "chapter": "Chemistry basics",
+   "topic": "Matching",
+   "difficulty": 2,
+   "source": {
+    "type": "custom",
+    "ref": "authored: matching/image practice",
+    "keySource": "authored"
+   }
+  }
+ ]
 }

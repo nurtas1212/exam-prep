@@ -1,19 +1,4 @@
 {
- "meta": {
-  "title": "Биология · БТС-Чалышма",
-  "subtitle": "БТС-Чалышма · Биология",
-  "storageKey": "kzprep.biology.v1",
-  "filePrefix": "kzprep-biology",
-  "examCount": 20,
-  "practiceCount": 20,
-  "minutes": 36,
-  "planTitle": "20 вопросов · 36 минут",
-  "planBadge": "BTS",
-  "planNote": "Материалы ещё не загружены. Пришли архив BTS — вопросы появятся здесь.",
-  "headline": "Biology.\n20 вопросов · 36 минут.",
-  "intro": "Готовимся к экзамену 14 декабря. Материалы ещё не загружены: пришли учебник или архив BTS с ключами.",
-  "eyebrow": "9 класс · BTS"
- },
  "questions": [
   {
    "id": "bts2-bio-001",
@@ -358,7 +343,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Electric ray and electric eel stun and catch their prey with electric discharges, so the answer is C — electricity. Electroreceptors (A) only help them detect and locate prey by its weak electric signals; detection is not catching.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q37",
@@ -1134,6 +1119,54 @@
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q39",
     "key": "derived"
+   }
+  },
+  {
+   "stem": "Match the items. Column I: I — mitochondrion, II — ribosome, III — chloroplast. Column II: a — photosynthesis in plant cells, b — protein synthesis, c — ATP energy production. Choose the correct combination.",
+   "options": [
+    "I-a, II-b, III-c",
+    "I-c, II-b, III-a",
+    "I-c, II-a, III-b",
+    "I-b, II-c, III-a"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: mitochondria produce ATP, so I-c. Step 2: ribosomes build proteins, so II-b. Step 3: chloroplasts carry out photosynthesis, so III-a. Combination: I-c, II-b, III-a.",
+   "id": "bts2-bio-047",
+   "book": "biology",
+   "grade": 9,
+   "chapter": "Cell biology and regulation",
+   "topic": "Matching",
+   "difficulty": 2,
+   "source": {
+    "type": "custom",
+    "ref": "authored: matching/image practice",
+    "keySource": "authored"
+   }
+  },
+  {
+   "stem": "Match the items. Column I: I — insulin, II — adrenaline, III — thyroxine. Column II: a — lowers blood glucose, b — raises heart rate under stress, c — sets the metabolic rate. Choose the correct combination.",
+   "options": [
+    "I-a, II-b, III-c",
+    "I-b, II-a, III-c",
+    "I-a, II-c, III-b",
+    "I-c, II-b, III-a"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Step 1: insulin lowers blood glucose, so I-a. Step 2: adrenaline raises heart rate in stress, so II-b. Step 3: thyroxine controls metabolic rate, so III-c.",
+   "id": "bts2-bio-048",
+   "book": "biology",
+   "grade": 9,
+   "chapter": "Cell biology and regulation",
+   "topic": "Matching",
+   "difficulty": 2,
+   "source": {
+    "type": "custom",
+    "ref": "authored: matching/image practice",
+    "keySource": "authored"
    }
   }
  ]

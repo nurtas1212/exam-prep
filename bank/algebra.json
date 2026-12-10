@@ -1,19 +1,4 @@
 {
- "meta": {
-  "title": "Алгебра · БТС-Чалышма",
-  "subtitle": "БТС-Чалышма · Алгебра",
-  "storageKey": "kzprep.algebra.v1",
-  "filePrefix": "kzprep-algebra",
-  "examCount": 20,
-  "practiceCount": 20,
-  "minutes": 36,
-  "planTitle": "20 вопросов · 36 минут",
-  "planBadge": "BTS",
-  "planNote": "Материалы ещё не загружены. Пришли архив BTS — вопросы появятся здесь.",
-  "headline": "Algebra.\n20 вопросов · 36 минут.",
-  "intro": "Готовимся к экзамену 14 декабря. Материалы ещё не загружены: пришли учебник или архив BTS с ключами.",
-  "eyebrow": "9 класс · BTS"
- },
  "questions": [
   {
    "id": "bts2-alg-001",
@@ -172,7 +157,7 @@
    "chapter": "Arithmetic sequence",
    "topic": "Arithmetic sequence",
    "difficulty": 2,
-   "stem": "If { 1 2 , a, b, c, 2.5} are five consecutive terms of an arithmetic sequence, find a + b + c.",
+   "stem": "If { 1/2 , a, b, c, 2.5} are five consecutive terms of an arithmetic sequence, find a + b + c.",
    "options": [
     "2.5",
     "5.5",
@@ -447,12 +432,12 @@
    "chapter": "Geometric sequence",
    "topic": "Geometric sequence",
    "difficulty": 2,
-   "stem": "Seven numbers are inserted between 16 and 1 16 to form a monotone geometric sequence. Find the fourth term of this sequence.",
+   "stem": "Seven numbers are inserted between 16 and 1/16 to form a monotone geometric sequence. Find the fourth term of this sequence.",
    "options": [
     "2",
     "0",
     "1",
-    "1 2",
+    "1/2",
     "4"
    ],
    "answers": [
@@ -596,7 +581,7 @@
    "chapter": "Geometric sequence",
    "topic": "Geometric sequence",
    "difficulty": 2,
-   "stem": "bn is geometric sequence with b4 = 12 and q = 1 3 . Find b1.",
+   "stem": "bn is geometric sequence with b4 = 12 and q = 1/3. Find b1.",
    "options": [
     "36",
     "108",
@@ -644,10 +629,10 @@
    "chapter": "Geometric sequence",
    "topic": "Geometric sequence",
    "difficulty": 2,
-   "stem": "For the geometric sequence (bn), where b1 = − 3 2 and q =2, find the sum of first 4 terms (S4)",
+   "stem": "For the geometric sequence (bn), where b1 = −3/2 and q =2, find the sum of first 4 terms (S4)",
    "options": [
-    "45 2",
-    "− 45 2",
+    "45/2",
+    "−45/2",
     "6",
     "10"
    ],
@@ -718,8 +703,8 @@
    "difficulty": 2,
    "stem": "Given a5 = 6 and (n+2)an−1 = 3an , for n≥2, find a3.",
    "options": [
-    "18 7",
-    "9 7",
+    "18/7",
+    "9/7",
     "12",
     "16"
    ],
@@ -764,7 +749,7 @@
    "chapter": "Geometric sequence",
    "topic": "Geometric sequence",
    "difficulty": 2,
-   "stem": "Find S6 of the geometric sequence that has fourth term b4 = 8 and common ratio q = 1 2 .",
+   "stem": "Find S6 of the geometric sequence that has fourth term b4 = 8 and common ratio q = 1/2.",
    "options": [
     "64",
     "14",
@@ -1052,7 +1037,7 @@
    "chapter": "Geometric sequence",
    "topic": "Geometric sequence",
    "difficulty": 2,
-   "stem": "bn is geometric sequence with b4 = 6 and q = 1 4 . Find b1.",
+   "stem": "bn is geometric sequence with b4 = 6 and q = 1/4. Find b1.",
    "options": [
     "1536",
     "96",
@@ -1100,12 +1085,12 @@
    "chapter": "Geometric sequence",
    "topic": "Geometric sequence",
    "difficulty": 2,
-   "stem": "For the geometric sequence (bn), where b1 = 1 3 and q = − 1 2 , find the sum of first five terms (S5).",
+   "stem": "For the geometric sequence (bn), where b1 = 1/3 and q = −1/2 , find the sum of first five terms (S5).",
    "options": [
-    "13 48",
-    "11 48",
-    "5 24",
-    "7 48"
+    "13/48",
+    "11/48",
+    "5/24",
+    "7/48"
    ],
    "answers": [
     1
@@ -1174,8 +1159,8 @@
    "difficulty": 2,
    "stem": "Given a5 = 12 and (n + 3)an−1 = 2an , for n ≥ 2, find a3.",
    "options": [
-    "18 7",
-    "6 7",
+    "18/7",
+    "6/7",
     "12",
     "16"
    ],
@@ -1345,7 +1330,7 @@
     "an = n − 1",
     "an = n0 + 1",
     "an = (−1)n + 1",
-    "an = (−1)n+1+1 2"
+    "an = ((−1)^(n+1) + 1) / 2"
    ],
    "answers": [
     3
@@ -1460,7 +1445,7 @@
    "chapter": "Geometric sequence",
    "topic": "Geometric sequence",
    "difficulty": 2,
-   "stem": "Geometric sequence with b6 = 1 2 and ratio 1 2 . Find 1st term of sequence.",
+   "stem": "Geometric sequence with b6 = 1/2 and ratio 1/2. Find 1st term of sequence.",
    "options": [
     "4",
     "8",
@@ -1470,7 +1455,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "b1 = b6 / q^5 = (1/2) / (1/2)^5 = (1/2) / (1/32) = 16. Answer: C.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q8",
@@ -1488,8 +1473,8 @@
    "options": [
     "2",
     "3",
-    "1 2",
-    "1 3"
+    "1/2",
+    "1/3"
    ],
    "answers": [
     1
@@ -1702,10 +1687,10 @@
    "difficulty": 2,
    "stem": "x, y,12 are three consecutive geometric sequence. x, y,9 are three consecutive arithmetic sequence. Find ratio of this geometric sequence.",
    "options": [
-    "2; 1 2",
-    "3; 3 2",
-    "2; 2 3",
-    "3; 1 2"
+    "2; 1/2",
+    "3; 3/2",
+    "2; 2/3",
+    "3; 1/2"
    ],
    "answers": [
     2
@@ -2364,6 +2349,54 @@
     "ref": "Algebra.pdf §3.4"
    },
    "keySource": "authored"
+  },
+  {
+   "stem": "Match the items. Column I: I — nth term of an arithmetic sequence, II — nth term of a geometric sequence, III — sum of the n-th row of Pascal's triangle. Column II: a — a1 + (n-1)d, b — b1 * q^(n-1), c — 2^n. Choose the correct combination.",
+   "options": [
+    "I-a, II-b, III-c",
+    "I-b, II-a, III-c",
+    "I-a, II-c, III-b",
+    "I-c, II-b, III-a"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Step 1: arithmetic nth term adds the difference (n-1) times: a1 + (n-1)d, so I-a. Step 2: geometric nth term multiplies the ratio (n-1) times: b1 * q^(n-1), so II-b. Step 3: each Pascal row sums to 2^n, so III-c.",
+   "id": "bts2-alg-100",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences and binomial theorem",
+   "topic": "Matching",
+   "difficulty": 2,
+   "source": {
+    "type": "custom",
+    "ref": "authored: matching/image practice",
+    "keySource": "authored"
+   }
+  },
+  {
+   "stem": "Match the items. Column I: I — binomial coefficient C(n,k), II — factorial n!, III — (a+b)^2. Column II: a — n*(n-1)*...*1, b — n!/(k!(n-k)!), c — a^2 + 2ab + b^2. Choose the correct combination.",
+   "options": [
+    "I-a, II-b, III-c",
+    "I-b, II-a, III-c",
+    "I-b, II-c, III-a",
+    "I-c, II-b, III-a"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: C(n,k) = n!/(k!(n-k)!), so I-b. Step 2: n! = n*(n-1)*...*1, so II-a. Step 3: (a+b)^2 = a^2 + 2ab + b^2, so III-c. Combination: I-b, II-a, III-c.",
+   "id": "bts2-alg-101",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences and binomial theorem",
+   "topic": "Matching",
+   "difficulty": 2,
+   "source": {
+    "type": "custom",
+    "ref": "authored: matching/image practice",
+    "keySource": "authored"
+   }
   }
  ]
 }
