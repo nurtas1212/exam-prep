@@ -66,6 +66,7 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
 .ach-card img{width:46px;height:46px;flex:0 0 auto;border-radius:12px;object-fit:cover;display:block}
 .ach-card.locked{opacity:.45;filter:grayscale(.7)}
 .ach-card .ach-state{margin-left:auto;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;opacity:.75}
+.owner-tag{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:999px;font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#3a2c00;background:linear-gradient(135deg,#ffd75e,#f5b921);vertical-align:middle}
 .achievements{display:flex; gap:8px}
 .ach-chip{
   display:inline-flex; align-items:center; gap:7px; border-radius:999px;
@@ -437,7 +438,7 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
     const acc = r.accuracy == null ? 0 : Math.round(Number(r.accuracy) || 0);
     const rankClass = rank <= 3 ? `lb-rank r${rank}` : 'lb-rank';
     return `<tr class="${me ? 'me' : ''}"><td><span class="${rankClass}">${rank}</span></td>` +
-      `<td><b>${esc(r.display_name || 'Без ника')}</b>${me ? '<span class="lb-you">вы</span>' : ''}</td>` +
+      `<td><b>${esc(r.display_name || 'Без ника')}</b>${nickKey(r.display_name) === nickKey('Нұртас') ? '<span class="owner-tag">Owner</span>' : ''}${me ? '<span class="lb-you">вы</span>' : ''}</td>` +
       `<td>${Number(xpValue ?? r.xp) || 0}</td><td>${Number(r.level) || 1}</td><td>${Number(r.best_streak) || 0}</td><td>${acc}%</td></tr>`;
   }
   function renderLeaderboard(rows, currentId, subjectFilter) {
