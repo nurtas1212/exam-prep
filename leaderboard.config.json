@@ -1,5 +1,5 @@
 {
-  "supabaseUrl": "",
-  "anonKey": "",
+  "supabaseUrl": "https://gdaxnyvkgkziwwffsijo.supabase.co",
+  "anonKey": "sb_publishable_r183wc4saX2ZHOegG_eqGQ_Pn3nXacr",
   "table": "leaderboard_entries"
 }
