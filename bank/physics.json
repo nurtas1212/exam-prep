@@ -1,1377 +1,3120 @@
 {
- "meta": {
-  "title": "Физика · БТС-Чалышма",
-  "subtitle": "БТС-Чалышма · Физика",
-  "storageKey": "kzprep.physics.v1",
-  "filePrefix": "kzprep-physics",
-  "examCount": 20,
-  "practiceCount": 20,
-  "minutes": 36,
-  "planTitle": "20 вопросов · 36 минут",
-  "planBadge": "BTS",
-  "planNote": "Материалы ещё не загружены. Пришли архив BTS — вопросы появятся здесь.",
-  "headline": "Physics.\n20 вопросов · 36 минут.",
-  "intro": "Готовимся к экзамену 15 декабря. Материалы ещё не загружены: пришли учебник или архив BTS с ключами.",
-  "eyebrow": "9 класс · BTS"
- },
- "questions": [
-  {
-   "id": "bts2-phys-001",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.2 Newton 1st",
-   "topic": "3.2 Newton 1st",
-   "difficulty": 2,
-   "stem": "Tendency of an object to resist any change in its state of motion",
-   "options": [
-    "mass",
-    "inertia",
-    "torque",
-    "gravity",
-    "tension"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "Correct answer: B.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2021 2093 Q1",
-    "key": "xlsx"
-   }
+  "meta": {
+    "title": "Физика · БТС-Чалышма",
+    "subtitle": "БТС-Чалышма · Физика",
+    "storageKey": "kzprep.physics.v1",
+    "filePrefix": "kzprep-physics",
+    "examCount": 20,
+    "practiceCount": 20,
+    "minutes": 36,
+    "planTitle": "20 вопросов · 36 минут",
+    "planBadge": "BTS",
+    "planNote": "Материалы ещё не загружены. Пришли архив BTS — вопросы появятся здесь.",
+    "headline": "Physics.\n20 вопросов · 36 минут.",
+    "intro": "Готовимся к экзамену 15 декабря. Материалы ещё не загружены: пришли учебник или архив BTS с ключами.",
+    "eyebrow": "9 класс · BTS"
   },
-  {
-   "id": "bts2-phys-002",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.1 Force",
-   "topic": "3.1 Force",
-   "difficulty": 2,
-   "stem": "«If a body is at rest or moving at a constant speed in a straight line, it will remain at rest or keep moving in a straight line at constant speed unless it is acted upon by a force» Which law is this?",
-   "options": [
-    "Newton’s 1st law",
-    "Newton’s 2nd law",
-    "Newton’s 3rd law",
-    "Universal law of gravity",
-    "Archimedes’ principle"
-   ],
-   "answers": [
-    0
-   ],
-   "explanation": "Correct answer: A.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2021 2093 Q2",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-003",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.1 Force",
-   "topic": "3.1 Force",
-   "difficulty": 2,
-   "stem": "What should be the magnitude of friction force acting on an object which moves with constant velocity?",
-   "options": [
-    "0",
-    "15 N",
-    "30 N",
-    "60 N",
-    "120 N F = 30 N f = ?"
-   ],
-   "answers": [
-    2
-   ],
-   "explanation": "Correct answer: C.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2021 2093 Q3",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-004",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.3 Newton 2nd",
-   "topic": "3.3 Newton 2nd",
-   "difficulty": 2,
-   "stem": "At which time interval net force acting on object is equal to zero?",
-   "options": [
-    "16 s – 24 s",
-    "0 – 24 s",
-    "0 – 10 s",
-    "10 s – 24 s",
-    "10 s – 16 s"
-   ],
-   "answers": [
-    4
-   ],
-   "explanation": "Correct answer: E.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2021 2093 Q4",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-005",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.3 Newton 2nd",
-   "topic": "3.3 Newton 2nd",
-   "difficulty": 2,
-   "stem": "Calculate the net force acting on object (cos 60° = 0.5, sin 60° = √3/2)",
-   "options": [
-    "0",
-    "2 N",
-    "2√3 N",
-    "4 N",
-    "8 N"
-   ],
-   "answers": [
-    3
-   ],
-   "explanation": "Correct answer: D.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2021 2093 Q5",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-006",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.1 Force",
-   "topic": "3.1 Force",
-   "difficulty": 2,
-   "stem": "Fill in the blank An object released from a height falls to the ground. This indicates that there is a force acting on the object directed towards the centre of the earth. This downward force is called the ___________",
-   "options": [
-    "tension force",
-    "normal force",
-    "friction force",
-    "gravitational force",
-    "elastic force"
-   ],
-   "answers": [
-    3
-   ],
-   "explanation": "Correct answer: D.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2021 2093 Q6",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-007",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.3 Newton 2nd",
-   "topic": "3.3 Newton 2nd",
-   "difficulty": 2,
-   "stem": "«The acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass» Which law is this?",
-   "options": [
-    "Newton’s 1st law",
-    "Newton’s 2nd law",
-    "Newton’s 3rd law",
-    "Universal law of gravity",
-    "Archimedes’ principle"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "Correct answer: B.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2021 2093 Q8",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-008",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.5 Applications",
-   "topic": "3.5 Applications",
-   "difficulty": 2,
-   "stem": "If the distance between two ships, one weighing 8×105 tons and the other 3×105 tons is 2 km. Find the gravitational force between these ships. (Take G = 6.67×10–11 N·m2 /kg2 )",
-   "options": [
-    "≈ 2 N",
-    "≈ 4 N",
-    "≈ 8 N",
-    "≈ 16 N",
-    "≈ 32 N"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "Correct answer: B.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2021 2093 Q11",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-009",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.8 Weightlessness",
-   "topic": "3.8 Weightlessness",
-   "difficulty": 2,
-   "stem": "Fill in the blank The sensation of ___________, or zero gravity, happens when the effects of gravity are not felt.",
-   "options": [
-    "weightlessness",
-    "equilibrium",
-    "inertia",
-    "potential",
-    "eclipse"
-   ],
-   "answers": [
-    0
-   ],
-   "explanation": "Correct answer: A.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2021 2093 Q12",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-010",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.7 Weight & acceleration",
-   "topic": "3.7 Weight & acceleration",
-   "difficulty": 2,
-   "stem": "A 75 kg man stands in an elevator. What is the weight of man if the elevator begins to rise with acceleration 2 m/s2 ? (g = 10 m/s2 )",
-   "options": [
-    "900 N",
-    "825 N",
-    "750 N",
-    "675 N",
-    "600 N"
-   ],
-   "answers": [
-    0
-   ],
-   "explanation": "Correct answer: A.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2021 2093 Q13",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-011",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.5 Applications",
-   "topic": "3.5 Applications",
-   "difficulty": 2,
-   "stem": "The mass of the Earth is 81 times greater than that of the Moon. At which point the gravitational force acting on an object between the Earth and the Moon is zero?",
-   "options": [
-    "A",
-    "B",
-    "C",
-    "D",
-    "E"
-   ],
-   "answers": [
-    4
-   ],
-   "explanation": "Correct answer: E.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2021 2093 Q15",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-012",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.1 Force",
-   "topic": "3.1 Force",
-   "difficulty": 2,
-   "stem": "Fill in the blank The force exerted by the Earth on an object is called the __________ of that object.",
-   "options": [
-    "energy",
-    "pressure",
-    "inertia",
-    "weight",
-    "speed"
-   ],
-   "answers": [
-    3
-   ],
-   "explanation": "Correct answer: D.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2021 2093 Q18",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-013",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.3 Newton 2nd",
-   "topic": "3.3 Newton 2nd",
-   "difficulty": 2,
-   "stem": "A 2-kg object accelerates from rest to 5 m/s in 0.5 s. What is the net force on the object?",
-   "options": [
-    "5 N",
-    "10 N",
-    "20 N",
-    "25 N",
-    "40 N"
-   ],
-   "answers": [
-    2
-   ],
-   "explanation": "Correct answer: C.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2021 2093 Q19",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-014",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.7 Weight & acceleration",
-   "topic": "3.7 Weight & acceleration",
-   "difficulty": 2,
-   "stem": "A 70 kg man stands on a scale in an elevator. When the elevator begins to rise, the scale reads 105 kg. What was the acceleration in terms of g?",
-   "options": [
-    "g/4",
-    "g/2",
-    "g",
-    "2g",
-    "4g"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "Correct answer: B.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2021 2093 Q20",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-015",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.1 Force",
-   "topic": "3.1 Force",
-   "difficulty": 2,
-   "stem": "What is the resultant force?",
-   "options": [
-    "5N to left",
-    "6N to right",
-    "11N to right",
-    "No resultant force"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "Correct answer: B.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2022 2093 Q21",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-016",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.1 Force",
-   "topic": "3.1 Force",
-   "difficulty": 2,
-   "stem": "A parachutist of mass 70 kg falls with terminal velocity (constant speed). Which combination gives the weight, air resistance and resultant force acting on him? Weight Air resistance Resultant force",
-   "options": [
-    "70 N down 70 N up Zero",
-    "700 N down Zero 700 N down",
-    "700 N down 700 N up Zero",
-    "700 N down 700 N up 700 N down"
-   ],
-   "answers": [
-    2
-   ],
-   "explanation": "Correct answer: C.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2022 2093 Q22",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-017",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.2 Newton 1st",
-   "topic": "3.2 Newton 1st",
-   "difficulty": 2,
-   "stem": "The greater the inertia, the greater an object's",
-   "options": [
-    "speed",
-    "mass",
-    "velocity",
-    "acceleration"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "Correct answer: B.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2022 2093 Q23",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-018",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.2 Newton 1st",
-   "topic": "3.2 Newton 1st",
-   "difficulty": 2,
-   "stem": "Because of inertia, an object tends to move ______",
-   "options": [
-    "toward a larger object",
-    "in a curved path",
-    "away from a larger object",
-    "in a straight path"
-   ],
-   "answers": [
-    3
-   ],
-   "explanation": "Correct answer: D.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2022 2093 Q24",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-019",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.5 Applications",
-   "topic": "3.5 Applications",
-   "difficulty": 2,
-   "stem": "Which body has more attraction Force in 2 cases below: I. the Earth and the Moon pulling each other II. the Earth and the Sun pulling each other a. the Sun; b. the Earth; c. the Moon; d. equal",
-   "options": [
-    "I-b; II-d",
-    "I-b; II-a",
-    "I-d; II-d",
-    "I-c; II-b"
-   ],
-   "answers": [
-    2
-   ],
-   "explanation": "Correct answer: C.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2022 2093 Q25",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-020",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.1 Force",
-   "topic": "3.1 Force",
-   "difficulty": 2,
-   "stem": "A wooden beam of 2 kg is pulled horizontally with constant speed using a spring. The coefficient of friction is 0.3. Find the extension of the spring? Spring constant k=100 N/m.",
-   "options": [
-    "4 cm",
-    "0.5 cm",
-    "6 cm",
-    "5 cm"
-   ],
-   "answers": [
-    2
-   ],
-   "explanation": "Correct answer: C.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2022 2093 Q27",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-021",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.5 Applications",
-   "topic": "3.5 Applications",
-   "difficulty": 2,
-   "stem": "Determine the acceleration of the free fall of the body at an altitude equal to the radius of the Earth.",
-   "options": [
-    "2g",
-    "g",
-    "g/2",
-    "g/4"
-   ],
-   "answers": [
-    3
-   ],
-   "explanation": "Correct answer: D.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2022 2093 Q29",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-022",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.5 Applications",
-   "topic": "3.5 Applications",
-   "difficulty": 2,
-   "stem": "A load weighing 100 kg is lifted up on a rope with an acceleration of 0.1 m/s2 . Find the tension in the rope. Take g=9.8 m/s2",
-   "options": [
-    "990 N",
-    "980 N",
-    "970 N",
-    "10 N Questions 31-32 Two boxes having masses of 3 kg and 6 kg, attached to each other by a rope, rest on a horizontal smooth surface. If the 3-kg box is pulled by a force of 18 N, as shown in the figure, find"
-   ],
-   "answers": [
-    0
-   ],
-   "explanation": "Correct answer: A.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2022 2093 Q30",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-023",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.4 Newton 3rd",
-   "topic": "3.4 Newton 3rd",
-   "difficulty": 2,
-   "stem": "Compare the rope tensions in these cases: I. two people pull the rope by the ends with forces F II. one end of the rope is free, and the other end is pulled by a person with a force of F III. one end of the rope is attached to the wall, and the other end is pulled by a person with a force of F",
-   "options": [
-    "I =III>II",
-    "I>III>II",
-    "I=II=III",
-    "III>II=I"
-   ],
-   "answers": [
-    0
-   ],
-   "explanation": "Correct answer: A.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2022 2093 Q37",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-024",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.1 Force (Hooke)",
-   "topic": "3.1 Force (Hooke)",
-   "difficulty": 2,
-   "stem": "A spring with a length of L1 = 6 cm, under the action of a force F1 = 50 N, extended by ΔL = 4 mm. Determine the length L2 of the same spring under the action of a force F2 = 200 N",
-   "options": [
-    "22 cm",
-    "1.6 cm",
-    "7.6 cm",
-    "16 cm Questions 39-40 The body of mass m=2 kg is pulled up an inclined plane at an angle 370 with force F= 20N. (sin 370 =0.6 ; cos370 = 0.8)"
-   ],
-   "answers": [
-    2
-   ],
-   "explanation": "Correct answer: C.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2022 2093 Q38",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-phys-025",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.2 Newton 1st",
-   "topic": "3.2 Newton 1st",
-   "difficulty": 2,
-   "stem": "An object is moving at a constant speed on a straight road. According to Newton's First Law, what will happen if no external forces act on the object?",
-   "options": [
-    "The object will gradually come to a stop.",
-    "The object will continue moving at a constant speed.",
-    "The object will speed up.",
-    "None of them."
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "Correct answer: B.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2024 2093kz Q22",
-    "key": "derived"
-   }
-  },
-  {
-   "id": "bts2-phys-026",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.1 Force",
-   "topic": "3.1 Force",
-   "difficulty": 2,
-   "stem": "Find the acceleration of the 5 kg box if the force acting on the box is 10 N.",
-   "options": [
-    "50 N/kg",
-    "10 N/kg",
-    "5 N/kg",
-    "2 N/kg"
-   ],
-   "answers": [
-    3
-   ],
-   "explanation": "Correct answer: D.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2024 2093kz Q24",
-    "key": "derived"
-   }
-  },
-  {
-   "id": "bts2-phys-027",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.5 Applications",
-   "topic": "3.5 Applications",
-   "difficulty": 2,
-   "stem": "Two ships are 6 kilometers apart. One ship weighs 8×105 tons, and the other weighs 3×106 tons. What is the gravitational force between them? ( G=6,6×10−11 Nm2 /kg2 ).",
-   "options": [
-    "1,1 N",
-    "2,2 N",
-    "3,3 N",
-    "4,4 N"
-   ],
-   "answers": [
-    3
-   ],
-   "explanation": "Correct answer: D.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2024 2093kz Q28",
-    "key": "derived"
-   }
-  },
-  {
-   "id": "bts2-phys-028",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.7 Weight & acceleration",
-   "topic": "3.7 Weight & acceleration",
-   "difficulty": 2,
-   "stem": "An 80 kg man stands in an elevator. What is the man's weight if the elevator starts moving upward with an acceleration of 2 m/s²?(g=10 m/s2 )",
-   "options": [
-    "800 N",
-    "840 N",
-    "900 N",
-    "960 N"
-   ],
-   "answers": [
-    3
-   ],
-   "explanation": "Correct answer: D.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2024 2093kz Q29",
-    "key": "derived"
-   }
-  },
-  {
-   "id": "bts2-phys-029",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.1 Force",
-   "topic": "3.1 Force",
-   "difficulty": 2,
-   "stem": "Who provided a basis for the study of dynamics?",
-   "options": [
-    "Newton",
-    "Einstein",
-    "Copernicus",
-    "Keppler"
-   ],
-   "answers": [
-    0
-   ],
-   "explanation": "Correct answer: A.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2024 2093kz Q30",
-    "key": "derived"
-   }
-  },
-  {
-   "id": "bts2-phys-030",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.5 Applications",
-   "topic": "3.5 Applications",
-   "difficulty": 2,
-   "stem": "A rocket needs to leave the Earth and go into space. To do this, it must reach a certain speed called \"escape velocity.\" For Earth, the escape velocity is about 11 kilometers per second (km/s). A rocket travels at 5 km/s. Will it escape the Earth?",
-   "options": [
-    "Yes, because 5 km/s is the escape velocity.",
-    "No, because 5 km/s is less than the escape velocity.",
-    "Yes, because it is fast enough.",
-    "None of them For questions 32-33 use this example. A frictionless system consisting of masses m1=2 kg and m2=3 kg is shown in the figure. (sin 370 =0.6, cos 370 =0.8, g=10 m/s2 )"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "Correct answer: B.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2024 2093kz Q31",
-    "key": "derived"
-   }
-  },
-  {
-   "id": "bts2-phys-031",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.3 Newton 2nd",
-   "topic": "3.3 Newton 2nd",
-   "difficulty": 2,
-   "stem": "A 2-kg object accelerates from rest to 10 m/s in 5 s.What is the net force acting on the object?",
-   "options": [
-    "50 N",
-    "20 N",
-    "4 N",
-    "2 N"
-   ],
-   "answers": [
-    2
-   ],
-   "explanation": "Correct answer: C.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2024 2093kz Q39",
-    "key": "derived"
-   }
-  },
-  {
-   "id": "bts2-phys-032",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "3.7 Weight & acceleration",
-   "topic": "3.7 Weight & acceleration",
-   "difficulty": 2,
-   "stem": "What is the weight on earth of a 50 kg person? (g=10 N/kg)",
-   "options": [
-    "5 N",
-    "10 N",
-    "50 N",
-    "500 N"
-   ],
-   "answers": [
-    3
-   ],
-   "explanation": "Correct answer: D.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2024 2093kz Q40",
-    "key": "derived"
-   }
-  },
-  {
-   "id": "bts2-phys-033",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "1.8 Angular speed",
-   "difficulty": 1,
-   "stem": "A wheel makes 2 full revolutions every second. What is its angular speed?",
-   "options": [
-    "4π rad/s",
-    "2π rad/s",
-    "π rad/s",
-    "8π rad/s"
-   ],
-   "answers": [
-    0
-   ],
-   "explanation": "One revolution takes 1/2 s, so the frequency is n = 2 Hz. ω = 2πn = 2π*2 = 4π rad/s.",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §1.8 Angular speed"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-034",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "1.8 Angular speed",
-   "difficulty": 2,
-   "stem": "A point rotates with period T = 4 s. What is its angular speed?",
-   "options": [
-    "π/2 rad/s",
-    "2π rad/s",
-    "4π rad/s",
-    "8π rad/s"
-   ],
-   "answers": [
-    0
-   ],
-   "explanation": "ω = 2π/T = 2π/4 = π/2 rad/s.",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §1.8 Angular speed"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-035",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "1.8 Angular speed",
-   "difficulty": 2,
-   "stem": "A disk rotates with angular speed ω = 10π rad/s. How many revolutions does it make per second?",
-   "options": [
-    "10",
-    "5",
-    "2.5",
-    "20"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "n = ω/(2π) = 10π/(2π) = 5 revolutions per second.",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §1.8 Angular speed"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-036",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "1.8 Angular speed",
-   "difficulty": 2,
-   "stem": "A point on the rim of a wheel of radius 0.2 m rotates with ω = 5π rad/s. What is the linear speed of the point?",
-   "options": [
-    "5π m/s",
-    "π m/s",
-    "0.2π m/s",
-    "25π m/s"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "v = ωR = 5π * 0.2 = π ≈ 3.14 m/s.",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §1.8 (v = ωR)"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-037",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "1.8 Angular speed",
-   "difficulty": 3,
-   "stem": "What is the angular speed of a clock's minute hand?",
-   "options": [
-    "π/1800 rad/s",
-    "π/60 rad/s",
-    "2π rad/s",
-    "60π rad/s"
-   ],
-   "answers": [
-    0
-   ],
-   "explanation": "The minute hand makes one revolution in 60 min = 3600 s. ω = 2π/3600 = π/1800 rad/s (about 0.00175 rad/s).",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §1.8"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-038",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "1.8 Angular speed",
-   "difficulty": 2,
-   "stem": "Two wheels rotate with the same angular speed. The radius of the first is 0.1 m, the second 0.3 m. How do the linear speeds of points on their rims compare?",
-   "options": [
-    "equal",
-    "the second is 3 times larger",
-    "the first is 3 times larger",
-    "the second is 9 times larger"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "v = ωR with the same ω: speed is proportional to radius. R2/R1 = 0.3/0.1 = 3, so the second point moves 3 times faster.",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §1.8 (v = ωR)"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-039",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "1.9 Centripetal acceleration",
-   "difficulty": 1,
-   "stem": "A car moves in a circle of radius 5 m with speed 10 m/s. Find its centripetal acceleration.",
-   "options": [
-    "2 m/s²",
-    "20 m/s²",
-    "50 m/s²",
-    "0.5 m/s²"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "a = v²/R = 10²/5 = 100/5 = 20 m/s².",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §1.9 Centripetal acceleration"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-040",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "1.9 Centripetal acceleration",
-   "difficulty": 2,
-   "stem": "A car turns on a road with radius of curvature 50 m, moving at 36 km/h. Find the centripetal acceleration.",
-   "options": [
-    "1.44 m/s²",
-    "2 m/s²",
-    "7.2 m/s²",
-    "12.96 m/s²"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "36 km/h = 10 m/s. a = v²/R = 100/50 = 2 m/s².",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §1.9"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-041",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "1.9 Centripetal acceleration",
-   "difficulty": 3,
-   "stem": "A point moves in a circle of radius 1 m with angular speed ω = 2π rad/s. Find its centripetal acceleration.",
-   "options": [
-    "2π m/s²",
-    "4π² m/s² (≈39.5 m/s²)",
-    "π m/s²",
-    "39.5π m/s²"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "a = ω²R = (2π)²*1 = 4π² ≈ 39.5 m/s².",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §1.9 (a = ω²R)"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-042",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "1.9 Centripetal acceleration",
-   "difficulty": 1,
-   "stem": "Centripetal acceleration is always directed:",
-   "options": [
-    "along the velocity, forward",
-    "perpendicular to the velocity, away from the centre",
-    "perpendicular to the velocity, towards the centre of rotation",
-    "tangentially, along the circle"
-   ],
-   "answers": [
-    2
-   ],
-   "explanation": "Centripetal acceleration is perpendicular to the velocity and directed toward the centre of the circle — that is why it changes only the direction of motion.",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §1.9"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-043",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "1.9 Centripetal acceleration",
-   "difficulty": 2,
-   "stem": "A body moves in a circle of fixed radius. If its speed doubles, its centripetal acceleration:",
-   "options": [
-    "stays the same",
-    "doubles",
-    "quadruples",
-    "halves"
-   ],
-   "answers": [
-    2
-   ],
-   "explanation": "a = v²/R: acceleration depends on speed squared. Doubling v multiplies a by 2² = 4.",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §1.9"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-044",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "1.9 Centripetal acceleration",
-   "difficulty": 2,
-   "stem": "A body moves in a circle with fixed speed. If the radius halves, its centripetal acceleration:",
-   "options": [
-    "halves",
-    "stays the same",
-    "doubles",
-    "quadruples"
-   ],
-   "answers": [
-    2
-   ],
-   "explanation": "a = v²/R: with v fixed, halving R doubles a.",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §1.9"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-045",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "2.1 Stellar magnitude",
-   "difficulty": 1,
-   "stem": "Two stars have visible (apparent) stellar magnitudes 2 and -1. Which star appears brighter?",
-   "options": [
-    "the star with magnitude 2",
-    "the star with magnitude -1",
-    "they are equally bright",
-    "cannot be determined from magnitudes"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "The smaller the magnitude number, the brighter the object looks. Magnitude -1 is brighter than magnitude 2.",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §2.1 Stellar magnitude"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-046",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "2.1 Stellar magnitude",
-   "difficulty": 2,
-   "stem": "Star A shines 100 times brighter than star B. What is the difference of their visible stellar magnitudes?",
-   "options": [
-    "1",
-    "2.5",
-    "5",
-    "10"
-   ],
-   "answers": [
-    2
-   ],
-   "explanation": "A difference of 5 magnitudes corresponds to a brightness ratio of about 100 (2.512^5 ≈ 100).",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §2.1 (2.51 per magnitude)"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-047",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "2.1 Stellar magnitude",
-   "difficulty": 1,
-   "stem": "If two stars differ by 1 in visible magnitude, how many times brighter is the one with the smaller magnitude?",
-   "options": [
-    "10 times",
-    "about 2.51 times",
-    "5 times",
-    "2 times"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "By definition of the magnitude scale, a difference of 1 magnitude = a brightness ratio of 2.51 (5 magnitudes = 100 times).",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §2.1"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-048",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "2.1 Stellar magnitude",
-   "difficulty": 1,
-   "stem": "Absolute stellar magnitude is the visible magnitude a star would have if it were located at a distance of:",
-   "options": [
-    "1 parsec",
-    "10 parsecs",
-    "1 light-year",
-    "100 parsecs"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "Absolute magnitude is the apparent magnitude at the standard distance of 10 parsecs; it shows the star's true brightness.",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §2.1"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-049",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "2.1 Stellar magnitude",
-   "difficulty": 2,
-   "stem": "Sirius has apparent magnitude -1.46 and Canopus -0.74. Which star looks brighter in the sky?",
-   "options": [
-    "Canopus",
-    "Sirius",
-    "they look equally bright",
-    "the brighter one cannot be told from magnitudes alone"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "-1.46 < -0.74. The smaller magnitude means brighter, so Sirius looks brighter.",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §2.1 (apparent magnitudes)"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-050",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "2.1 Stellar magnitude",
-   "difficulty": 3,
-   "stem": "A star was moved to twice its distance from Earth (everything else unchanged). Its apparent brightness fell 4 times. How did its visible magnitude change?",
-   "options": [
-    "increased by 1.5",
-    "decreased by 1.5",
-    "increased by 3",
-    "decreased by 3"
-   ],
-   "answers": [
-    0
-   ],
-   "explanation": "Δm = 2.5*log10(4) ≈ 1.5. Dimmer means a larger magnitude number, so the magnitude increased by about 1.5.",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §2.1"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-051",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "2.2 Motion of celestial objects. UTC",
-   "difficulty": 2,
-   "stem": "The time in London is 12:00 (UTC+0). What is the time in a city in the UTC+5 zone?",
-   "options": [
-    "07:00",
-    "12:00",
-    "17:00",
-    "19:00"
-   ],
-   "answers": [
-    2
-   ],
-   "explanation": "UTC+5 is 5 hours ahead of UTC: 12:00 + 5 h = 17:00.",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §2.3 UTC and time zones"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-052",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "2.2 Motion of celestial objects. UTC",
-   "difficulty": 2,
-   "stem": "In Tokyo (UTC+9) it is 21:00 local time. What is the UTC time?",
-   "options": [
-    "06:00",
-    "12:00",
-    "21:00",
-    "03:00 next day"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "UTC is 9 hours behind Tokyo: 21:00 - 9 h = 12:00 UTC.",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §2.3 UTC and time zones"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-053",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "2.2 Motion of celestial objects. UTC",
-   "difficulty": 3,
-   "stem": "A plane departs London (UTC+0) at 10:00 UTC. The flight takes 7 hours. What is the local time on arrival in a UTC+5 city?",
-   "options": [
-    "17:00",
-    "22:00",
-    "15:00",
-    "20:00"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "Arrival in UTC: 10:00 + 7 h = 17:00 UTC. Local time UTC+5: 17:00 + 5 h = 22:00.",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §2.3 UTC and time zones"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-054",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "2.2 Motion of celestial objects. UTC",
-   "difficulty": 1,
-   "stem": "Which planet has the shortest orbital period around the Sun?",
-   "options": [
-    "Venus",
-    "Earth",
-    "Mercury",
-    "Mars"
-   ],
-   "answers": [
-    2
-   ],
-   "explanation": "Mercury is closest to the Sun and completes one revolution in about 88 days — the shortest period of all planets.",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §2.3 Motion of celestial objects"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-055",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "2.2 Motion of celestial objects. UTC",
-   "difficulty": 1,
-   "stem": "How long does Earth take to make one full rotation on its axis (sidereal day)?",
-   "options": [
-    "about 24 hours",
-    "12 hours",
-    "about 30 days",
-    "7 days"
-   ],
-   "answers": [
-    0
-   ],
-   "explanation": "Earth rotates once in about 24 hours (23 h 56 min sidereal day), which causes day and night.",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §2.3 Motion of celestial objects"
-   },
-   "keySource": "authored"
-  },
-  {
-   "id": "bts2-phys-056",
-   "book": "physics",
-   "grade": 9,
-   "chapter": "Circular motion / Astronomy",
-   "topic": "2.2 Motion of celestial objects. UTC",
-   "difficulty": 1,
-   "stem": "In the heliocentric system the centre of the planetary system is:",
-   "options": [
-    "Earth",
-    "the Sun",
-    "the Moon",
-    "Mars"
-   ],
-   "answers": [
-    1
-   ],
-   "explanation": "The heliocentric model (Copernicus) puts the Sun at the centre, with planets moving around it.",
-   "source": {
-    "type": "custom",
-    "ref": "Physics.pdf §2.3"
-   },
-   "keySource": "authored"
-  }
- ]
+  "questions": [
+    {
+      "id": "bts2-phys-001",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.2 Newton 1st",
+      "topic": "3.2 Newton 1st",
+      "difficulty": 2,
+      "stem": "Tendency of an object to resist any change in its state of motion",
+      "options": [
+        "mass",
+        "inertia",
+        "torque",
+        "gravity",
+        "tension"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2021 2093 Q1",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-002",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.1 Force",
+      "topic": "3.1 Force",
+      "difficulty": 2,
+      "stem": "«If a body is at rest or moving at a constant speed in a straight line, it will remain at rest or keep moving in a straight line at constant speed unless it is acted upon by a force» Which law is this?",
+      "options": [
+        "Newton’s 1st law",
+        "Newton’s 2nd law",
+        "Newton’s 3rd law",
+        "Universal law of gravity",
+        "Archimedes’ principle"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2021 2093 Q2",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-003",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.1 Force",
+      "topic": "3.1 Force",
+      "difficulty": 2,
+      "stem": "What should be the magnitude of friction force acting on an object which moves with constant velocity?",
+      "options": [
+        "0",
+        "15 N",
+        "30 N",
+        "60 N",
+        "120 N F = 30 N f = ?"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2021 2093 Q3",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-004",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.3 Newton 2nd",
+      "topic": "3.3 Newton 2nd",
+      "difficulty": 2,
+      "stem": "At which time interval net force acting on object is equal to zero?",
+      "options": [
+        "16 s – 24 s",
+        "0 – 24 s",
+        "0 – 10 s",
+        "10 s – 24 s",
+        "10 s – 16 s"
+      ],
+      "answers": [
+        4
+      ],
+      "explanation": "Correct answer: E.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2021 2093 Q4",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-005",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.3 Newton 2nd",
+      "topic": "3.3 Newton 2nd",
+      "difficulty": 2,
+      "stem": "Calculate the net force acting on object (cos 60° = 0.5, sin 60° = √3/2)",
+      "options": [
+        "0",
+        "2 N",
+        "2√3 N",
+        "4 N",
+        "8 N"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2021 2093 Q5",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-006",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.1 Force",
+      "topic": "3.1 Force",
+      "difficulty": 2,
+      "stem": "Fill in the blank An object released from a height falls to the ground. This indicates that there is a force acting on the object directed towards the centre of the earth. This downward force is called the ___________",
+      "options": [
+        "tension force",
+        "normal force",
+        "friction force",
+        "gravitational force",
+        "elastic force"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2021 2093 Q6",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-007",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.3 Newton 2nd",
+      "topic": "3.3 Newton 2nd",
+      "difficulty": 2,
+      "stem": "«The acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass» Which law is this?",
+      "options": [
+        "Newton’s 1st law",
+        "Newton’s 2nd law",
+        "Newton’s 3rd law",
+        "Universal law of gravity",
+        "Archimedes’ principle"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2021 2093 Q8",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-008",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.5 Applications",
+      "topic": "3.5 Applications",
+      "difficulty": 2,
+      "stem": "If the distance between two ships, one weighing 8×105 tons and the other 3×105 tons is 2 km. Find the gravitational force between these ships. (Take G = 6.67×10–11 N·m2 /kg2 )",
+      "options": [
+        "≈ 2 N",
+        "≈ 4 N",
+        "≈ 8 N",
+        "≈ 16 N",
+        "≈ 32 N"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2021 2093 Q11",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-009",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.8 Weightlessness",
+      "topic": "3.8 Weightlessness",
+      "difficulty": 2,
+      "stem": "Fill in the blank The sensation of ___________, or zero gravity, happens when the effects of gravity are not felt.",
+      "options": [
+        "weightlessness",
+        "equilibrium",
+        "inertia",
+        "potential",
+        "eclipse"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2021 2093 Q12",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-010",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.7 Weight & acceleration",
+      "topic": "3.7 Weight & acceleration",
+      "difficulty": 2,
+      "stem": "A 75 kg man stands in an elevator. What is the weight of man if the elevator begins to rise with acceleration 2 m/s2 ? (g = 10 m/s2 )",
+      "options": [
+        "900 N",
+        "825 N",
+        "750 N",
+        "675 N",
+        "600 N"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2021 2093 Q13",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-011",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.5 Applications",
+      "topic": "3.5 Applications",
+      "difficulty": 2,
+      "stem": "The mass of the Earth is 81 times greater than that of the Moon. At which point the gravitational force acting on an object between the Earth and the Moon is zero?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answers": [
+        4
+      ],
+      "explanation": "Correct answer: E.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2021 2093 Q15",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-012",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.1 Force",
+      "topic": "3.1 Force",
+      "difficulty": 2,
+      "stem": "Fill in the blank The force exerted by the Earth on an object is called the __________ of that object.",
+      "options": [
+        "energy",
+        "pressure",
+        "inertia",
+        "weight",
+        "speed"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2021 2093 Q18",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-013",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.3 Newton 2nd",
+      "topic": "3.3 Newton 2nd",
+      "difficulty": 2,
+      "stem": "A 2-kg object accelerates from rest to 5 m/s in 0.5 s. What is the net force on the object?",
+      "options": [
+        "5 N",
+        "10 N",
+        "20 N",
+        "25 N",
+        "40 N"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2021 2093 Q19",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-014",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.7 Weight & acceleration",
+      "topic": "3.7 Weight & acceleration",
+      "difficulty": 2,
+      "stem": "A 70 kg man stands on a scale in an elevator. When the elevator begins to rise, the scale reads 105 kg. What was the acceleration in terms of g?",
+      "options": [
+        "g/4",
+        "g/2",
+        "g",
+        "2g",
+        "4g"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2021 2093 Q20",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-015",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.1 Force",
+      "topic": "3.1 Force",
+      "difficulty": 2,
+      "stem": "What is the resultant force?",
+      "options": [
+        "5N to left",
+        "6N to right",
+        "11N to right",
+        "No resultant force"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2022 2093 Q21",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-016",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.1 Force",
+      "topic": "3.1 Force",
+      "difficulty": 2,
+      "stem": "A parachutist of mass 70 kg falls with terminal velocity (constant speed). Which combination gives the weight, air resistance and resultant force acting on him? Weight Air resistance Resultant force",
+      "options": [
+        "70 N down 70 N up Zero",
+        "700 N down Zero 700 N down",
+        "700 N down 700 N up Zero",
+        "700 N down 700 N up 700 N down"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2022 2093 Q22",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-017",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.2 Newton 1st",
+      "topic": "3.2 Newton 1st",
+      "difficulty": 2,
+      "stem": "The greater the inertia, the greater an object's",
+      "options": [
+        "speed",
+        "mass",
+        "velocity",
+        "acceleration"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2022 2093 Q23",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-018",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.2 Newton 1st",
+      "topic": "3.2 Newton 1st",
+      "difficulty": 2,
+      "stem": "Because of inertia, an object tends to move ______",
+      "options": [
+        "toward a larger object",
+        "in a curved path",
+        "away from a larger object",
+        "in a straight path"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2022 2093 Q24",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-019",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.5 Applications",
+      "topic": "3.5 Applications",
+      "difficulty": 2,
+      "stem": "Which body has more attraction Force in 2 cases below: I. the Earth and the Moon pulling each other II. the Earth and the Sun pulling each other a. the Sun; b. the Earth; c. the Moon; d. equal",
+      "options": [
+        "I-b; II-d",
+        "I-b; II-a",
+        "I-d; II-d",
+        "I-c; II-b"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2022 2093 Q25",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-020",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.1 Force",
+      "topic": "3.1 Force",
+      "difficulty": 2,
+      "stem": "A wooden beam of 2 kg is pulled horizontally with constant speed using a spring. The coefficient of friction is 0.3. Find the extension of the spring? Spring constant k=100 N/m.",
+      "options": [
+        "4 cm",
+        "0.5 cm",
+        "6 cm",
+        "5 cm"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2022 2093 Q27",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-021",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.5 Applications",
+      "topic": "3.5 Applications",
+      "difficulty": 2,
+      "stem": "Determine the acceleration of the free fall of the body at an altitude equal to the radius of the Earth.",
+      "options": [
+        "2g",
+        "g",
+        "g/2",
+        "g/4"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2022 2093 Q29",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-022",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.5 Applications",
+      "topic": "3.5 Applications",
+      "difficulty": 2,
+      "stem": "A load weighing 100 kg is lifted up on a rope with an acceleration of 0.1 m/s2 . Find the tension in the rope. Take g=9.8 m/s2",
+      "options": [
+        "990 N",
+        "980 N",
+        "970 N",
+        "10 N Questions 31-32 Two boxes having masses of 3 kg and 6 kg, attached to each other by a rope, rest on a horizontal smooth surface. If the 3-kg box is pulled by a force of 18 N, as shown in the figure, find"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2022 2093 Q30",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-023",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.4 Newton 3rd",
+      "topic": "3.4 Newton 3rd",
+      "difficulty": 2,
+      "stem": "Compare the rope tensions in these cases: I. two people pull the rope by the ends with forces F II. one end of the rope is free, and the other end is pulled by a person with a force of F III. one end of the rope is attached to the wall, and the other end is pulled by a person with a force of F",
+      "options": [
+        "I =III>II",
+        "I>III>II",
+        "I=II=III",
+        "III>II=I"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2022 2093 Q37",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-024",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.1 Force (Hooke)",
+      "topic": "3.1 Force (Hooke)",
+      "difficulty": 2,
+      "stem": "A spring with a length of L1 = 6 cm, under the action of a force F1 = 50 N, extended by ΔL = 4 mm. Determine the length L2 of the same spring under the action of a force F2 = 200 N",
+      "options": [
+        "22 cm",
+        "1.6 cm",
+        "7.6 cm",
+        "16 cm Questions 39-40 The body of mass m=2 kg is pulled up an inclined plane at an angle 370 with force F= 20N. (sin 370 =0.6 ; cos370 = 0.8)"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2022 2093 Q38",
+        "key": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-phys-025",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.2 Newton 1st",
+      "topic": "3.2 Newton 1st",
+      "difficulty": 2,
+      "stem": "An object is moving at a constant speed on a straight road. According to Newton's First Law, what will happen if no external forces act on the object?",
+      "options": [
+        "The object will gradually come to a stop.",
+        "The object will continue moving at a constant speed.",
+        "The object will speed up.",
+        "None of them."
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2024 2093kz Q22",
+        "key": "derived"
+      }
+    },
+    {
+      "id": "bts2-phys-026",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.1 Force",
+      "topic": "3.1 Force",
+      "difficulty": 2,
+      "stem": "Find the acceleration of the 5 kg box if the force acting on the box is 10 N.",
+      "options": [
+        "50 N/kg",
+        "10 N/kg",
+        "5 N/kg",
+        "2 N/kg"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2024 2093kz Q24",
+        "key": "derived"
+      }
+    },
+    {
+      "id": "bts2-phys-027",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.5 Applications",
+      "topic": "3.5 Applications",
+      "difficulty": 2,
+      "stem": "Two ships are 6 kilometers apart. One ship weighs 8×105 tons, and the other weighs 3×106 tons. What is the gravitational force between them? ( G=6,6×10−11 Nm2 /kg2 ).",
+      "options": [
+        "1,1 N",
+        "2,2 N",
+        "3,3 N",
+        "4,4 N"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2024 2093kz Q28",
+        "key": "derived"
+      }
+    },
+    {
+      "id": "bts2-phys-028",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.7 Weight & acceleration",
+      "topic": "3.7 Weight & acceleration",
+      "difficulty": 2,
+      "stem": "An 80 kg man stands in an elevator. What is the man's weight if the elevator starts moving upward with an acceleration of 2 m/s²?(g=10 m/s2 )",
+      "options": [
+        "800 N",
+        "840 N",
+        "900 N",
+        "960 N"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2024 2093kz Q29",
+        "key": "derived"
+      }
+    },
+    {
+      "id": "bts2-phys-029",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.1 Force",
+      "topic": "3.1 Force",
+      "difficulty": 2,
+      "stem": "Who provided a basis for the study of dynamics?",
+      "options": [
+        "Newton",
+        "Einstein",
+        "Copernicus",
+        "Keppler"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2024 2093kz Q30",
+        "key": "derived"
+      }
+    },
+    {
+      "id": "bts2-phys-030",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.5 Applications",
+      "topic": "3.5 Applications",
+      "difficulty": 2,
+      "stem": "A rocket needs to leave the Earth and go into space. To do this, it must reach a certain speed called \"escape velocity.\" For Earth, the escape velocity is about 11 kilometers per second (km/s). A rocket travels at 5 km/s. Will it escape the Earth?",
+      "options": [
+        "Yes, because 5 km/s is the escape velocity.",
+        "No, because 5 km/s is less than the escape velocity.",
+        "Yes, because it is fast enough.",
+        "None of them For questions 32-33 use this example. A frictionless system consisting of masses m1=2 kg and m2=3 kg is shown in the figure. (sin 370 =0.6, cos 370 =0.8, g=10 m/s2 )"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2024 2093kz Q31",
+        "key": "derived"
+      }
+    },
+    {
+      "id": "bts2-phys-031",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.3 Newton 2nd",
+      "topic": "3.3 Newton 2nd",
+      "difficulty": 2,
+      "stem": "A 2-kg object accelerates from rest to 10 m/s in 5 s.What is the net force acting on the object?",
+      "options": [
+        "50 N",
+        "20 N",
+        "4 N",
+        "2 N"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2024 2093kz Q39",
+        "key": "derived"
+      }
+    },
+    {
+      "id": "bts2-phys-032",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "3.7 Weight & acceleration",
+      "topic": "3.7 Weight & acceleration",
+      "difficulty": 2,
+      "stem": "What is the weight on earth of a 50 kg person? (g=10 N/kg)",
+      "options": [
+        "5 N",
+        "10 N",
+        "50 N",
+        "500 N"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D.",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-2 2024 2093kz Q40",
+        "key": "derived"
+      }
+    },
+    {
+      "id": "bts2-phys-033",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "1.8 Angular speed",
+      "difficulty": 1,
+      "stem": "A wheel makes 2 full revolutions every second. What is its angular speed?",
+      "options": [
+        "4π rad/s",
+        "2π rad/s",
+        "π rad/s",
+        "8π rad/s"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "One revolution takes 1/2 s, so the frequency is n = 2 Hz. ω = 2πn = 2π*2 = 4π rad/s.",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §1.8 Angular speed"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-034",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "1.8 Angular speed",
+      "difficulty": 2,
+      "stem": "A point rotates with period T = 4 s. What is its angular speed?",
+      "options": [
+        "π/2 rad/s",
+        "2π rad/s",
+        "4π rad/s",
+        "8π rad/s"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "ω = 2π/T = 2π/4 = π/2 rad/s.",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §1.8 Angular speed"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-035",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "1.8 Angular speed",
+      "difficulty": 2,
+      "stem": "A disk rotates with angular speed ω = 10π rad/s. How many revolutions does it make per second?",
+      "options": [
+        "10",
+        "5",
+        "2.5",
+        "20"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "n = ω/(2π) = 10π/(2π) = 5 revolutions per second.",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §1.8 Angular speed"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-036",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "1.8 Angular speed",
+      "difficulty": 2,
+      "stem": "A point on the rim of a wheel of radius 0.2 m rotates with ω = 5π rad/s. What is the linear speed of the point?",
+      "options": [
+        "5π m/s",
+        "π m/s",
+        "0.2π m/s",
+        "25π m/s"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "v = ωR = 5π * 0.2 = π ≈ 3.14 m/s.",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §1.8 (v = ωR)"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-037",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "1.8 Angular speed",
+      "difficulty": 3,
+      "stem": "What is the angular speed of a clock's minute hand?",
+      "options": [
+        "π/1800 rad/s",
+        "π/60 rad/s",
+        "2π rad/s",
+        "60π rad/s"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "The minute hand makes one revolution in 60 min = 3600 s. ω = 2π/3600 = π/1800 rad/s (about 0.00175 rad/s).",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §1.8"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-038",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "1.8 Angular speed",
+      "difficulty": 2,
+      "stem": "Two wheels rotate with the same angular speed. The radius of the first is 0.1 m, the second 0.3 m. How do the linear speeds of points on their rims compare?",
+      "options": [
+        "equal",
+        "the second is 3 times larger",
+        "the first is 3 times larger",
+        "the second is 9 times larger"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "v = ωR with the same ω: speed is proportional to radius. R2/R1 = 0.3/0.1 = 3, so the second point moves 3 times faster.",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §1.8 (v = ωR)"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-039",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "1.9 Centripetal acceleration",
+      "difficulty": 1,
+      "stem": "A car moves in a circle of radius 5 m with speed 10 m/s. Find its centripetal acceleration.",
+      "options": [
+        "2 m/s²",
+        "20 m/s²",
+        "50 m/s²",
+        "0.5 m/s²"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "a = v²/R = 10²/5 = 100/5 = 20 m/s².",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §1.9 Centripetal acceleration"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-040",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "1.9 Centripetal acceleration",
+      "difficulty": 2,
+      "stem": "A car turns on a road with radius of curvature 50 m, moving at 36 km/h. Find the centripetal acceleration.",
+      "options": [
+        "1.44 m/s²",
+        "2 m/s²",
+        "7.2 m/s²",
+        "12.96 m/s²"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "36 km/h = 10 m/s. a = v²/R = 100/50 = 2 m/s².",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §1.9"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-041",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "1.9 Centripetal acceleration",
+      "difficulty": 3,
+      "stem": "A point moves in a circle of radius 1 m with angular speed ω = 2π rad/s. Find its centripetal acceleration.",
+      "options": [
+        "2π m/s²",
+        "4π² m/s² (≈39.5 m/s²)",
+        "π m/s²",
+        "39.5π m/s²"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "a = ω²R = (2π)²*1 = 4π² ≈ 39.5 m/s².",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §1.9 (a = ω²R)"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-042",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "1.9 Centripetal acceleration",
+      "difficulty": 1,
+      "stem": "Centripetal acceleration is always directed:",
+      "options": [
+        "along the velocity, forward",
+        "perpendicular to the velocity, away from the centre",
+        "perpendicular to the velocity, towards the centre of rotation",
+        "tangentially, along the circle"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Centripetal acceleration is perpendicular to the velocity and directed toward the centre of the circle — that is why it changes only the direction of motion.",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §1.9"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-043",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "1.9 Centripetal acceleration",
+      "difficulty": 2,
+      "stem": "A body moves in a circle of fixed radius. If its speed doubles, its centripetal acceleration:",
+      "options": [
+        "stays the same",
+        "doubles",
+        "quadruples",
+        "halves"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "a = v²/R: acceleration depends on speed squared. Doubling v multiplies a by 2² = 4.",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §1.9"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-044",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "1.9 Centripetal acceleration",
+      "difficulty": 2,
+      "stem": "A body moves in a circle with fixed speed. If the radius halves, its centripetal acceleration:",
+      "options": [
+        "halves",
+        "stays the same",
+        "doubles",
+        "quadruples"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "a = v²/R: with v fixed, halving R doubles a.",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §1.9"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-045",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "2.1 Stellar magnitude",
+      "difficulty": 1,
+      "stem": "Two stars have visible (apparent) stellar magnitudes 2 and -1. Which star appears brighter?",
+      "options": [
+        "the star with magnitude 2",
+        "the star with magnitude -1",
+        "they are equally bright",
+        "cannot be determined from magnitudes"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "The smaller the magnitude number, the brighter the object looks. Magnitude -1 is brighter than magnitude 2.",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §2.1 Stellar magnitude"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-046",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "2.1 Stellar magnitude",
+      "difficulty": 2,
+      "stem": "Star A shines 100 times brighter than star B. What is the difference of their visible stellar magnitudes?",
+      "options": [
+        "1",
+        "2.5",
+        "5",
+        "10"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "A difference of 5 magnitudes corresponds to a brightness ratio of about 100 (2.512^5 ≈ 100).",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §2.1 (2.51 per magnitude)"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-047",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "2.1 Stellar magnitude",
+      "difficulty": 1,
+      "stem": "If two stars differ by 1 in visible magnitude, how many times brighter is the one with the smaller magnitude?",
+      "options": [
+        "10 times",
+        "about 2.51 times",
+        "5 times",
+        "2 times"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "By definition of the magnitude scale, a difference of 1 magnitude = a brightness ratio of 2.51 (5 magnitudes = 100 times).",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §2.1"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-048",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "2.1 Stellar magnitude",
+      "difficulty": 1,
+      "stem": "Absolute stellar magnitude is the visible magnitude a star would have if it were located at a distance of:",
+      "options": [
+        "1 parsec",
+        "10 parsecs",
+        "1 light-year",
+        "100 parsecs"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Absolute magnitude is the apparent magnitude at the standard distance of 10 parsecs; it shows the star's true brightness.",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §2.1"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-049",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "2.1 Stellar magnitude",
+      "difficulty": 2,
+      "stem": "Sirius has apparent magnitude -1.46 and Canopus -0.74. Which star looks brighter in the sky?",
+      "options": [
+        "Canopus",
+        "Sirius",
+        "they look equally bright",
+        "the brighter one cannot be told from magnitudes alone"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "-1.46 < -0.74. The smaller magnitude means brighter, so Sirius looks brighter.",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §2.1 (apparent magnitudes)"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-050",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "2.1 Stellar magnitude",
+      "difficulty": 3,
+      "stem": "A star was moved to twice its distance from Earth (everything else unchanged). Its apparent brightness fell 4 times. How did its visible magnitude change?",
+      "options": [
+        "increased by 1.5",
+        "decreased by 1.5",
+        "increased by 3",
+        "decreased by 3"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Δm = 2.5*log10(4) ≈ 1.5. Dimmer means a larger magnitude number, so the magnitude increased by about 1.5.",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §2.1"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-051",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "2.2 Motion of celestial objects. UTC",
+      "difficulty": 2,
+      "stem": "The time in London is 12:00 (UTC+0). What is the time in a city in the UTC+5 zone?",
+      "options": [
+        "07:00",
+        "12:00",
+        "17:00",
+        "19:00"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "UTC+5 is 5 hours ahead of UTC: 12:00 + 5 h = 17:00.",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §2.3 UTC and time zones"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-052",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "2.2 Motion of celestial objects. UTC",
+      "difficulty": 2,
+      "stem": "In Tokyo (UTC+9) it is 21:00 local time. What is the UTC time?",
+      "options": [
+        "06:00",
+        "12:00",
+        "21:00",
+        "03:00 next day"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "UTC is 9 hours behind Tokyo: 21:00 - 9 h = 12:00 UTC.",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §2.3 UTC and time zones"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-053",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "2.2 Motion of celestial objects. UTC",
+      "difficulty": 3,
+      "stem": "A plane departs London (UTC+0) at 10:00 UTC. The flight takes 7 hours. What is the local time on arrival in a UTC+5 city?",
+      "options": [
+        "17:00",
+        "22:00",
+        "15:00",
+        "20:00"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Arrival in UTC: 10:00 + 7 h = 17:00 UTC. Local time UTC+5: 17:00 + 5 h = 22:00.",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §2.3 UTC and time zones"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-054",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "2.2 Motion of celestial objects. UTC",
+      "difficulty": 1,
+      "stem": "Which planet has the shortest orbital period around the Sun?",
+      "options": [
+        "Venus",
+        "Earth",
+        "Mercury",
+        "Mars"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Mercury is closest to the Sun and completes one revolution in about 88 days — the shortest period of all planets.",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §2.3 Motion of celestial objects"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-055",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "2.2 Motion of celestial objects. UTC",
+      "difficulty": 1,
+      "stem": "How long does Earth take to make one full rotation on its axis (sidereal day)?",
+      "options": [
+        "about 24 hours",
+        "12 hours",
+        "about 30 days",
+        "7 days"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Earth rotates once in about 24 hours (23 h 56 min sidereal day), which causes day and night.",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §2.3 Motion of celestial objects"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-056",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Circular motion / Astronomy",
+      "topic": "2.2 Motion of celestial objects. UTC",
+      "difficulty": 1,
+      "stem": "In the heliocentric system the centre of the planetary system is:",
+      "options": [
+        "Earth",
+        "the Sun",
+        "the Moon",
+        "Mars"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "The heliocentric model (Copernicus) puts the Sun at the centre, with planets moving around it.",
+      "source": {
+        "type": "custom",
+        "ref": "Physics.pdf §2.3"
+      },
+      "keySource": "authored"
+    },
+    {
+      "id": "bts2-phys-057",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Michael runs up a hill that is 30 m lon at an elevation of 30° above the horizontal. What is his vertical displacement? (sin 30° = 0.5, cos 30° = 0.87)",
+      "options": [
+        "26.1 m",
+        "34.5 m",
+        "15 m",
+        "3.9 m",
+        "60 m"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1093 Q4",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-058",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "For the velocity-time graph below find distance travelled in the first 5 seconds",
+      "options": [
+        "30 m",
+        "60 m",
+        "90 m",
+        "120 m",
+        "150 m"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1093 Q5",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-059",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Fill in the blank Acceleration is change of ______ per unit time",
+      "options": [
+        "force",
+        "energy",
+        "momentum",
+        "displacement",
+        "velocity"
+      ],
+      "answers": [
+        4
+      ],
+      "explanation": "Correct answer: E",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1093 Q7",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-060",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "A train increases its speed steadily from 12 m/s to 72 km/h in 10 seconds. Calculate acceleration of train",
+      "options": [
+        "0.8 m/s2",
+        "2 m/s2",
+        "3.2 m/s2",
+        "6 m/s2",
+        "7.2 m/s2"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1093 Q8",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-061",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "The speeds of a car travelling on a straight road are given below at successive intervals of 1 second. Time (s) 0 1 2 3 4 Speed (m/s) 0 2 4 6 8 The car travels 1) with an average velocity of 4 m/s 2) 16 m in 4 s 3) with a uniform acceleration of 2 m/s2 . Which statement(s) is (are) correct?",
+      "options": [
+        "1, 2, 3",
+        "1, 2",
+        "2, 3",
+        "1",
+        "3"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1093 Q9",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-062",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Fill in the blank The area under a velocity–time graph measures the __________",
+      "options": [
+        "force",
+        "acceleration",
+        "speed",
+        "distance",
+        "energy"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1093 Q10",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-063",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "The velocity of an object at t=0 is measured as ϑ = 25 m/s. Find its displacement at t=10s if it accelerates uniformly at 1.5 m/s2",
+      "options": [
+        "375 m",
+        "325 m",
+        "250 m",
+        "175 m",
+        "125 m"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1093 Q11",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-064",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "A rock rolling down a slope from rest covers a distance of 4 m in the first second. What distance will it cover in 3 s?",
+      "options": [
+        "9 m",
+        "15 m",
+        "22.5 m",
+        "27 m",
+        "36 m"
+      ],
+      "answers": [
+        4
+      ],
+      "explanation": "Correct answer: E",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1093 Q12",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-065",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Fill in the blank _________ is the only force acting object which is in free fall",
+      "options": [
+        "friction",
+        "gravity",
+        "normal force",
+        "nuclear force",
+        "centripetal force"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1093 Q13",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-066",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "An object is thrown vertically downwards from a height, at an initial velocity of 50 m/s. If it strikes the ground at 70 m/s, calculate the initial height of the object from the ground (Take g = 10 m/s2 )",
+      "options": [
+        "140 m",
+        "100 m",
+        "280 m",
+        "240 m",
+        "120 m"
+      ],
+      "answers": [
+        4
+      ],
+      "explanation": "Correct answer: E",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1093 Q14",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-067",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "The velocity-time graph below describe the motion of object thrown vertically upward from the top of a building. Take g = 10 m/s2 1) The object changed its direction after 6 s 2) The initial velocity equal to 80 m/s 3) The building height is equal to 140 m Which statement(s) is (are) correct?",
+      "options": [
+        "1",
+        "2",
+        "2, 3",
+        "1, 3",
+        "1, 2, 3"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1093 Q15",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-068",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "A particle moving in a circular path is always accelerated toward the centre and the acceleration is always perpendicular to the direction of the velocity. This acceleration is called",
+      "options": [
+        "centripetal acceleration",
+        "linear acceleration",
+        "tangential acceleration",
+        "angular acceleration",
+        "total acceleration"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1093 Q16",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-069",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Calculate the period the minute hand of a table clock?",
+      "options": [
+        "30 s",
+        "1 min",
+        "1 h",
+        "12 h",
+        "24 h"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1093 Q17",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-070",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "An iron wheel of radius 30 cm is rotating about an axis at an angular speed of 50π rad/s. Find the tangential speed at the rim of the wheel. (Take π to be 3)",
+      "options": [
+        "45 m/s",
+        "225 m/s",
+        "1500 m/s",
+        "2250 m/s",
+        "4500 m/s"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1093 Q18",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-071",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "A toy car is following a circular path with a period of 1 s. If the radius of the circular path is 50 cm, find centripetal acceleration of the toy (Take π to be 3)",
+      "options": [
+        "1.5 m/s2",
+        "3 m/s2",
+        "6 m/s2",
+        "9 m/s2",
+        "18 m/s2"
+      ],
+      "answers": [
+        4
+      ],
+      "explanation": "Correct answer: E",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1093 Q19",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-072",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "At what speed should the car pass the middle of the convex bridge with a radius of 0.04 km, so that the centripetal acceleration is equal to the acceleration of gravity? (Take g = 10 m/s2 )",
+      "options": [
+        "10 m/s",
+        "20 m/s",
+        "30 m/s",
+        "40 m/s",
+        "50 m/s"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1093 Q20",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-073",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Fill in the blank An object is in motion if its place changes with respect to a fixed point which we call ______________",
+      "options": [
+        "point object",
+        "reference point",
+        "displacement",
+        "distance",
+        "position"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1094 Q11",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-074",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "While a bus moves at a velocity of 30 m/s due east, a van from the opposite direction moves at a velocity of 20 m/s, both are relative to the ground. What is the velocity of the bus relative to the van?",
+      "options": [
+        "10 m/s",
+        "20 m/s",
+        "30 m/s",
+        "50 m/s",
+        "70 m/s"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1094 Q12",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-075",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "A 10kg ball moving at 13m/s strikes a 20kg ball at rest. After the collision the 10kg ball is moving with a velocity of 7m/s. What is the velocity of the second ball?",
+      "options": [
+        "6m/s",
+        "3m/s",
+        "12m/s",
+        "4m/s"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q21",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-076",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Determine the momentum of 1 ton car moving southward at 20 m/s",
+      "options": [
+        "20000 Kg * m/s east",
+        "10000 Kg * m/s north",
+        "20000 Kg * m/s north",
+        "20000 Kg * m/s south"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q22",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-077",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "A ball has 17 J of kinetic energy and its total mechanical energy is 25 J. If the ball has a mass of 4 kg, what is its height above the ground?",
+      "options": [
+        "0.2 m",
+        "0.5 m",
+        "5 m",
+        "25 m"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q23",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-078",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "A large box slides across a frictionless surface with a velocity of 12 m/s and a mass of 4 kg, collides with a smaller box with a mass of 2 kg that is stationary. The boxes stick together. What is the velocity of the two combined masses after collision?",
+      "options": [
+        "0 m/s",
+        "4 m/s",
+        "8 m/s",
+        "12 m/s"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q24",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-079",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "What are the units of work?",
+      "options": [
+        "Newtons",
+        "Joules",
+        "Watts",
+        "Hertz"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q25",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-080",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "An object attached to one end of a spring makes 20 complete oscillations in 10 s. Its period is:",
+      "options": [
+        "2 Hz",
+        "10 s",
+        "0.5 s",
+        "2 s"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: A, B, C, D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q26",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-081",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "A vertical spring with a spring constant of 10N/m is stationary. An 0.8kg mass is attached to the end of the spring. What is the maximum displacement that the spring will stretch?",
+      "options": [
+        "1.6 m",
+        "2 m",
+        "2.4 m",
+        "2.8 m"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q27",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-082",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "The period of oscillating simple pendulum is 2 seconds. After how much time from t=0 will its displacement be half the amplitude? x=Acos(⍵t + 𝜑)",
+      "options": [
+        "⅙ s",
+        "⅓ s",
+        "½ s",
+        "1 s"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q28",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-083",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Find the length of a pendulum that has a period of 6 seconds ( take π ≈ 3 )",
+      "options": [
+        "1 m",
+        "2 m",
+        "4 m",
+        "10 m"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q29",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-084",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "A toy cork gun contains a spring whose spring constant is 10.0 N/m. The spring is compressed 5.00 cm and then used to propel a 6.00-g cork. The cork, however, sticks to the spring for 1.00 cm beyond its unstretched length before separation occurs. The velocity of this cork is:",
+      "options": [
+        "1.02 m/s",
+        "1.41 m/s",
+        "2.00 m/s",
+        "2.04 m/s"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q30",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-085",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "fill in the blank with the correct word: _______________ is a phenomenon that occurs when the matching vibrations of another object increase the amplitude of an object’s oscillations.",
+      "options": [
+        "Resonance",
+        "Harmonic motion",
+        "Frequency",
+        "Impulse"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q31",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-086",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "What is the frequency of oscillations represented on the graph?",
+      "options": [
+        "0.25 Hz",
+        "0.5 Hz",
+        "1 Hz",
+        "2 Hz"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q33",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-087",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Which of the following affects the period of a pendulum?",
+      "options": [
+        "mass",
+        "length of the string",
+        "tension of the string",
+        "shape of the mass on the string"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q34",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-089",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "A 25-g ball is released from rest 80 m above the surface of Earth. During the fall the total internal energy of the ball and air increases by 15 J. Just before it hits the surface its speed is",
+      "options": [
+        "20 m/s",
+        "36 m/s",
+        "40 m/s",
+        "45 m/s"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q36",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-090",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "The equations of an oscillating mass-spring system can be defined by the formula: x =10cos(2πt + π). Determine the period of the oscillating system.",
+      "options": [
+        "0.5 s",
+        "1 s",
+        "1.5 s",
+        "2 s"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q37",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-091",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "A 4kg explosive object, which is at rest on a smooth plane, fragments into two pieces of masses 1 kg and 3 kg after an internal explosion. If the 3 kg piece moves due east at a speed of 3 m/s, what is the velocity of the other piece?",
+      "options": [
+        "1 m/s",
+        "5m/s",
+        "6 m/s",
+        "9 m/s"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q38",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-092",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "A 25-g ball is released from rest 80 m above the surface of Earth. During the fall th8e total internal energy of the ball and air increases by 15 J. Just before it hits the surface its speed is",
+      "options": [
+        "20 m/s",
+        "36 m/s",
+        "40 m/s",
+        "45 m/s"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3094 Q26",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-094",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "A photon has a frequency of 2×106 Hz. Calculate its energy. (h=6.63×10-34 Js)",
+      "options": [
+        "6.63×10-28 J",
+        "13.26×10-28 J",
+        "6.63×10-40 J",
+        "13.26×10-40 J"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q22",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-095",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Red light having an energy of 1.77 eV is projected onto magnesium metal to which electrons are bound by 3.68 eV. Calculate the kinetic energy of the ejected electrons.",
+      "options": [
+        "2 eV",
+        "2.09 eV",
+        "3.68 eV",
+        "Electron would not be ejected"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q23",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-096",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Fill in the blank: ______________ is one of the most penetrating form of high-energy electromagnetic radiation.",
+      "options": [
+        "𝛼 decay",
+        "𝛽 decay",
+        "X rays",
+        "Fusion"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q24",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-097",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Which decay occurs as a result of a transmutation of one neutron into one proton in the nucleus?",
+      "options": [
+        "𝛽+ decay",
+        "𝛼 decay",
+        "𝛽- decay",
+        "γ rays"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q25",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-098",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Complete the following equation by adding the missing element: 𝐻 + 𝐻 → 𝑋 + 𝑛 0 1 1 3 1 2",
+      "options": [
+        "𝐻 2 4",
+        "𝐻 2 3",
+        "𝐻 2 5",
+        "𝐿 3 4"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q26",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-100",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Which of the following radiations has the highest penetrating power?",
+      "options": [
+        "𝛽+ decay",
+        "𝛼 decay",
+        "𝛽- decay",
+        "γ rays"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q28",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-101",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "By what process is 𝑁 11 23 converted into 𝑀 12 23 ?",
+      "options": [
+        "𝛽+ decay",
+        "𝛼 decay",
+        "𝛽- decay",
+        "γ rays"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q29",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-102",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "The half-life of carbon-14 is 5000 years. A meteorite fell to Earth 15,000 years ago. What percentage of his original carbon-14 remained when it was found by scientists?",
+      "options": [
+        "107%",
+        "77%",
+        "27%",
+        "12.5%"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q30",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-103",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "What was discovered by Rutherford, Marsden and Geiger when they conducted experiment in 1911? They bombarded a thin gold sheet with the alpha particles emitted by radium.",
+      "options": [
+        "Electrons",
+        "Atomic nucleus",
+        "Atomic shells",
+        "Neutrinos"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q31",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-104",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "The half-life of a radioactive substance is 3 days. How many days does it take for 75% of this substance to decay?",
+      "options": [
+        "15",
+        "3",
+        "12",
+        "6"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q32",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-105",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Calculate binding energy of 𝐿 3 6 (∆m = 0.0343u, 1u = 932 MeV/c2)",
+      "options": [
+        "≈ 22 MeV",
+        "≈ 32 MeV",
+        "≈ 42MeV",
+        "≈ 52 MeV"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q33",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-106",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "The atomic number of fluorine is 9. What is the mass number of a fluorine atom with 8 neutrons?",
+      "options": [
+        "1",
+        "8",
+        "15",
+        "17"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q34",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-107",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "How many neutrons (1n) was emitted from fission reaction shown below 235U + 1n → 141Ba + 92Kr + ….",
+      "options": [
+        "3 (1n)",
+        "2 (1n)",
+        "1 (1n)",
+        "0 (1n)"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q35",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-108",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "What is the mass defect of 𝐿 3 7 ? (mp = 1.007 u, mn = 1.009 u, 𝐿 3 7 atomic mass = 7.016 u)",
+      "options": [
+        "0.023 u",
+        "0.038 u",
+        "0.041 u",
+        "0.058 u"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q36",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-109",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "What is the half-life time in seconds for the graph shown below",
+      "options": [
+        "200 s",
+        "240 s",
+        "280 s",
+        "320 s"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q37",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-110",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "A photon with 5.1 eV of energy can eject an electron from a piece of gold. What wavelength does light with this energy have? (1eV = 1.60×10-19 J, h=6.63×10-34 Js)",
+      "options": [
+        "2 ×10-7 𝑚",
+        "3×10-7 𝑚",
+        "3.5×10-7 𝑚",
+        "2.5×10-7𝑚"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q38",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-111",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "In the alpha decay 𝑇ℎ 90 230 → 𝑋 + 𝐻 2 4 𝑍 𝐴 , identify the mass number and atomic number of the X nucleus.",
+      "options": [
+        "A=228, Z=86",
+        "A=234, Z=92",
+        "A=230, Z=94",
+        "A=226, Z=88"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q39",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-112",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Which particles are called nucleons?",
+      "options": [
+        "Electrons and neutrons",
+        "Protons and electrons",
+        "Protons, neutrons",
+        "Only electrons"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q40",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-113",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Match the following examples to the correct. I) State this is to say that, with respect to the Earth, the passenger is moving at 85 km/h to the west. II) Usain Bolt running 100 m in 9. 69 seconds. III) Object had an initial position of 9m and final position of 15 m. Change in position is 6 m. a) point mass b) displacement c) reference frame",
+      "options": [
+        "I→a; II→b; III→c",
+        "I→c; II→b; III→a",
+        "I→c; II→a; III→b",
+        "I→a; II→c; III→b"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2023 1091 Q41",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-114",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "While a bus moves at a velocity of 30 m/s due east, a van from the opposite direction moves at a velocity of 20 m/s, both are relative to the ground. What is the velocity of the van relative to the bus? (to the right positive (+) and to the left negative (-)",
+      "options": [
+        "-50 m/s",
+        "-10 m/s",
+        "10 m/s",
+        "50 m/s"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2023 1091 Q42",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-115",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Find the resultant vector R=K+L+M+N",
+      "options": [
+        "0",
+        "2L",
+        "2M",
+        "2K"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2023 1091 Q43",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-116",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Which pair of vectors could NOT produce a resultant vector of 9 m?",
+      "options": [
+        "3 m and 6 m",
+        "4 m and 11 m",
+        "2 m and 10 m",
+        "5 m and 16 m"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2023 1091 Q44",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-117",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Which of the following physical quantities is NOT given correctly?",
+      "options": [
+        "Distance→Scalar",
+        "Force→Scalar",
+        "Acceleration→Vector",
+        "Displacement→Vector"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2023 1091 Q45",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-118",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "According to the υ-t graph, find acceleration and displacement of an object.",
+      "options": [
+        "2 m/s2 and 32 m",
+        "-2 m/s2 and 32 m",
+        "2 m/s2 and 16 m",
+        "- 2 m/s2 and 16 m"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2023 1091 Q47",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-119",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "The velocity of the train increases from 36 km/h to 54 km/h in 20 seconds. Which one is the velocity equation of a train?",
+      "options": [
+        "υ =15 + 0,5t",
+        "υ =10 + 0,25t",
+        "υ =15 - 2,5t",
+        "υ =10 – 0,5t"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2023 1091 Q48",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-120",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "For the velocity-time graph below find distance travelled in the first 4 seconds",
+      "options": [
+        "90 m",
+        "120 m",
+        "150 m",
+        "180 m"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2023 1091 Q50",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-121",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Which of the following statements about the graph is correct?",
+      "options": [
+        "In the first 2 seconds, the object moves at a constant speed.",
+        "The object between the 2nd second and the 4th is at rest.",
+        "At 5 seconds, the object moved back.",
+        "Between the 5th second to 8th second, the velocity of the object has increased."
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2023 1091 Q51",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-122",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "An object starts to move from rest at 5 m/s2 constant acceleration. Find the distance that object covers in 4 seconds.",
+      "options": [
+        "20 m",
+        "40 m",
+        "60 m",
+        "80 m"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2023 1091 Q52",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-123",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "The velocity equation of an object is υ = 14 – 0,5t. What will its velocity be after 4 seconds?",
+      "options": [
+        "16 m/s",
+        "12 m/s",
+        "10 m",
+        "4 m"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2023 1091 Q53",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-124",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Which formula is wrong for an object freely falling from the height of ℎ?",
+      "options": [
+        "The formula of time is & 2ℎ ! .",
+        "The formula of velocity is 2𝑔𝑡.",
+        "The formula of height is 𝑣2 /2g",
+        "The formula of height is 𝑣𝑡/2"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2023 1091 Q54",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-125",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "What is the displacement of the freely falling object for the first 5 seconds?",
+      "options": [
+        "5 m",
+        "25 m",
+        "50 m",
+        "125 m"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2023 1091 Q55",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-126",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "How does the period change if frequency increases 2 times?",
+      "options": [
+        "Increases 2 times",
+        "Increases 4 times",
+        "Decreases 2 times",
+        "Decreases 4 times"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2023 1091 Q57",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-127",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "Which of the following statements is incorrect?",
+      "options": [
+        "The units for angular speed are radians per second (rad/s).",
+        "The equation v=rω says that the tangential speed v is proportional to the distance r from the centre of rotation.",
+        "Angular speed is defined as the rate of change in angular displacement of a particle in a circular motion.",
+        "Frequency is time it takes for one wave cycle to complete."
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2023 1091 Q58",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    },
+    {
+      "id": "bts2-phys-128",
+      "book": "physics",
+      "grade": 9,
+      "chapter": "Physics",
+      "topic": "Physics",
+      "difficulty": 1,
+      "stem": "For the velocity-time graph above find distance travelled in the first 4 seconds",
+      "options": [
+        "90 m",
+        "120 m",
+        "150 m",
+        "180 m"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2023 1092 Q41",
+        "keySource": "xlsx"
+      },
+      "keySource": "xlsx"
+    }
+  ]
 }

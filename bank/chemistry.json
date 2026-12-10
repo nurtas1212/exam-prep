@@ -1784,6 +1784,1778 @@
         "ref": "BTS-2 2024 2093kz Q20",
         "key": "derived"
       }
+    },
+    {
+      "id": "bts2-chem-075",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "During the lab work: Chemistry teacher put four chemicals into the four beakers and arranged the circuit with bulb to the beakers with power supply 12V. By using the knowledge analysis, the lightening of bulb. Will the bulb be lightening on or off? N1 beaker – Sugar solution N2 beaker - CuSO4 solution N3 beaker - Acetic acid solution N4 beaker - distilled water",
+      "options": [
+        "1-on, 2-off, 3-on, 4-off",
+        "1-off, 2-on, 3-off, 4-on",
+        "1-on, 2-off, 3-off, 4-off",
+        "1-off, 2-on, 3-on, 4-off",
+        "1-off, 2-off, 3-on, 4-off"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q21",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-076",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "In 1897, Svante Arrhenius introduced his electrolytic dissociation theory that explained the properties of electrolytes. Which one of the following is wrong according to electrolytic dissociation theory?",
+      "options": [
+        "NaNO3 (molten) ⇌ Na+ (ion) + NO3 - (ion)",
+        "KCl(aq) ⇌ K+ (aq) + Cl- (aq)",
+        "NaOH(molten) ⇌ Na+ (ion) + OH- (ion)",
+        "HNO3(aq) ⇌ H+ (ion) + NO3 - (ion)",
+        "KOH(s) ⇌ K+ (ion) + OH- (ion)"
+      ],
+      "answers": [
+        4
+      ],
+      "explanation": "Correct answer: E",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q22",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-077",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which of the following is a non-electrolyte?",
+      "options": [
+        "CaCl2",
+        "NaOH",
+        "C6H12O6",
+        "HBr",
+        "CH3COOH"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q23",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-078",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which of this solution doesn’t conduct electricity",
+      "options": [
+        "Salty water",
+        "Sugar solution",
+        "Vinegar",
+        "Tap water",
+        "Sulfuric acid"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q24",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-079",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "The dissociation of NaNO3",
+      "options": [
+        "NaNO3 ⇌ Na+ + NO3 -",
+        "NaNO3 ⇌ Na+3 + NO-",
+        "NaNO3 ⇌ NaN+3 + 3O-",
+        "NaNO3 ⇌ Na+2 + NO3 -2",
+        "2NaNO3 ⇌ 2NaNO2 + O2"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q25",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-080",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "We have concentrated 4 solutions: NH4Cl, CH3COOH, NaHSO4, and HNO3. After putting litmus papers into these solutions, the colours of litmus papers have changed. Which statement is true after putting litmus paper?",
+      "options": [
+        "Litmus paper, in the solution of NaHSO4, hasn’t changed colour",
+        "Litmus paper, in the solution of HNO3, has changed colour to red",
+        "Litmus paper, in the solution of NH4Cl, has changed colour to blue",
+        "Litmus paper, in the solution of CH3COOH, has changed colour to blue",
+        "Litmus papers, in solutions of NH4Cl and NaHSO4, have changed colour to violet"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q26",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-081",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Calculate the molar concentration of NO3 - . in the solution, if the molar concentration of zinc nitrate is 0.0025 mol/L and the degree of dissociation is 96%.",
+      "options": [
+        "0.0001 mol/L",
+        "0.0002 mol/L",
+        "0.0024 mol/L",
+        "0.0048 mol/L",
+        "0.0060 mol/L"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q27",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-082",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Choose the correct net ionic equation for double displacement reaction below: Ba(NO3)2 + MgSO4 → …",
+      "options": [
+        "SO4 -2 → SO2↑ + O2↑",
+        "Ba+2 + Mg+2 → BaMg↓",
+        "Ba+2 + SO4 -2 → BaSO4↓",
+        "Ba+2 + NO3 - → Ba(NO3)2",
+        "Mg+2 + NO3 - → Mg(NO3)2"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q28",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-083",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which one is false?",
+      "options": [
+        "Acid + Base → Salt + Water",
+        "Acid + Basic oxide → Salt + Water",
+        "Base + Acidic oxide → Salt + Water",
+        "Basic oxide + Base → Salt + Hydrogen",
+        "Carbonate + Acid → Salt + Carbon dioxide + Water"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q29",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-084",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "We have 1M solutions of sodium chloride NaCl, potassium nitrate KNO3, ammonium sulfate (NH4)2SO4, sodium carbonate Na2CO3, potassium iodide KI, ammonium chloride NH4Cl, silver nitrate AgNO3, zinc sulfate ZnSO4, magnesium phosphate Mg3(PO4)2, lithium nitrate LiNO3, and calcium fluoride CaF2. How many of them DOES NOT hydrolysis?",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q30",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-085",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "By the flame test of Na+ colour change to…",
+      "options": [
+        "blue-green",
+        "yellow",
+        "green",
+        "violet",
+        "red"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q31",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-086",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "We have 3 numbered tubes with unknown colourless solutions. To identify them student did many experiments and he wrote some observations below: • After adding to each sample of these solutions silver nitrate solution, then in 1st solution produced yellow precipitate, but in 2nd solution produced white precipitate. In the 3rd solution, there wasn’t any precipitation. • After adding to the sample of these solutions barium hydroxide, only the 2nd solution produced white precipitate. • After adding acid to all of them, there was no reaction. • A flame test showed that the 1st solution colour was violet, the 2nd was orange and the 3rd was yellow. Which substance is in the 2nd solution?",
+      "options": [
+        "Ba(OH)2",
+        "CaCl2",
+        "KI",
+        "NaCl",
+        "NaNO3"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q32",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-087",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Given the following reaction (not the reaction is not balanced) CaC2 + H2O → Ca(OH)2 + C2H2 Calculate how many grams are left of excess reagent, if before reaction there was 11.2 g of CaC2 and 6.12 g of H2O.",
+      "options": [
+        "0.09 g",
+        "0.32 g",
+        "2.97 g",
+        "10.56 g",
+        "12.58 g"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q33",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-088",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "What is the number of steps when dissociation of HNO3 occurs",
+      "options": [
+        "3",
+        "4",
+        "1",
+        "2",
+        "none"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q34",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-089",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which of this is characteristic property of acids",
+      "options": [
+        "has a bitter taste",
+        "slippery feeling",
+        "produce hydroxide ion",
+        "has a sour taste",
+        "none of this"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q35",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-090",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "What is dissociation degree of an acid if 2 mol were placed in the solution, and 1,6 mol dissociated",
+      "options": [
+        "75%",
+        "25%",
+        "65%",
+        "50%",
+        "80%"
+      ],
+      "answers": [
+        4
+      ],
+      "explanation": "Correct answer: E",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q36",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-091",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "If two solutions are mixed, and one of the products is insoluble. How is that insoluble product called?",
+      "options": [
+        "Cation",
+        "Anion",
+        "Precipitate",
+        "Gas",
+        "Solution"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q37",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-092",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "What is the color of product, if Pb(NO3)2 and KI solutions are mixed",
+      "options": [
+        "Yellow",
+        "Blue",
+        "Black",
+        "Green",
+        "Red"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q38",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-093",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which of the following’s hydronium ion?",
+      "options": [
+        "Hg+",
+        "H3O+",
+        "OH-",
+        "H2",
+        "H+"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q39",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-094",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which acid is used in automobile accumulator",
+      "options": [
+        "HNO3",
+        "H2SO4",
+        "HCl",
+        "H2CO3",
+        "CH3COOH"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2021 1091 Q40",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-095",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Choose correct statements I. Electrolytes are substances which dissolves in water by forming ions II. Nonelectrolyte are substances which will not form ions when dissolved III. Electrolytes are substances which dissolve in water without forming ions IV. Nonelectrolytes are substances which will not conduct electricity",
+      "options": [
+        "I, II and IV",
+        "I, II and III",
+        "II, III and IV",
+        "I and II"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2022 1093 Q1",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-096",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which explanation is correct about electrical conductivity of Sodium chloride in terms of bonding?",
+      "options": [
+        "Sodium chloride is covalent compound and poor conductor electricity",
+        "Sodium chloride is covalent bonded compound and good conductor of electricity",
+        "Sodium chloride is ionic compound and good conductor electricity",
+        "Sodium chloride is ionic compound and good conductor electricity in solution"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2022 1093 Q2",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-097",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Define electrolytic dissociation theory.",
+      "options": [
+        "Electrolytes dissociate into oppositely charged ions and conduct electric current due to solvent",
+        "Electrolytes dissociate into oppositely charged ions and conduct electric current due to produced ions",
+        "Electrolytes dissociate into same charged ions and conduct electric current due to produced ions",
+        "Electrolytes dissociate into oppositely charged ions and conduct electric current due to electrolyte molecules"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2022 1093 Q3",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-098",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "A student decides to perform a series of experiments with solution and records the observation. Which of these observations is not indicative of an acidic medium?",
+      "options": [
+        "A solution shows pH=4",
+        "A solution causes universal indicator to turn red",
+        "A solution causes universal indicator to turn blue",
+        "A solution shows pH=1"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2022 1093 Q4",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-099",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Using the table choose strong electrolyte(s) Substance Degree of dissociation I 34 II 0.01 III 24 IV 98 V 2",
+      "options": [
+        "Only IV",
+        "I, III and IV",
+        "I and IV",
+        "II and V"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2022 1093 Q5",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-100",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which displacement reaction is not feasible?",
+      "options": [
+        "Pb(NO3)2(aq) + KI(aq)  PbI2(s) + KNO3(aq)",
+        "HCl(dil.) + LiOH(aq)  LiCl(aq) + H2O(l)",
+        "AgNO3(aq) + NaCl(aq)  AgCl(s) + NaNO3(aq)",
+        "BaCl2(aq) +LiBr(aq)  LiCl(aq) + BaBr2(aq)"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2022 1093 Q7",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-101",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which of the following substance is strong electrolyte?",
+      "options": [
+        "NH3",
+        "NaCl",
+        "H2S",
+        "CH3COOH"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2022 1093 Q10",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-102",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Calculate degree of dissociation if in 0.1M of HNO2 solution there is 0.026M of NO2 - .",
+      "options": [
+        "0.026%",
+        "26%",
+        "2.6%",
+        "52%"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2022 1093 Q11",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-103",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Choose the correct answer. Al2(SO4)3 ",
+      "options": [
+        "2Al2+ + 3SO4 -3",
+        "2Al3+ + 3SO4 -2",
+        "Al3+ + SO4 -2",
+        "2Al3+ + 12SO4 -2"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2022 1093 Q13",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-104",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Choose correct ionic form of given reaction below: AgNO3(aq) +LiCl(aq)  AgCl(s) +LiNO3(aq)",
+      "options": [
+        "Ag+ (s) + Cl- (aq)  AgCl(s)",
+        "Ag+ (g) + Cl- (g)  AgCl(s)",
+        "Ag+ (aq) + Cl- (aq)  AgCl(aq)",
+        "Ag+ (aq) + Cl- (aq)  AgCl(s)"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2022 1093 Q15",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-105",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which of the following will not conduct electricity in aqueous solution",
+      "options": [
+        "Copper sulphate",
+        "Sugar",
+        "Table salt",
+        "None of these"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2022 1093 Q16",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-106",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which of the following aqueous solution will conduct an electric current quite well",
+      "options": [
+        "Glycerol",
+        "HCl",
+        "Sugar",
+        "Pure water"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2022 1093 Q17",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-107",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which of the following is a base?",
+      "options": [
+        "NH3",
+        "CH3COOH",
+        "HNO3",
+        "CH4"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2022 1093 Q18",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-108",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which of the following aqueous solutions turns blue litmus paper to red?",
+      "options": [
+        "NH3",
+        "NaOH",
+        "H2S",
+        "C2H5OH"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2022 1093 Q19",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-109",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which of the following is not common for both strong acid and base solutions?",
+      "options": [
+        "Dissociate into ions in water.",
+        "React with CO2 gas.",
+        "Conduct electricity.",
+        "Change the color of litmus paper. 3 НҰСҚА 1093 4 НҰСҚА 1093"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-1 2022 1093 Q20",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-110",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "The important part of the nitrogen cycle is",
+      "options": [
+        "nitrogen oxide",
+        "ammonia",
+        "nitrogen",
+        "nitric acid"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q1",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-111",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Complete the following decomposition reaction: (reaction is not balanced) Zn(NO3)2 ",
+      "options": [
+        "Zn(NO2)2 + O2",
+        "Zn + NO2 + O2",
+        "ZnO + NO2 + O2",
+        "Non of the above"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q2",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-112",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Complete the following reaction of metal with nitric acid: (reaction is not balanced) Mg + HNO3 (conc) ",
+      "options": [
+        "Mg(NO3)2 + NO +H2O",
+        "Mg(NO3)2 + NH4NO3+H2O",
+        "Mg(NO3)2 + NO2 +H2O",
+        "Mg(NO3)2 + N2 + H2O"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q3",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-113",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "How many grams of nitric acid can be produced from 22.4L of NO2, resulting a following reaction: 4NO2 + 2H2O + O2  4HNO3",
+      "options": [
+        "63g",
+        "12.5g",
+        "42.5g",
+        "31.5g"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q4",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-114",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "What is the physical state of ammonia at room temperature?",
+      "options": [
+        "gas",
+        "plasma",
+        "solid",
+        "liquid"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q5",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-115",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "What is the most reactive halogen?",
+      "options": [
+        "Bromine",
+        "Iodine",
+        "Fluorine",
+        "Chlorine"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q6",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-116",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "What is the oxidation number of chlorine in hydrogen chloride?",
+      "options": [
+        "-1",
+        "-2",
+        "+1",
+        "+2"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q7",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-117",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "What is the name of the process used to purify water using chlorine gas?",
+      "options": [
+        "Oxidation",
+        "Filtration",
+        "Chlorination",
+        "Hydrogenation"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q8",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-118",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "What is the balanced equation for the reaction between hydrochloric acid and sodium hydroxide?",
+      "options": [
+        "HCl + NaOH → NaCl + H2",
+        "HCl + Na2O → NaCl + H2O2",
+        "HCl + NaOH → NaCl + H2O",
+        "2HCl + Na2O → 2NaCl + H2O"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q9",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-119",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "The odor of rotten egg comes from …",
+      "options": [
+        "SO3",
+        "SO2",
+        "H2S",
+        "H2SO4"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q10",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-121",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "The raw material(s) required for the production of sulfuric acid is(are)",
+      "options": [
+        "air",
+        "water",
+        "sulfur",
+        "all of above"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q12",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-122",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Acid rain falls in streams, rivers, lakes and makes them",
+      "options": [
+        "acidic",
+        "clean",
+        "pollute",
+        "none of above"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q13",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-123",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Upon dissolving NO2(g) in water droplets, nitric acid (HNO3) is formed. The acid falls in the form of acid rain, causing",
+      "options": [
+        "neutralization of soil",
+        "temperature of soil",
+        "alkalinity of soil",
+        "acidity of soil"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q14",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-124",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Ammonia gas is produced by heating ammonium salt with",
+      "options": [
+        "alcohol",
+        "water",
+        "acid",
+        "base"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q15",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-125",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "What is the balanced equation for the reaction between sulfur and oxygen to form sulfur dioxide?",
+      "options": [
+        "2S + O2 → 2SO2",
+        "S + 2O2 → 2SO2",
+        "S + O2 → SO2",
+        "2S + 3O2 → 2SO2"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q16",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-126",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "CaCO3 + H2SO4  CaSO4 + CO2 + H2O What is the volume of CO2 produced by the reaction, if 49g of sulfuric acid reacted with excess od CaCO3?",
+      "options": [
+        "22.4L",
+        "44.8L",
+        "11.2L",
+        "5.6L"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q17",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-127",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "A reaction was performed with a theoretical yield of 15 grams, but only 12 grams of product was produced. What is the percent yield of this reaction?",
+      "options": [
+        "75%",
+        "80%",
+        "85%",
+        "90%"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q18",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-128",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "The percent yield for the following reaction was determined to be 60%: N2(g) + 3H2(g) → 2NH3(l) How many grams of ammonia (NH3) can be produced when 14 g of nitrogen reacts with 10 g of hydrogen?",
+      "options": [
+        "5.1g",
+        "17.0 g",
+        "20.4g",
+        "10.2g"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: A, B, C, D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q19",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-129",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Nitrogen forms N2(g) through",
+      "options": [
+        "ionic bond",
+        "single covalent bond",
+        "double covalent bond",
+        "triple covalent bond 2 PERIODIC TABLE"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-3 2022 3093 Q20",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-130",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which is NOT correct for CH3 — O — CH3 and CH3 — CH2 — OH?",
+      "options": [
+        "They have the same molecular formula.",
+        "They have the same molar mass.",
+        "They have the same empirical formula.",
+        "They are the same compounds."
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q1",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-131",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Organic chemistry is also known as _____ chemistry",
+      "options": [
+        "Carbon",
+        "Oxygen",
+        "Hydrogen",
+        "Nitrigen"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q2",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-132",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Name the following compounds using the IUPAC system.",
+      "options": [
+        "2,3-dimethyl hexane",
+        "2-methyl heptane",
+        "1,2,3-trimethyl butane",
+        "2,3 dimethyl pentane"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q3",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-133",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "X and Y are isomers. Which two of the given properties are exactly the same for X and Y? I. Molecular weight II. Molecular formula III. Density IV. Boiling point",
+      "options": [
+        "I and II",
+        "II and III",
+        "I and III",
+        "III and IV"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q4",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-134",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "When 2.2 g of an alkane is burnt completely 3.36 L of CO2 is produced at STP.What is the molecular formula of this alkane?",
+      "options": [
+        "C3H8",
+        "C2H6",
+        "CH4",
+        "C4H10"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q5",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-135",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "33.6 L oxygen is required to burn 0.25 mole of an alkene at STP.What is the molar mass of this alkene?",
+      "options": [
+        "56 g/mol",
+        "28 g/mol",
+        "32 g/mol",
+        "70 g/mol"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q7",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-136",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "What is the product of the following reaction 1–butene + H2 ⎯→",
+      "options": [
+        "Octane",
+        "1-methylbutane",
+        "2-methylbutane",
+        "Butane"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q8",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-137",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which one of the given compounds is alkene?",
+      "options": [
+        "CH4",
+        "C2H5OH",
+        "C2H4Cl2",
+        "C3H6"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q9",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-138",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Name the following alkynes using the IUPAC naming system",
+      "options": [
+        "4,4–dimethyl–2–pentyne.",
+        "4–methyl–2–pentyne",
+        "1–chloro–4,4–dibromo–2–hexyne.",
+        "3–methyl–2–hexene–5–yne"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q10",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-139",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which one of the given compounds below is alkyne?",
+      "options": [
+        "C2H2",
+        "C2H4",
+        "C6H6",
+        "CH4"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q11",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-140",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which of the following is correct for the benzene molecule?",
+      "options": [
+        "It contains 12 hydrogen atoms.",
+        "It is unsaturated.",
+        "The carbon-carbon bonds are single.",
+        "The carbon-carbon bonds are double."
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q12",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-141",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Which one of the following bonds is not found in the structure of alcohols?",
+      "options": [
+        "C - C",
+        "C - H",
+        "O - O",
+        "O-H"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q13",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-142",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Name the following alcohol using the IUPAC naming system CH3OH",
+      "options": [
+        "Methyl alcohol",
+        "Ethyl alcohol",
+        "Isopropyl alcohol",
+        "n – propyl alcohol"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q14",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-143",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "Where are the most of Kazakhstan's natural gas reserves located?",
+      "options": [
+        "East of Kazakhstan",
+        "West of Kazakhstan",
+        "North of Kazakhstan",
+        "South of Kazakhstan"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q15",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-144",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "What is emitted into the atmosphere during the combustion of fuel?",
+      "options": [
+        "Oxygen",
+        "Water vapor",
+        "Harmful gases and solid residues",
+        "Nitrogen gas"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q16",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-145",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "What is the process used to separate the components of crude oil?",
+      "options": [
+        "Condensation",
+        "Fractional distillation",
+        "Combustion",
+        "Hydrolysis"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q17",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-146",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "What is crude oil a mixture of?",
+      "options": [
+        "Alkanes and aromatic hydrocarbons",
+        "Alkenes and halogens",
+        "Aldehydes and ketones",
+        "Amines and carboxylic acids"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q18",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-147",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "What is the difference in atoms between C3H8 and C4H10 in a homologous series?",
+      "options": [
+        "1C and 2H (-CH2-)",
+        "2C and 4H (-CH2-)2",
+        "1C and 1H (-CH-)",
+        "2C and 1H (-C2H-)"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q19",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-chem-148",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "Chemistry",
+      "topic": "Chemistry",
+      "difficulty": 2,
+      "stem": "What does the symbol \"R\" represent in organic chemistry?",
+      "options": [
+        "An alkyl group",
+        "An aromatic group",
+        "A halogen group",
+        "A hydroxyl group 3 PERIODIC TABLE 4 НҰСҚА 4093 2"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q20",
+        "keySource": "xlsx"
+      }
     }
   ]
 }

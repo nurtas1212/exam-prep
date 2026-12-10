@@ -3443,6 +3443,846 @@
         "ref": "BTS-2 2024 2093kz Q60",
         "key": "derived"
       }
+    },
+    {
+      "id": "bts2-hist-049",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Қазақстанның ұзақ жылдарға арналған индустриялық- инновациялық даму стратегияларына жататын жолдауы",
+      "options": [
+        "«Мемлекеттік кәсіпорындарды жекешелендіру»",
+        "«Шетелден инвестиция тарту»",
+        "«Еркін экономикалық аймақтар»",
+        "«Дағдарыстан жаңару мен дамуға»"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q41",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-050",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Қазақстан экономикасына берік орналасқан ірі трансұлттық компания",
+      "options": [
+        "«Полихим»",
+        "«Қазэлектромаш»",
+        "«Метакон»",
+        "«Шеврон»"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q43",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-051",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "2008, 2013, 2018 жылдары Қазақстанда болған оқиға",
+      "options": [
+        "Қазақстан Республикасының халық санағы",
+        "Әлемдік және дәстүрлі дін өкілдерінің съезі",
+        "«Еуразия» халықаралық кинофестивалі",
+        "Астана қаласының мерейтойы аталып өтті"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q44",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-052",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Қызықты деректер бойынша, БҰҰ-нің зерттеулері Қазақстан азық-түлікпен қамтамасыз ете алатын адам саны",
+      "options": [
+        "60 млн",
+        "80 млн",
+        "100 млн",
+        "120 млн"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q46",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-053",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "«Қазақстан – 2050» Стартегиясының міндеттерінің бірі",
+      "options": [
+        "дамыған 30 елдің қатарына қосылу",
+        "дамыған 50 елдің қатарына қосылу",
+        "ұлттық қауіпсіздік",
+        "кәсіби мемлекет құру"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q47",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-054",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "«Қазақстан – 2030» Стратегиясының ең бірінші бағыты болып табылады",
+      "options": [
+        "Қазақстан азаматтарының денсаулығы",
+        "Ішкі саяси тұрақтылық пен қоғамның топтасуы",
+        "Ұлттық қауіпсіздік",
+        "Кәсіби мемлекет"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q48",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-055",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Қалалар мен елді мекендердің қосылуы нәтижесінде пайда болатын ірі қоныстану аймағы",
+      "options": [
+        "Кластер",
+        "Геосаясат",
+        "Мегаполис",
+        "Коммуникация"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q50",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-056",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Қазақстан нарығында екі мыңдай кәсіпорыны жұмыс істейтінмемлекет",
+      "options": [
+        "Түркия",
+        "Қытай",
+        "АҚШ",
+        "Ресей"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q51",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-057",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Қазақстан Республикасы астанасының ауысу себептері қатарына жатпайтын ақпаратты анықтаңыз",
+      "options": [
+        "геосаяси жағынан күшейту үшін",
+        "қауіпсіздік мәселесі",
+        "елдің экономикасы үшін тиімділікті қамтамасыз етеді",
+        "сыртқы шегараларға жақын орналасуы тиіс болды"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q52",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-058",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Мемлекет басшысы Н.Ә. Назарбаев республика халқына «Қазақстан – 2050» Стратегиясы жолдауын жариялады",
+      "options": [
+        "1997 жылы",
+        "2010 жылы",
+        "2011 жылы",
+        "2012 жылы"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q53",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-059",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "1999 жылы ЮНЕСКО шешімімен Қазақстан астанасына берілген атау",
+      "options": [
+        "“Солтүстік Астана”",
+        "“Бейбітшілік қаласы”",
+        "“Алып ғимараттар қаласы”",
+        "“Ең әдемі қала”"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q54",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-060",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Берілген кестені пайдаланып, дұрыс ақпаратты анықтаңыз 1 Жаңа адами капитал 2 Технологиялық жаңару және цифрландыру 3 Бәсеке және бәсекеге қабілетті бизнес 4 Құқықтық мемлекет және сыбайлас жемқорлыққа қарсы іс қимыл 5 Күшті өңірлер және урбандалу 6 Қоғамдық сананы жаңғырту 7 Өзгерістердің көшбасшысы ретінде мемлекеттік сектор",
+      "options": [
+        "«Қазақстан – 2050» Стратегиясының жоспары",
+        "«Қазақстан – 2030» Стратегиясының жоспары",
+        "«Қазақстан – 2025» Стратегиясының жоспары",
+        "«Қазақстан – 2040» Стратегиясының жоспары"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q55",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-061",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "“Қазақстан-2030” бағдарламасындағы ұзақ мерзімді басым бағыттар саны",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "12"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q56",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-062",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "1997 жылғы заң бойынша Қазақстандағы зейнетақы(зейнетке шығу) жасы",
+      "options": [
+        "Ерлер – 65 жас, әйелдер – 55 жас",
+        "Ерлер – 63 жас, әйелдер – 53 жас",
+        "Ерлер – 68 жас, әйелдер – 58 жас",
+        "Ерлер – 63 жас, әйелдер – 58 жас"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q57",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-063",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "«Батыс Еуропа – Батыс Қытай» жобасы....",
+      "options": [
+        "теңіз жолы",
+        "теміржол",
+        "автожол",
+        "әуе жолы"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q58",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-064",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "1992 – 2016 жылдарында күтілетін өмір ұзақтығы ерлерде 62,4 жастан 67,99 жасқа дейін болса, ал әйелдерде",
+      "options": [
+        "72,3 жастан 76,61 жасқа дейін артты",
+        "64,5 жастан 68,99 жасқа дейін артты",
+        "70 жастан 73 жасқа дейін артты",
+        "63 жастан 68 жасқа дейін артты"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q59",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-065",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "ТМД кеңістігінде ЭКСПО-ны өткізу құқығын бірінші болып иеленді",
+      "options": [
+        "Армения",
+        "Әзірбайжан",
+        "Қырғызстан",
+        "Қазақстан 10"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q60",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-066",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Послание Казахстана по долгосрочным стратегиям индустриально-инновационного развития.",
+      "options": [
+        "«Приватизация государственных предприятий»",
+        "«Привлечение инвестицийиз-за рубежа»",
+        "«Свободные экономические зоны»",
+        "«От кризиса к обновлению и развитию»"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q41",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-067",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Определите информацию на диаграмме, изображенной на рисунке",
+      "options": [
+        "Количество пенсионеров в Республике Казахстан",
+        "Численность молодежи в Республике Казахстан",
+        "Количество школ в Республике Казахстан",
+        "Количество детских садов в Республике Казахстан"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q42",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-068",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Крупная транснациональная компания, прочно вошедшая в экономике Казахстана",
+      "options": [
+        "«Полихим»",
+        "«Казэлектромаш»",
+        "«Метакон»",
+        "«Шеврон»"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q43",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-069",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "События в Казахстане, имевшее место в 2008, 2013,2018 годах",
+      "options": [
+        "Перепись населения Республики Казахстан",
+        "Съезд представителей мировых и традиционных религий",
+        "Международный кинофестиваль «Евразия»",
+        "Состоялись юбилеи Астаны"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q44",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-070",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Интересный факт, согласно исследованиям ООН, Казахстан способен обеспечить продовольствием….. человек.",
+      "options": [
+        "60 млн",
+        "80 млн",
+        "100 млн",
+        "120 млн"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q46",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-071",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Одна из целей Стратегии «Казахстан - 2050»:",
+      "options": [
+        "Вхождение в 30-ку развитых стран мира",
+        "Вхождение в 50-ку развитых стран мира",
+        "Национальная безопасность",
+        "Создание профессионального государства"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q47",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-072",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Самый первым приоритетом Стратегии «Казахстан – 2030»",
+      "options": [
+        "Здоровье граждан Казахстана",
+        "Устаичивая внешняя политика и объединение общества",
+        "Национальная безопасность",
+        "Профессиональное государства"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q48",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-073",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Большая территория расселения образовалась в результате слияния городов и населеных пунктов",
+      "options": [
+        "Кластер",
+        "Геополитика",
+        "Мегаполис",
+        "Коммуникация"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q50",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-074",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Государство с двумя тысячами предприятий на рынке Казахстана",
+      "options": [
+        "Турция",
+        "Китай",
+        "США",
+        "Россия"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q51",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-075",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Что не является причиной переноса столицы Республики Казахстан",
+      "options": [
+        "для усиления с геополитической стороны",
+        "проблема безопасности",
+        "обеспечивает эффективность для экономии страны",
+        "должна быть расположена вблизи к границе"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q52",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-076",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Глава государства Н. А. Назарбаев озвучил послание «Стратегии Казахстан – 2050» народу республики",
+      "options": [
+        "В 1997 году",
+        "В 2010 году",
+        "В 2011 году",
+        "В 2012 году"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q53",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-077",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "В 1999 году решением ЮНЕСКО столице Казахстана было присвоено высокое звание",
+      "options": [
+        "«Северная столица»",
+        "«Город мира»",
+        "«Город грандиозных зданий»",
+        "«Самый красивый город»"
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Correct answer: B",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q54",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-078",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Определите правильную информацию, используя данную таблицу 1 Новый человеческий капитал 2 Технологическое обновление и цифровизация 3 Конкуренция и конкурентоспособный бизнес 4 Правовое государство и противодействие коррупции 5 Сильные регионы и урбанизация 6 Модернизация общественного сознания 7 Государственный сектор как лидер изменений",
+      "options": [
+        "Стратегический план «Казахстан – 2050»",
+        "Стратегический план «Казахстан – 2030»",
+        "Стратегический план «Казахстан – 2025»",
+        "Стратегический план «Казахстан – 2040»"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q55",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-079",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Количество долгосрочных приоритетных направлений в программе «Казахстан-2030»",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "12"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q56",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-080",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "По закону 1997 года пенсионный возраст в Казахстане составил",
+      "options": [
+        "Мужчины – 65 лет, женщины – 55 лет",
+        "Мужчины – 63лет, женщины – 53 лет",
+        "Мужчины – 68 лет, женщины – 58 лет",
+        "Мужчины – 63 лет, женщины – 58 лет"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q57",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-081",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Проект «Западная Европа – Западный Китай» ...",
+      "options": [
+        "морской путь",
+        "железнодорожный",
+        "автострада",
+        "воздушный путь"
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Correct answer: C",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q58",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-082",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "За 1992-2016 годы ожидаемая продолжительность жизни увеличилась у мужчин с 62,4 до 67,99, а у женщин...",
+      "options": [
+        "С 72,3 до 76,61 лет",
+        "С 64,5 до 68,99 лет",
+        "С 70 до 73 лет",
+        "С 63 до 68 лет"
+      ],
+      "answers": [
+        0
+      ],
+      "explanation": "Correct answer: A",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q59",
+        "keySource": "xlsx"
+      }
+    },
+    {
+      "id": "bts2-hist-083",
+      "book": "bts2",
+      "grade": 9,
+      "chapter": "History of Kazakhstan",
+      "topic": "History of Kazakhstan",
+      "difficulty": 2,
+      "stem": "Первыми на пространстве СНГ получили право на проведение ЭКСПО",
+      "options": [
+        "Армения",
+        "Азербайджан",
+        "Киргизия",
+        "Казахстан 10"
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Correct answer: D",
+      "source": {
+        "type": "bts",
+        "ref": "BTS-4 2022 4093 Q60",
+        "keySource": "xlsx"
+      }
     }
   ]
 }
