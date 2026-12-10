@@ -1566,7 +1566,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Trick: a12 is the middle term of the first 23 terms, so S23 = 23 x a12 = 23 x 14 = 322. You do not need a1 or d.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q12",
