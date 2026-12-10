@@ -130,3 +130,25 @@ SUPABASE_URL=... SUPABASE_ANON_KEY=... python3 scripts/build_site.py
 ```sql
 truncate public.leaderboard_entries;
 ```
+
+
+## Лидерборды по предметам (добавить 6 колонок)
+
+Сайт уже умеет отправлять XP по каждому предмету полями `xp_algebra`, `xp_physics`,
+`xp_biology`, `xp_chemistry`, `xp_kazakh`, `xp_history`. Пока этих колонок нет в таблице,
+сайт сам откатывается к общей таблице (ошибки не будет). Чтобы включить отдельные зачёты,
+выполни в Supabase → SQL Editor (минута):
+
+```sql
+alter table public.leaderboard_entries
+  add column if not exists xp_algebra   int not null default 0 check (xp_algebra >= 0),
+  add column if not exists xp_physics   int not null default 0 check (xp_physics >= 0),
+  add column if not exists xp_biology   int not null default 0 check (xp_biology >= 0),
+  add column if not exists xp_chemistry int not null default 0 check (xp_chemistry >= 0),
+  add column if not exists xp_kazakh    int not null default 0 check (xp_kazakh >= 0),
+  add column if not exists xp_history   int not null default 0 check (xp_history >= 0);
+```
+
+После этого на главной появятся плашки-фильтры «Все предметы / Алгебра / Физика / …»,
+и выбор предмета пересортирует таблицу по XP именно этого предмета. Участники подтянутся
+при следующем сохранении результата со своих устройств.

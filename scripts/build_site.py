@@ -114,6 +114,15 @@ def build_subject(subject: dict, subjects: list[dict], theme: dict) -> Path:
         {"id": s["id"], "name": s["name"], "storageKey": s["storageKey"]}
         for s in subjects
     ]
+    meta["allThemes"] = []
+    for _s in subjects:
+        _theme = load_json(BASE / _s["theme"])
+        meta["allThemes"].append({
+            "id": _s["id"],
+            "accent": _theme["accent"],
+            "icon": _theme.get("icon", ""),
+            "pattern": f'url("{svg_uri(_theme["patternSvg"])}")',
+        })
 
     html = (TEMPLATES / "quiz.html").read_text(encoding="utf-8")
     html = replace(html, "__HTML_LANG__", subject["lang"], "quiz.html")

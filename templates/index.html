@@ -157,6 +157,11 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
   .ach-chip.unlocked{animation:none}
 }
 @keyframes achPop{0%{transform:scale(.9); opacity:0} 100%{transform:scale(1); opacity:1}}
+
+.lb-subjects{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.lb-subjects button{padding:6px 12px;border-radius:999px;border:1px solid rgba(127,127,127,.45);background:transparent;color:inherit;font-size:13px;cursor:pointer}
+.lb-subjects button.active{background:rgba(127,127,127,.25);font-weight:700}
+.lb-subjects button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 </style>
 </head>
 <body>
@@ -194,6 +199,7 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
     </div>
     <p class="lb-status" id="lbStatus" role="status">Загружаю таблицу…</p>
     <button type="button" class="lb-refresh" id="lbRefresh">↻ Обновить таблицу</button>
+    <div class="lb-subjects" id="lbSubjects" role="tablist" aria-label="Предмет"></div>
     <div class="lb-table-wrap">
       <table class="lb-table">
         <thead><tr><th>#</th><th>Игрок</th><th>XP</th><th>Уровень</th><th>Лучшая серия</th><th>Точность</th></tr></thead>
@@ -320,10 +326,12 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
   function aggregateLeaderboard() {
     let xp = 0, bestStreak = 0, totalCorrect = 0, totalAnswered = 0, subjectsStarted = 0;
     const unlocked = new Set();
+    const perSubject = {};
     SUBJECTS.forEach(s => {
       const raw = readRawStore(s.storageKey);
       const g = mergeGamification(raw && raw.gamification);
       xp += Number(g.xp) || 0;
+      perSubject[s.id] = (perSubject[s.id] || 0) + (Number(g.xp) || 0);
       bestStreak = Math.max(bestStreak, Number(g.bestStreak) || 0);
       if (raw && Array.isArray(raw.history)) {
         if (raw.history.length) subjectsStarted += 1;
@@ -342,7 +350,8 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
       totalAnswered,
       accuracy: totalAnswered ? Math.round((totalCorrect / totalAnswered) * 100) : 0,
       achievementsCount: unlocked.size,
-      subjectsStarted
+      subjectsStarted,
+      perSubject
     };
   }
   async function lbSync(agg, profile) {
@@ -363,27 +372,35 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
       subjects_started: agg.subjectsStarted,
       updated_at: new Date().toISOString()
     };
-    const params = new URLSearchParams({ on_conflict: 'player_id' });
-    const res = await fetch(`${cfg.url}/rest/v1/${cfg.table}?${params.toString()}`, {
-      method: 'POST',
-      headers: lbHeaders({ Prefer: 'resolution=merge-duplicates,return=minimal' }),
-      body: JSON.stringify(body)
-    });
+    const subjectBody = { ...body };
+    Object.entries(agg.perSubject || {}).forEach(([sid, v]) => { subjectBody[`xp_${sid}`] = Number(v) || 0; });
+    const send = async payload => {
+      const params = new URLSearchParams({ on_conflict: 'player_id' });
+      return fetch(`${cfg.url}/rest/v1/${cfg.table}?${params.toString()}`, {
+        method: 'POST',
+        headers: lbHeaders({ Prefer: 'resolution=merge-duplicates,return=minimal' }),
+        body: JSON.stringify(payload)
+      });
+    };
+    let res = await send(subjectBody);
+    if (!res.ok && Object.keys(agg.perSubject || {}).length) res = await send(body);
     if (!res.ok) throw new Error(`Supabase ${res.status}`);
     return true;
   }
   async function lbFetch() {
     const cfg = lbConfig();
     if (!cfg.enabled) return [];
-    const params = new URLSearchParams({
-      select: 'player_id,display_name,xp,level,best_streak,total_correct,total_answered,accuracy,achievements_count,subjects_started,updated_at',
-      order: 'xp.desc,best_streak.desc,updated_at.asc',
-      limit: '100'
-    });
-    const res = await fetch(`${cfg.url}/rest/v1/${cfg.table}?${params.toString()}`, { headers: lbHeaders() });
-    if (!res.ok) throw new Error(`Supabase ${res.status}`);
-    const data = await res.json();
-    return Array.isArray(data) ? data : [];
+    const subjectCols = ['algebra', 'physics', 'biology', 'chemistry', 'kazakh', 'history'].map(s => `xp_${s}`).join(',');
+    const doFetch = async select => {
+      const params = new URLSearchParams({ select, order: 'xp.desc,best_streak.desc,updated_at.asc', limit: '100' });
+      const res = await fetch(`${cfg.url}/rest/v1/${cfg.table}?${params.toString()}`, { headers: lbHeaders() });
+      if (!res.ok) throw new Error(`Supabase ${res.status}`);
+      const data = await res.json();
+      return Array.isArray(data) ? data : [];
+    };
+    const base = 'player_id,display_name,xp,level,best_streak,total_correct,total_answered,accuracy,achievements_count,subjects_started,updated_at';
+    try { return await doFetch(`${base},${subjectCols}`); }
+    catch (err) { return doFetch(base); }
   }
   function lbStatus(text, isError) {
     const el = $('#lbStatus');
@@ -391,25 +408,30 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
     el.textContent = text;
     el.classList.toggle('error', !!isError);
   }
-  function lbRenderRow(r, rank, currentId) {
+  function lbRenderRow(r, rank, currentId, xpValue) {
     const me = !!currentId && r.player_id === currentId;
     const acc = r.accuracy == null ? 0 : Math.round(Number(r.accuracy) || 0);
     const rankClass = rank <= 3 ? `lb-rank r${rank}` : 'lb-rank';
     return `<tr class="${me ? 'me' : ''}"><td><span class="${rankClass}">${rank}</span></td>` +
       `<td><b>${esc(r.display_name || 'Без ника')}</b>${me ? '<span class="lb-you">вы</span>' : ''}</td>` +
-      `<td>${Number(r.xp) || 0}</td><td>${Number(r.level) || 1}</td><td>${Number(r.best_streak) || 0}</td><td>${acc}%</td></tr>`;
+      `<td>${Number(xpValue ?? r.xp) || 0}</td><td>${Number(r.level) || 1}</td><td>${Number(r.best_streak) || 0}</td><td>${acc}%</td></tr>`;
   }
-  function renderLeaderboard(rows, currentId) {
+  function renderLeaderboard(rows, currentId, subjectFilter) {
     const body = $('#lbBody');
     if (!body) return;
-    const list = Array.isArray(rows) ? rows : [];
+    const key = subjectFilter && subjectFilter !== 'all' ? `xp_${subjectFilter}` : 'xp';
+    const list = (Array.isArray(rows) ? rows.slice() : []).sort((a, b) =>
+      (Number(b[key]) || 0) - (Number(a[key]) || 0) ||
+      (Number(b.best_streak) || 0) - (Number(a.best_streak) || 0) ||
+      String(a.updated_at || '').localeCompare(String(b.updated_at || '')));
     if (!list.length) {
       body.innerHTML = '<tr><td class="lb-empty" colspan="6">Пока пусто: реши первый вопрос и сохрани ник.</td></tr>';
       return;
     }
+    const val = r => Number(r[key]) || 0;
     const ownIndex = list.findIndex(r => r.player_id === currentId);
-    let html = list.slice(0, 100).map((r, i) => lbRenderRow(r, i + 1, currentId)).join('');
-    if (ownIndex >= 100) html += `<tr class="lb-gap"><td colspan="6">···</td></tr>` + lbRenderRow(list[ownIndex], ownIndex + 1, currentId);
+    let html = list.slice(0, 100).map((r, i) => lbRenderRow(r, i + 1, currentId, val(r))).join('');
+    if (ownIndex >= 100) html += `<tr class="lb-gap"><td colspan="6">···</td></tr>` + lbRenderRow(list[ownIndex], ownIndex + 1, currentId, val(list[ownIndex]));
     body.innerHTML = html;
   }
   async function initLeaderboard() {
@@ -417,6 +439,7 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
     const input = $('#lbName');
     if (!form || !input) return;
     const cfg = lbConfig();
+    let lbSubject = 'all';
     let profile = lbProfile(true);
     input.value = profile.name || '';
     let nicknameLocked = !!profile.name;
@@ -431,34 +454,56 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
     };
     if (profile.name) lockNickname();
     const agg = aggregateLeaderboard();
-    const localRow = () => ({
-      player_id: profile.id,
-      display_name: profile.name || 'Вы',
-      xp: agg.xp,
-      level: agg.level,
-      best_streak: agg.bestStreak,
-      accuracy: agg.accuracy
-    });
+    const localRow = () => {
+      const a = aggregateLeaderboard();
+      const row = {
+        player_id: profile.id,
+        display_name: profile.name || 'Вы',
+        xp: a.xp,
+        level: a.level,
+        best_streak: a.bestStreak,
+        accuracy: a.accuracy
+      };
+      Object.entries(a.perSubject || {}).forEach(([sid, v]) => { row[`xp_${sid}`] = Number(v) || 0; });
+      return row;
+    };
     const refreshLeaderboard = async () => {
       if (!cfg.enabled) {
-        renderLeaderboard([localRow()], profile.id);
+        renderLeaderboard([localRow()], profile.id, lbSubject);
         return;
       }
       try {
         const rows = await lbFetch();
-        renderLeaderboard(rows.length ? rows : [localRow()], profile.id);
+        renderLeaderboard(rows.length ? rows : [localRow()], profile.id, lbSubject);
         lbStatus(rows.length
           ? `В общей таблице участников: ${rows.length}. Обновлено только что.`
           : (profile.name
             ? 'Таблица пока пуста: реши первый вопрос — строка появится у всех.'
             : 'Пока никого нет. Сохрани ник и реши первый вопрос — строка появится в общей таблице.'));
       } catch (err) {
-        renderLeaderboard([localRow()], profile.id);
+        renderLeaderboard([localRow()], profile.id, lbSubject);
         lbStatus('Не удалось загрузить общую таблицу. Показана ваша строка из этого браузера.', true);
       }
     };
     const refreshBtn = $('#lbRefresh');
     if (refreshBtn) refreshBtn.addEventListener('click', () => refreshLeaderboard());
+    const chipsBox = $('#lbSubjects');
+    if (chipsBox) {
+      const chipDefs = [{ id: 'all', name: 'Все предметы' }].concat(SUBJECTS.map(s => ({ id: s.id, name: s.name })));
+      chipsBox.innerHTML = chipDefs.map(c =>
+        `<button type="button" data-lb-subject="${esc(c.id)}" class="${c.id === lbSubject ? 'active' : ''}" aria-pressed="${c.id === lbSubject ? 'true' : 'false'}">${esc(c.name)}</button>`).join('');
+      chipsBox.addEventListener('click', event => {
+        const btn = event.target.closest('[data-lb-subject]');
+        if (!btn) return;
+        lbSubject = btn.dataset.lbSubject;
+        chipsBox.querySelectorAll('button').forEach(b => {
+          const on = b.dataset.lbSubject === lbSubject;
+          b.classList.toggle('active', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        refreshLeaderboard();
+      });
+    }
     document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshLeaderboard(); });
     window.setInterval(() => refreshLeaderboard(), 60000);
     form.addEventListener('submit', async event => {
@@ -479,22 +524,22 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
       lockNickname();
       if (!cfg.enabled) {
         lbStatus('Ник сохранён в этом браузере. Онлайн-лидерборд пока не настроен владельцем сайта.');
-        renderLeaderboard([localRow()], profile.id);
+        renderLeaderboard([localRow()], profile.id, lbSubject);
         return;
       }
       lbStatus('Сохраняю результат…');
       try {
         await lbSync(aggregateLeaderboard(), profile);
         const rows = await lbFetch();
-        renderLeaderboard(rows.length ? rows : [localRow()], profile.id);
+        renderLeaderboard(rows.length ? rows : [localRow()], profile.id, lbSubject);
         lbStatus('Результат сохранён, таблица обновлена.');
       } catch (err) {
-        renderLeaderboard([localRow()], profile.id);
+        renderLeaderboard([localRow()], profile.id, lbSubject);
         lbStatus('Не удалось отправить результат. Проверь интернет и повтори позже.', true);
       }
     });
     if (!cfg.enabled) {
-      renderLeaderboard([localRow()], profile.id);
+      renderLeaderboard([localRow()], profile.id, lbSubject);
       lbStatus(profile.name
         ? 'Онлайн-лидерборд пока не настроен: показана ваша строка из этого браузера.'
         : 'Онлайн-лидерборд пока не настроен: сохрани ник, таблицу подключит владелец сайта.');

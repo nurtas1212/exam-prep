@@ -377,6 +377,17 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
 .theme-wipe.arrive.fade{opacity:0}
 .theme-wipe.instant{transition:none!important}
 @media (prefers-reduced-motion:reduce){.theme-wipe{display:none}}
+
+.theme-wipe .wipe-layer{position:absolute;inset:0;background-size:460px 460px;background-repeat:repeat}
+.theme-wipe .wipe-new{opacity:0;transition:opacity .45s ease}
+.theme-wipe.on .wipe-new{opacity:1}
+.theme-wipe .wipe-icon{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;opacity:0;transform:scale(.8);transition:opacity .3s ease,transform .3s ease}
+.theme-wipe.on .wipe-icon{opacity:1;transform:scale(1)}
+.theme-wipe .wipe-icon svg{width:120px;height:120px;filter:drop-shadow(0 8px 24px rgba(0,0,0,.35))}
+#confettiCanvas{position:fixed;inset:0;width:100%;height:100%;z-index:120;pointer-events:none}
+.option.eliminated{opacity:.32;text-decoration:line-through}
+.resume-box{margin-top:14px;padding:16px;border:1px solid var(--accent);border-radius:14px;background:var(--accent-soft);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.resume-box p{margin:0;font-weight:600}
 </style>
 <style id="theme">__THEME_CSS__</style>
 </head>
@@ -525,6 +536,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
           <div class="setup-note" id="setupNote"></div>
           <div id="guideBox" class="guide-box" hidden></div>
           <div id="subjectStats" class="subject-stats" hidden></div>
+          <div id="resumeBox" class="resume-box" hidden></div>
           <div class="setup-actions">
             <span class="src" id="setupHint">Клавиатура: 1–6 — таңдау, Enter — жалғастыру.</span>
             <button class="btn btn-primary" id="startBtn">Бастау →</button>
@@ -554,7 +566,9 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
           <div class="quiz-actions">
             <button class="btn btn-ghost" id="prevBtn" hidden>← Алдыңғы</button>
             <span class="spacer"></span>
+            <button class="btn btn-ghost" id="hintBtn" hidden>Подсказка 50/50</button>
             <button class="btn btn-primary" id="checkBtn">Тексеру</button>
+            <button class="btn btn-ghost" id="skipBtn" hidden>Пропустить</button>
             <button class="btn btn-primary" id="nextBtn" hidden>Келесі →</button>
           </div>
         </article>
@@ -653,7 +667,8 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
   </footer>
 </div>
 
-<div class="theme-wipe" id="themeWipe" aria-hidden="true"></div>
+<canvas id="confettiCanvas" aria-hidden="true"></canvas>
+<div class="theme-wipe" id="themeWipe" aria-hidden="true"><div class="wipe-layer wipe-old"></div><div class="wipe-layer wipe-new"></div><div class="wipe-icon"></div></div>
 <dialog id="modal">
   <div class="modal-body">
     <h2 id="modalTitle">Растау</h2>
@@ -856,12 +871,14 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
       ? META.subjectStores : [{ storageKey: LS_KEY }];
     let xp = 0, bestStreak = 0, totalCorrect = 0, totalAnswered = 0, subjectsStarted = 0;
     const unlocked = new Set();
+    const perSubject = {};
     stores.forEach(s => {
       let raw = null;
       try { raw = JSON.parse(localStorage.getItem(s.storageKey) || 'null'); } catch (err) { raw = null; }
       if (!raw || typeof raw !== 'object') return;
       const g = raw.gamification || {};
       xp += Number(g.xp) || 0;
+      perSubject[s.id] = (perSubject[s.id] || 0) + (Number(g.xp) || 0);
       bestStreak = Math.max(bestStreak, Number(g.bestStreak) || 0);
       if (Array.isArray(raw.history)) {
         if (raw.history.length) subjectsStarted += 1;
@@ -875,7 +892,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     return {
       xp, level: levelFor(xp), bestStreak, totalCorrect, totalAnswered,
       accuracy: totalAnswered ? Math.round((totalCorrect / totalAnswered) * 100) : 0,
-      achievementsCount: unlocked.size, subjectsStarted
+      achievementsCount: unlocked.size, subjectsStarted, perSubject
     };
   }
   async function lbSyncQ() {
@@ -892,16 +909,23 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
       accuracy: agg.accuracy, achievements_count: agg.achievementsCount,
       subjects_started: agg.subjectsStarted, updated_at: new Date().toISOString()
     };
-    try {
+    const subjectBody = { ...body };
+    Object.entries(agg.perSubject || {}).forEach(([sid, v]) => { subjectBody[`xp_${sid}`] = Number(v) || 0; });
+    const sendQ = async payload => {
       const params = new URLSearchParams({ on_conflict: 'player_id' });
-      await fetch(`${cfg.url}/rest/v1/${cfg.table}?${params.toString()}`, {
+      const res = await fetch(`${cfg.url}/rest/v1/${cfg.table}?${params.toString()}`, {
         method: 'POST',
         headers: {
           apikey: cfg.anonKey, Authorization: `Bearer ${cfg.anonKey}`,
           'Content-Type': 'application/json', Prefer: 'resolution=merge-duplicates,return=minimal'
         },
-        body: JSON.stringify(body)
+        body: JSON.stringify(payload)
       });
+      return res.ok;
+    };
+    try {
+      const okFull = await sendQ(subjectBody);
+      if (!okFull && Object.keys(agg.perSubject || {}).length) await sendQ(body);
     } catch (err) { /* офлайн/приватный режим — тихо пропускаем */ }
   }
   function scheduleLeaderboardSync() {
@@ -1299,6 +1323,95 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     });
   }
 
+  function snapshotKey() { return `${LS_KEY}.session.v1`; }
+  function saveSessionSnapshot() {
+    if (!session || session.finished) return;
+    try {
+      localStorage.setItem(snapshotKey(), JSON.stringify({
+        mode: session.mode,
+        ids: session.questions.map(q => q.id),
+        index: session.index,
+        selected: session.selected,
+        checked: session.checked,
+        correct: session.correct,
+        skipped: session.skipped || [],
+        hints: session.hints || {},
+        streak: session.streak || 0,
+        startedAt: session.startedAt,
+        deadline: session.deadline,
+        minutes: session.minutes,
+        label: session.label,
+        isMistakes: session.isMistakes,
+        isSrs: session.isSrs
+      }));
+    } catch (err) { /* приватный режим */ }
+  }
+  function loadSessionSnapshot() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(snapshotKey()) || 'null');
+      if (!raw || !Array.isArray(raw.ids) || !raw.ids.length) return null;
+      if (!raw.ids.every(id => byId.has(id))) return null;
+      return raw;
+    } catch (err) { return null; }
+  }
+  function clearSessionSnapshot() {
+    try { localStorage.removeItem(snapshotKey()); } catch (err) { /* ignore */ }
+  }
+  function padArr(arr, total, fill) {
+    const out = Array.isArray(arr) ? arr.slice(0, total) : [];
+    while (out.length < total) out.push(fill);
+    return out;
+  }
+  function renderResumeBox() {
+    const box = $('#resumeBox');
+    if (!box) return;
+    const snap = loadSessionSnapshot();
+    if (!snap) { box.hidden = true; box.innerHTML = ''; return; }
+    const label = snap.label || (snap.mode === 'exam' ? 'Емтихан' : 'Жаттығу');
+    const done = (snap.checked || []).filter(Boolean).length;
+    box.innerHTML = `<p>Незавершённая сессия: ${esc(label)} — отвечено ${done} из ${snap.ids.length}</p>` +
+      `<button type="button" class="btn btn-primary" id="resumeBtn">Продолжить</button>`;
+    box.hidden = false;
+  }
+  function resumeSession() {
+    const snap = loadSessionSnapshot();
+    if (!snap) return;
+    const questions = snap.ids.map(id => byId.get(id)).filter(Boolean);
+    if (questions.length !== snap.ids.length) { clearSessionSnapshot(); renderResumeBox(); return; }
+    stopTimer();
+    const total = questions.length;
+    session = {
+      mode: snap.mode === 'exam' ? 'exam' : 'practice',
+      questions,
+      index: clamp(Number(snap.index) || 0, 0, total - 1),
+      selected: [],
+      checked: padArr(snap.checked, total, false),
+      correct: padArr(snap.correct, total, false),
+      skipped: padArr(snap.skipped, total, false),
+      hints: snap.hints && typeof snap.hints === 'object' && !Array.isArray(snap.hints) ? snap.hints : {},
+      startedAt: Number(snap.startedAt) || Date.now(),
+      finished: false,
+      minutes: snap.minutes || null,
+      label: snap.label || (snap.mode === 'exam' ? 'Емтихан' : 'Жаттығу'),
+      isMistakes: !!snap.isMistakes,
+      isSrs: !!snap.isSrs,
+      deadline: snap.deadline || null,
+      streak: Number(snap.streak) || 0,
+      newUnlocks: [],
+      timeLeft: null
+    };
+    for (let k = 0; k < total; k++) {
+      session.selected.push(Array.isArray(snap.selected && snap.selected[k]) ? snap.selected[k].slice() : []);
+    }
+    showScreen('quiz');
+    renderQuiz();
+    if (session.mode === 'exam') {
+      if ((session.deadline || 0) <= Date.now()) { finishSession(true); return; }
+      updateTimer();
+      startTimer();
+    }
+  }
+
   function startSession(mode, questions, opts = {}) {
     stopTimer();
     if (!questions.length) {
@@ -1313,6 +1426,8 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
       selected: Array.from({ length: total }, () => []),
       checked: Array(total).fill(false),
       correct: Array(total).fill(false),
+      skipped: Array(total).fill(false),
+      hints: {},
       startedAt: Date.now(),
       finished: false,
       minutes: mode === 'exam' ? clamp(Number(opts.minutes) || 45, 5, 180) : null,
@@ -1328,6 +1443,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     showScreen('quiz');
     renderQuiz();
     if (session.minutes) startTimer();
+    saveSessionSnapshot();
   }
 
   function stopTimer() {
@@ -1399,12 +1515,14 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     $('#qOptions').innerHTML = q.options.map((opt, oi) => {
       const isSel = selected.includes(oi);
       const isKey = (q.answers || []).includes(oi);
+      const elim = session.mode === 'practice' && session.hints && (session.hints[i] || []).includes(oi);
       let cls = 'option';
+      if (elim) cls += ' eliminated';
       if (isSel) cls += ' selected';
       if (checked && isSel && isKey) cls += ' correct';
       else if (checked && isSel) cls += ' wrong';
       else if (checked && isKey) cls += ' missed';
-      return `<button type="button" class="${cls}" data-option="${oi}" ${checked ? 'disabled' : ''}>` +
+      return `<button type="button" class="${cls}" data-option="${oi}" ${checked || elim ? 'disabled' : ''}>` +
         `<span class="opt-letter">${LETTERS[oi]}</span>` +
         `<span class="opt-text">${esc(opt)}</span>` +
         `<span class="opt-mark" aria-hidden="true">✓</span></button>`;
@@ -1429,7 +1547,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
         : '';
       fb.className = `feedback ${ok ? 'good' : 'bad'}`;
       fb.innerHTML =
-        `<strong>${ok ? L.correct : L.wrong}</strong>` +
+        `<strong>${session.skipped && session.skipped[i] ? 'Пропущено' : (ok ? L.correct : L.wrong)}</strong>` +
         (expl ? `<p>${expl}</p>` : '') +
         `<p class="answer-key">${L.answer}: ${correctLetters(q)} — ${esc(correctText(q))}</p>` +
         quote + page + srs;
@@ -1442,6 +1560,15 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     $('#nextBtn').textContent = i === total - 1
       ? (session.mode === 'exam' ? 'Аяқтау' : 'Нәтиже')
       : 'Келесі →';
+    const hintBtn = $('#hintBtn'), skipBtn = $('#skipBtn');
+    const practiceOpen = session.mode === 'practice' && !checked;
+    if (hintBtn) {
+      const usedHint = !!(session.hints && session.hints[i]);
+      hintBtn.hidden = !practiceOpen;
+      hintBtn.disabled = usedHint;
+      hintBtn.textContent = usedHint ? '50/50 использовано' : 'Подсказка 50/50';
+    }
+    if (skipBtn) skipBtn.hidden = !practiceOpen;
 
     $('#palette').innerHTML = session.questions.map((_, idx) => {
       let cls = '';
@@ -1458,12 +1585,14 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     $('#sideNote').textContent = session.mode === 'exam'
       ? 'Уақыт аяқталғанда жауаптар автоматты түрде тапсырылады.'
       : 'Жауапты таңдап, «Тексеру» түймесін бас. Түсіндірме мен дереккөз бірден шығады.';
+    saveSessionSnapshot();
   }
 
   function toggleOption(oi) {
     if (!session || session.finished) return;
     const i = session.index;
     if (session.checked[i]) return;
+    if (session.hints && (session.hints[i] || []).includes(oi)) return;
     const q = session.questions[i];
     const current = session.selected[i];
     if ((q.answers || []).length === 1) {
@@ -1503,6 +1632,38 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
       session.streak = 0;
     }
     saveStore();
+    renderQuiz();
+  }
+
+  function skipCurrent() {
+    if (!session || session.mode === 'exam' || session.finished) return;
+    const i = session.index;
+    if (session.checked[i]) return;
+    const q = session.questions[i];
+    session.checked[i] = true;
+    session.correct[i] = false;
+    if (session.skipped) session.skipped[i] = true;
+    store.mistakes[q.id] = (store.mistakes[q.id] || 0) + 1;
+    session.streak = 0;
+    saveStore();
+    renderQuiz();
+  }
+  function hintCurrent() {
+    if (!session || session.mode === 'exam' || session.finished) return;
+    const i = session.index;
+    if (session.checked[i]) return;
+    if (!session.hints) session.hints = {};
+    if (session.hints[i]) return;
+    const q = session.questions[i];
+    const wrong = q.options.map((_, oi) => oi).filter(oi => !(q.answers || []).includes(oi));
+    if (wrong.length < 2) return;
+    for (let k = wrong.length - 1; k > 0; k--) {
+      const j = Math.floor(Math.random() * (k + 1));
+      const tmp = wrong[k]; wrong[k] = wrong[j]; wrong[j] = tmp;
+    }
+    session.hints[i] = wrong.slice(0, 2).sort((a, b) => a - b);
+    session.selected[i] = (session.selected[i] || []).filter(x => !session.hints[i].includes(x));
+    saveSessionSnapshot();
     renderQuiz();
   }
 
@@ -1547,11 +1708,55 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     });
   }
 
+  function spawnConfetti() {
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) return;
+    const canvas = $('#confettiCanvas');
+    if (!canvas || !canvas.getContext) return;
+    const ctx = canvas.getContext('2d');
+    const W = canvas.width = window.innerWidth;
+    const H = canvas.height = window.innerHeight;
+    const colors = ['#f5c542', '#3b82f6', '#22c55e', '#ef4444', '#a855f7', '#ffffff'];
+    const accent = (getComputedStyle(document.documentElement).getPropertyValue('--sub-accent') || '').trim();
+    if (accent) colors.push(accent);
+    const parts = Array.from({ length: 170 }, () => ({
+      x: Math.random() * W,
+      y: -20 - Math.random() * H * 0.35,
+      w: 6 + Math.random() * 7,
+      h: 9 + Math.random() * 10,
+      vy: 2 + Math.random() * 3.5,
+      vx: -1.2 + Math.random() * 2.4,
+      rot: Math.random() * Math.PI,
+      vr: -0.12 + Math.random() * 0.24,
+      color: colors[(Math.random() * colors.length) | 0]
+    }));
+    let frames = 0;
+    const tick = () => {
+      ctx.clearRect(0, 0, W, H);
+      parts.forEach(p => {
+        p.x += p.vx; p.y += p.vy; p.rot += p.vr;
+        if (p.y > H + 30) { p.y = -20; p.x = Math.random() * W; }
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot);
+        ctx.globalAlpha = 0.95;
+        ctx.fillStyle = p.color;
+        ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+        ctx.restore();
+      });
+      frames += 1;
+      if (frames < 260) requestAnimationFrame(tick);
+      else ctx.clearRect(0, 0, W, H);
+    };
+    tick();
+  }
+
   function finishSession(auto) {
     if (!session || session.finished) return;
     stopTimer();
     const s = session;
     s.finished = true;
+    clearSessionSnapshot();
     const total = s.questions.length;
 
     s.questions.forEach((q, i) => {
@@ -1578,6 +1783,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     });
     const duration = Math.max(1, Math.round((Date.now() - s.startedAt) / 1000));
     const pct = total ? Math.round((correct / total) * 100) : 0;
+    if (s.mode === 'exam' && pct >= 50) setTimeout(spawnConfetti, 400);
 
     const g = store.gamification;
     const today = localDate();
@@ -1797,9 +2003,23 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
       const rect = link.getBoundingClientRect();
       wipe.style.setProperty('--wipe-x', `${rect.left + rect.width / 2}px`);
       wipe.style.setProperty('--wipe-y', `${rect.top + rect.height / 2}px`);
+      try {
+        const targetId = href.split('/').pop().replace(/\.html$/, '');
+        const themes = Array.isArray(META.allThemes) ? META.allThemes : [];
+        const target = themes.find(t => t.id === targetId);
+        const own = themes.find(t => t.id === META.theme);
+        const oldLayer = wipe.querySelector('.wipe-old');
+        const newLayer = wipe.querySelector('.wipe-new');
+        const iconBox = wipe.querySelector('.wipe-icon');
+        if (target) wipe.style.background = target.accent;
+        if (oldLayer && own) oldLayer.style.backgroundImage = own.pattern;
+        if (newLayer && target) newLayer.style.backgroundImage = target.pattern;
+        if (iconBox && own) iconBox.innerHTML = own.icon;
+        if (iconBox && target) setTimeout(() => { iconBox.innerHTML = target.icon; }, 280);
+      } catch (err) { /* тема не задана — обычный вайп */ }
       wipe.classList.add('on');
       try { sessionStorage.setItem('kzprep.wipe', '1'); } catch (err) { /* приватный режим */ }
-      setTimeout(() => { location.href = href; }, 560);
+      setTimeout(() => { location.href = href; }, 640);
     }, true);
     const wipe = $('#themeWipe');
     if (!wipe) return;
@@ -1853,6 +2073,9 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
       if (event.target.closest('#themeBtn')) { toggleTheme(); return; }
       if (event.target.closest('#quizExit')) { go('home'); return; }
       if (event.target.closest('#checkBtn')) { checkCurrent(); return; }
+      if (event.target.closest('#skipBtn')) { skipCurrent(); return; }
+      if (event.target.closest('#hintBtn')) { hintCurrent(); return; }
+      if (event.target.closest('#resumeBtn')) { resumeSession(); return; }
       if (event.target.closest('#nextBtn')) { nextQuestion(); return; }
       if (event.target.closest('#prevBtn')) { prevQuestion(); return; }
       if (event.target.closest('#startBtn')) { startSetup(); return; }
@@ -1949,6 +2172,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     bindEvents();
     bindWipe();
     renderHome();
+    renderResumeBox();
     applyMeta();
     showScreen('home');
   }
