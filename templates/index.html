@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark light">
-<title>Экзамен-2026 · шесть предметов</title>
+<title>БТС-Чалышма · шесть предметов</title>
 <link rel="icon" href="data:,">
 <style>
 :root{
@@ -98,7 +98,8 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
 .arrow{position:absolute; top:20px; right:20px; color:var(--muted); font-size:15px; transition:transform .2s}
 .card:hover .arrow{transform:translateX(4px); color:var(--card-accent,var(--accent))}
 .foot{margin-top:46px; padding-top:18px; border-top:1px solid var(--line); display:flex; justify-content:space-between; gap:12px; color:var(--muted); font-size:11px}
-.leaderboard{margin-top:22px; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-lg); padding:22px; box-shadow:var(--shadow-sm)}
+body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
+  .leaderboard{margin-top:22px; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-lg); padding:22px; box-shadow:var(--shadow-sm)}
 .lb-head{display:flex; justify-content:space-between; align-items:flex-start; gap:18px; flex-wrap:wrap}
 .lb-head h2{font-family:var(--font-display); font-size:26px; font-weight:600; line-height:1.1; margin:2px 0 6px}
 .lb-sub{color:var(--muted); font-size:12.5px; margin:0; max-width:520px}
@@ -169,7 +170,7 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
   <header class="head">
     <div class="brand-strip">
       <p class="eyebrow">9 класс · шесть предметов</p>
-      <h1>Экзамен-2026</h1>
+      <h1>БТС-Чалышма</h1>
       <p class="lead">Один тренажёр на все шесть предметов: алгебра, физика, биология, химия, казахский язык и история Казахстана. Работает офлайн, прогресс хранится в браузере.</p>
     </div>
     <div class="header-meta">
@@ -192,7 +193,7 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
       <form class="lb-form" id="leaderboardForm">
         <label class="lb-label" for="lbName">Ваш ник</label>
         <div class="lb-controls">
-          <input id="lbName" maxlength="24" autocomplete="nickname" placeholder="Например, Aigerim">
+          <input id="lbName" maxlength="24" autocomplete="nickname" placeholder="Например, Сабит или Сұнқар">
           <button type="submit">Сохранить</button>
         </div>
       </form>
@@ -210,7 +211,7 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
 <main class="grid" id="grid"></main>
 
   <footer class="foot">
-    <span>Экзамен-2026 · личный тренажёр</span>
+    <span>БТС-Чалышма · личный тренажёр</span>
     <span>Офлайн · без рекламы · прогресс в браузере</span>
   </footer>
 </div>
@@ -451,7 +452,7 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
       const btn = form.querySelector('button[type="submit"]');
       if (btn) { btn.disabled = true; btn.textContent = 'Закреплён'; }
     };
-    if (profile.name) lockNickname();
+    if (profile.name) lockNickname(); else document.body.classList.add('nick-locked');
     const agg = aggregateLeaderboard();
     const localRow = () => {
       const a = aggregateLeaderboard();
@@ -521,6 +522,7 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
       profile = lbSaveProfile(name);
       input.value = name;
       lockNickname();
+      document.body.classList.remove('nick-locked');
       if (!cfg.enabled) {
         lbStatus('Ник сохранён в этом браузере. Онлайн-лидерборд пока не настроен владельцем сайта.');
         renderLeaderboard([localRow()], profile.id, lbSubject);
@@ -747,6 +749,16 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
       if (!link) return;
       const href = link.getAttribute('href');
       if (!href) return;
+        if (document.body.classList.contains('nick-locked')) {
+          event.preventDefault();
+          const lb = document.querySelector('#leaderboard');
+          if (lb) lb.scrollIntoView({ behavior: 'smooth' });
+          const inp = document.querySelector('#lbName');
+          if (inp) inp.focus();
+          const st = document.querySelector('#lbStatus');
+          if (st) st.textContent = 'Сначала сохраните ник выше — затем откроется предмет.';
+          return;
+        }
       event.preventDefault();
       const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       if (reduce) { location.href = href; return; }
@@ -755,7 +767,7 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
       const h3 = link.querySelector('h3');
       const newName = ((SUBJECTS || []).find(s => s.id === targetId) || {}).nameEn || (h3 ? h3.textContent.trim() : targetId);
       try { sessionStorage.setItem('kzprep.wipe', '1'); } catch (err) { /* приватный режим */ }
-      glitchRun({ oldName: 'EXAM-2026', newName: newName, oldAccent: '#171a21', newAccent: accent || '#12695b' });
+      glitchRun({ oldName: 'BTS-CHALYSHMA', newName: newName, oldAccent: '#171a21', newAccent: accent || '#12695b' });
       navTimer = setTimeout(() => { location.href = href; }, 480);
     }, true);
     if (!wipe) return;

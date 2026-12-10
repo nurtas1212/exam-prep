@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "title": "Экзамен-2026",
+  "title": "БТС-Чалышма",
   "examDays": [
     { "date": "2026-12-14", "subjects": ["algebra", "biology", "kazakh"] },
     { "date": "2026-12-15", "subjects": ["chemistry", "physics", "history"] }

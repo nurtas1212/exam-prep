@@ -397,7 +397,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
       <span class="brand-mark">__BRAND_MARK__</span>
       <span>
         <span class="brand-title" style="display:block">__BRAND_TITLE__</span>
-        <span class="brand-sub" id="brandSub">Экзамен-2026</span>
+        <span class="brand-sub" id="brandSub">БТС-Чалышма</span>
       </span>
     </button>
     <div style="display:flex;align-items:center;gap:8px">
@@ -2247,6 +2247,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
   }
 
   function init() {
+    try { const p = lbProfileQ(); if (!p || !p.name) { location.href = 'index.html'; return; } } catch (err) {}
     applyTheme();
     bindEvents();
     bindWipe();
