@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "title": "Экзамен-2026",
+  "examDays": [
+    { "date": "2026-12-14", "subjects": ["algebra", "biology", "kazakh"] },
+    { "date": "2026-12-15", "subjects": ["chemistry", "physics", "history"] }
+  ],
+  "subjects": [
+    {
+      "id": "algebra",
+      "name": "Алгебра",
+      "nameEn": "Algebra",
+      "lang": "en",
+      "exam": "2026-12-14",
+      "file": "algebra.html",
+      "bank": "bank/algebra.json",
+      "theme": "themes/algebra.json",
+      "storageKey": "kzprep.algebra.v1",
+      "filePrefix": "kzprep-algebra"
+    },
+    {
+      "id": "physics",
+      "name": "Физика",
+      "nameEn": "Physics",
+      "lang": "en",
+      "exam": "2026-12-15",
+      "file": "physics.html",
+      "bank": "bank/physics.json",
+      "theme": "themes/physics.json",
+      "storageKey": "kzprep.physics.v1",
+      "filePrefix": "kzprep-physics"
+    },
+    {
+      "id": "biology",
+      "name": "Биология",
+      "nameEn": "Biology",
+      "lang": "en",
+      "exam": "2026-12-14",
+      "file": "biology.html",
+      "bank": "bank/biology.json",
+      "theme": "themes/biology.json",
+      "storageKey": "kzprep.biology.v1",
+      "filePrefix": "kzprep-biology"
+    },
+    {
+      "id": "chemistry",
+      "name": "Химия",
+      "nameEn": "Chemistry",
+      "lang": "en",
+      "exam": "2026-12-15",
+      "file": "chemistry.html",
+      "bank": "bank/chemistry.json",
+      "theme": "themes/chemistry.json",
+      "storageKey": "kzprep.chemistry.v1",
+      "filePrefix": "kzprep-chemistry"
+    },
+    {
+      "id": "kazakh",
+      "name": "Казахский язык",
+      "nameEn": "Kazakh language",
+      "lang": "kk",
+      "exam": "2026-12-14",
+      "file": "kazakh.html",
+      "bank": "bank/kazakh.json",
+      "theme": "themes/kazakh.json",
+      "storageKey": "kzprep.kazakh.v1",
+      "filePrefix": "kzprep-kazakh"
+    },
+    {
+      "id": "history",
+      "name": "История Казахстана",
+      "nameEn": "History of Kazakhstan",
+      "lang": "kk",
+      "exam": "2026-12-15",
+      "file": "history.html",
+      "bank": "bank/history.json",
+      "theme": "themes/history.json",
+      "storageKey": "kzprep.history.v1",
+      "filePrefix": "kzprep-history"
+    }
+  ]
+}

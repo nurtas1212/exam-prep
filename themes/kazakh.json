@@ -1,0 +1,9 @@
+{
+  "id": "kazakh",
+  "accent": "#a8672a",
+  "accent2": "#8a2f3d",
+  "gold": "#b8860b",
+  "tagline": "Тіл, әдебиет, орфография",
+  "icon": "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M24 10c-4-6-16-4-16 6v22c0-6 8-8 16-4 8-4 16-2 16 4V16c0-10-12-12-16-6z\"/><path d=\"M24 10v24\"/></svg>",
+  "patternSvg": "<svg xmlns='http://www.w3.org/2000/svg' width='460' height='460' viewBox='0 0 460 460'><g fill='none' stroke='#a8672a' stroke-width='1.6' opacity='.16'><path d='M80 80c0-26 36-26 36 0s-24 26-24 52 24 26 24 52-36 26-36 0'/><path d='M116 80c0 26-36 26-36 52s36 26 36 52 24 26 24 52'/><path d='M300 60c0-22 30-22 30 0s-20 22-20 44 20 22 20 44-30 22-30 0'/><path d='M330 60c0 22-30 22-30 44s30 22 30 44 20 22 20 44'/><text x='60' y='330' font-family='Georgia,serif' font-size='34' fill='#a8672a' stroke='none'>Ә Ғ Қ Ң Ө Ұ Ү Һ І</text><text x='150' y='400' font-family='Georgia,serif' font-size='30' fill='#8a2f3d' stroke='none'>қошқар мүйіз</text></g></svg>"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "algebra",
+  "accent": "#3b6fd4",
+  "accent2": "#8b5cf6",
+  "gold": "#c08a2d",
+  "tagline": "Формулы, графики, преобразования",
+  "icon": "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 40 24 8l16 32\"/><path d=\"M12 32h24\"/><path d=\"M18 22h12\"/></svg>",
+  "patternSvg": "<svg xmlns='http://www.w3.org/2000/svg' width='420' height='420' viewBox='0 0 420 420'><g fill='none' stroke='#3b6fd4' stroke-width='1.4' opacity='.16'><path d='M0 60h420M0 140h420M0 220h420M0 300h420M0 380h420'/><path d='M60 0v420M140 0v420M220 0v420M300 0v420M380 0v420'/><text x='70' y='100' font-family='Georgia,serif' font-size='30' fill='#3b6fd4' stroke='none'>y = ax² + bx + c</text><text x='250' y='190' font-family='Georgia,serif' font-size='34' fill='#3b6fd4' stroke='none'>∫ f(x) dx</text><text x='60' y='290' font-family='Georgia,serif' font-size='30' fill='#3b6fd4' stroke='none'>√x · π</text><text x='250' y='370' font-family='Georgia,serif' font-size='30' fill='#3b6fd4' stroke='none'>sin α</text><path d='M40 350c60-90 120 60 180-30s90-10 160-40'/></g></svg>"
+}

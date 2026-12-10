@@ -1,0 +1,5 @@
+{
+  "supabaseUrl": "",
+  "anonKey": "",
+  "table": "leaderboard_entries"
+}

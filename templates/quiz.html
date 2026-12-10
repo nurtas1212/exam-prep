@@ -1,0 +1,1930 @@
+<!doctype html>
+<html lang="__HTML_LANG__" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>__PAGE_TITLE__</title>
+<link rel="icon" href="data:,">
+<style>
+:root{
+  --bg:#e8e3d8; --surface:#fbf9f2; --surface2:#efe6d3; --surface3:#e6dbbe;
+  --ink:#1c2924; --muted:#6e7d76; --line:#d8cfbd;
+  --accent:#12695b; --accent-ink:#f7fffc; --accent-soft:#dcece7;
+  --gold:#a87922; --gold-soft:#f3e6c8;
+  --good:#1f7a4f; --good-soft:#dcefe3; --bad:#b13b3b; --bad-soft:#f6dede;
+  --warn:#8a5e12; --warn-soft:#f5e8c9;
+  --radius:18px; --radius-lg:26px;
+  --shadow:0 18px 50px rgba(21,32,30,.08); --shadow-sm:0 4px 14px rgba(21,32,30,.05);
+  --font-ui:"Segoe UI",system-ui,-apple-system,"Noto Sans",sans-serif;
+  --font-display:Georgia,"Times New Roman",serif;
+}
+[data-theme="dark"]{
+  --bg:#080c0c; --surface:#0f1919; --surface2:#172525; --surface3:#1f3030;
+  --ink:#e7eeea; --muted:#8b9b96; --line:#263a39;
+  --accent:#6fd2bd; --accent-ink:#08201b; --accent-soft:#17332e;
+  --gold:#d9b34a; --gold-soft:#332b18;
+  --good:#3fd994; --good-soft:#143024; --bad:#ff6b6b; --bad-soft:#3a1f1f;
+  --warn:#efc36d; --warn-soft:#332a16;
+  --shadow:0 28px 70px rgba(0,0,0,.5); --shadow-sm:0 8px 24px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font:15px/1.55 var(--font-ui); -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background:
+    radial-gradient(900px 520px at 92% -12%, rgba(18,105,91,.06), transparent 62%),
+    radial-gradient(720px 440px at -8% 18%, rgba(168,121,34,.05), transparent 60%);
+}
+[data-theme="dark"] body::before{
+  background:
+    radial-gradient(900px 520px at 92% -12%, rgba(111,210,189,.05), transparent 62%),
+    radial-gradient(720px 440px at -8% 18%, rgba(223,185,104,.04), transparent 60%);
+}
+html[data-theme="dark"] body::after{opacity:.14}
+[hidden]{display:none!important}
+button,input,select{font:inherit}
+button{cursor:pointer}
+a{color:inherit}
+.app{width:min(1180px,calc(100% - 40px));margin:0 auto;padding-bottom:48px}
+.topbar{
+  position:sticky; top:0; z-index:20; display:flex; align-items:center; justify-content:space-between;
+  gap:16px; padding:14px 0; background:linear-gradient(var(--bg) 68%,transparent);
+  backdrop-filter:blur(10px);
+}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;border:0;background:none;padding:0;color:inherit;text-align:left}
+.brand-mark{
+  width:42px;height:42px;border-radius:13px;display:grid;place-items:center;
+  background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:14px;letter-spacing:.5px;
+  box-shadow:0 6px 16px rgba(18,105,91,.18);
+}
+.brand-mark svg{width:23px;height:23px}
+.brand-title{font-weight:750;font-size:15px;line-height:1.15}
+.brand-sub{font-size:10.5px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:2px}
+.nav{display:flex;align-items:center;gap:4px;background:var(--surface);border:1px solid var(--line);padding:5px;border-radius:999px;box-shadow:var(--shadow-sm)}
+.nav button{border:0;background:transparent;color:var(--muted);font-size:13px;padding:7px 12px;border-radius:999px;transition:.18s}
+.nav button:hover{color:var(--ink);background:var(--surface2)}
+.nav button.active{background:var(--ink);color:var(--bg)}
+.icon-btn{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;font-size:16px;box-shadow:var(--shadow-sm)}
+.icon-btn:hover{background:var(--surface2)}
+.hero{display:grid;grid-template-columns:1.35fr .8fr;gap:22px;margin:18px 0 26px}
+.hero-main{
+  position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius-lg);padding:38px;box-shadow:var(--shadow);
+}
+.hero-main::after{
+  content:"";position:absolute;right:-84px;bottom:-118px;width:310px;height:310px;border-radius:50%;
+  border:38px solid var(--accent-soft);opacity:.72;pointer-events:none;
+}
+.hero-main::before{
+  content:"";position:absolute;left:0;top:0;width:7px;height:100%;
+  background:linear-gradient(var(--accent),var(--gold));opacity:.85;
+}
+.eyebrow{margin:0 0 10px;color:var(--accent);font-size:11.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;letter-spacing:-.02em}
+h1{font-size:clamp(30px,4vw,46px);line-height:1.08;margin:0 0 14px}
+h2{font-size:23px;line-height:1.2;margin:0 0 6px}
+h3{font-size:17px;margin:0 0 4px}
+p{margin:0}
+.hero-main p{max-width:590px;color:var(--muted);font-size:15.5px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;position:relative;z-index:1}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border:1px solid transparent;border-radius:12px;padding:11px 17px;
+  font-weight:650;font-size:14px;line-height:1;transition:.18s;text-decoration:none;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:var(--accent-ink);box-shadow:0 8px 20px rgba(18,105,91,.18)}
+.btn-primary:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{background:var(--surface2)}
+.btn-soft{background:var(--accent-soft);color:var(--accent)}
+.btn-soft:hover{filter:brightness(.98)}
+.btn-danger{background:var(--bad-soft);color:var(--bad);border-color:transparent}
+.btn-sm{padding:8px 12px;font-size:12.5px;border-radius:10px}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.hero-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);
+  padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:18px;
+}
+.plan-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.plan-head span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:800}
+.plan-badge{background:var(--gold-soft);color:var(--gold);border-radius:999px;padding:5px 9px;font-size:11px;font-weight:800;white-space:nowrap}
+.mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mini-stat{background:var(--surface2);border:1px solid transparent;border-radius:14px;padding:13px}
+.mini-stat b{display:block;font-size:24px;line-height:1.1;font-family:var(--font-display);font-weight:600}
+.mini-stat small{color:var(--muted);font-size:11px}
+.plan-note{font-size:12px;color:var(--muted);border-top:1px dashed var(--line);padding-top:13px;margin-top:auto}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0 30px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:17px 18px;box-shadow:var(--shadow-sm)}
+.stat b{display:block;font-family:var(--font-display);font-size:29px;font-weight:600;line-height:1.05}
+.stat span{color:var(--muted);font-size:12px}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin:30px 0 14px}
+.section-head p{color:var(--muted);font-size:13px;margin-top:2px}
+.mode-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mode-card{
+  position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:8px;transition:.2s;
+}
+.mode-card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--accent)}
+.mode-icon{width:40px;height:40px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;margin-bottom:3px}
+.mode-icon.gold{background:var(--gold-soft);color:var(--gold)}
+.mode-icon.bad{background:var(--bad-soft);color:var(--bad)}
+.mode-icon.good{background:var(--good-soft);color:var(--good)}
+.mode-card p{color:var(--muted);font-size:13px;max-width:90%}
+.mode-card .btn{align-self:flex-start;margin-top:8px}
+.chapter-strip{display:flex;flex-wrap:wrap;gap:8px;margin-top:5px}
+.chip{
+  display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:6px 10px;
+  background:var(--surface2);color:var(--muted);font-size:11.5px;font-weight:600;border:1px solid transparent;
+}
+.chip b{color:var(--ink);font-weight:700}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow-sm)}
+.setup-shell{max-width:780px;margin:20px auto 0}
+.setup-head{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.back-btn{border:1px solid var(--line);background:var(--surface);border-radius:10px;width:36px;height:36px;display:grid;place-items:center;color:var(--ink)}
+.segmented{display:inline-flex;background:var(--surface2);border-radius:12px;padding:4px;gap:3px;margin-bottom:20px}
+.segmented button{border:0;background:transparent;color:var(--muted);padding:8px 15px;border-radius:9px;font-weight:650;font-size:13px}
+.segmented button.active{background:var(--surface);color:var(--ink);box-shadow:var(--shadow-sm)}
+.setup-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field label{display:block;font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:7px}
+.field select,.field input[type="number"]{
+  width:100%;border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  border-radius:11px;padding:11px 12px;outline:none;
+}
+.field select:focus,.field input:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.stepper{display:flex;align-items:center;border:1px solid var(--line);border-radius:11px;overflow:hidden;background:var(--surface)}
+.stepper button{width:42px;height:43px;border:0;background:var(--surface2);color:var(--ink);font-size:18px}
+.stepper button:hover{background:var(--surface3)}
+.stepper input{border:0!important;text-align:center;border-radius:0!important;box-shadow:none!important;background:transparent!important}
+.check{display:flex;align-items:center;gap:9px;font-size:13.5px;color:var(--muted);padding-top:8px}
+.check input{accent-color:var(--accent);width:17px;height:17px}
+.setup-note{background:var(--surface2);border-radius:12px;padding:12px 14px;color:var(--muted);font-size:12.5px;margin:18px 0}
+.setup-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px}
+.quiz-top{display:flex;align-items:center;gap:14px;margin:14px 0 16px}
+.quiz-exit{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:8px 11px;color:var(--muted);font-size:12px}
+.quiz-exit:hover{color:var(--ink);background:var(--surface2)}
+.quiz-progress{flex:1;min-width:0}
+.quiz-counter{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin-bottom:6px;font-weight:650}
+.progress-track{height:7px;background:var(--surface2);border-radius:999px;overflow:hidden}
+.progress-track i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--gold));border-radius:999px;transition:width .25s ease}
+.timer{font-variant-numeric:tabular-nums;font-weight:800;font-size:16px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 11px;min-width:78px;text-align:center}
+.timer.danger{color:var(--bad);border-color:var(--bad);background:var(--bad-soft)}
+.quiz-layout{display:grid;grid-template-columns:minmax(0,1fr) 272px;gap:18px;align-items:start}
+.quiz-layout.solo{grid-template-columns:1fr}
+.quiz-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:28px;box-shadow:var(--shadow)}
+.q-meta{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
+.q-meta .chip{background:var(--surface2)}
+.q-stem{font-family:var(--font-ui);font-size:20px;line-height:1.45;font-weight:650;letter-spacing:-.01em;margin:0 0 8px}
+.hint{color:var(--muted);font-size:11.5px;margin-bottom:16px}
+.options{display:flex;flex-direction:column;gap:9px}
+.option{
+  display:flex;align-items:flex-start;gap:11px;width:100%;text-align:left;
+  border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  border-radius:13px;padding:12px 13px;transition:.16s;line-height:1.45;
+}
+.option:hover:not(:disabled){border-color:var(--accent);background:var(--accent-soft)}
+.option:disabled{cursor:default}
+.opt-letter{
+  flex:0 0 27px;height:27px;border-radius:8px;background:var(--surface2);color:var(--muted);
+  display:grid;place-items:center;font-size:11.5px;font-weight:800;margin-top:1px;
+}
+.opt-text{flex:1;min-width:0;font-size:14px}
+.opt-mark{flex:0 0 auto;font-weight:800;font-size:13px;color:var(--accent);opacity:0}
+.option.selected{border-color:var(--accent);background:var(--accent-soft)}
+.option.selected .opt-letter{background:var(--accent);color:var(--accent-ink)}
+.option.selected .opt-mark{opacity:1}
+.option.correct{border-color:var(--good);background:var(--good-soft)}
+.option.correct .opt-letter{background:var(--good);color:#fff}
+.option.correct .opt-mark{opacity:1;color:var(--good)}
+.option.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.option.wrong .opt-letter{background:var(--bad);color:#fff}
+.option.wrong .opt-mark{opacity:1;color:var(--bad)}
+.option.missed{border-color:var(--good);border-style:dashed;background:var(--surface)}
+.option.missed .opt-letter{background:var(--good-soft);color:var(--good)}
+.feedback{margin-top:18px;border-radius:14px;padding:15px 16px;border-left:4px solid var(--line);background:var(--surface2);font-size:13.5px}
+.feedback.good{border-left-color:var(--good);background:var(--good-soft)}
+.feedback.bad{border-left-color:var(--bad);background:var(--bad-soft)}
+.feedback strong{display:block;font-size:14.5px;margin-bottom:4px}
+.feedback p{color:var(--muted);margin:4px 0}
+.feedback .answer-key{font-weight:650;color:var(--ink);margin-top:6px}
+.quote{margin:10px 0 0;padding:9px 12px;border-left:2px solid var(--gold);background:var(--surface);color:var(--muted);font-size:12px;border-radius:0 8px 8px 0}
+.src{font-size:11.5px;color:var(--muted);margin-top:6px}
+.srs-row{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.srs-row span{font-size:11.5px;color:var(--muted);margin-right:auto}
+.srs-row .btn{padding:7px 10px;font-size:12px;border-radius:9px}
+.quiz-actions{display:flex;align-items:center;gap:9px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.quiz-actions .spacer{flex:1}
+.quiz-actions .btn{min-width:100px}
+.quiz-side{display:flex;flex-direction:column;gap:12px}
+.quiz-side .card{padding:17px}
+.quiz-side h3{font-size:14px;font-family:var(--font-ui);font-weight:750;margin-bottom:10px}
+.palette{display:grid;grid-template-columns:repeat(6,1fr);gap:5px}
+.palette button{aspect-ratio:1;border:1px solid var(--line);background:var(--surface);border-radius:7px;font-size:11px;font-weight:700;color:var(--muted);padding:0}
+.palette button:hover{border-color:var(--accent)}
+.palette button.done{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+.palette button.current{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.palette button.wrong{background:var(--bad-soft);color:var(--bad);border-color:transparent}
+.legend{display:flex;flex-wrap:wrap;gap:8px;font-size:10.5px;color:var(--muted);margin-top:10px}
+.legend span{display:inline-flex;align-items:center;gap:4px}
+.dot{width:7px;height:7px;border-radius:2px;background:var(--surface2);display:inline-block}
+.dot.done{background:var(--accent-soft);border:1px solid var(--accent)}
+.dot.wrong{background:var(--bad-soft);border:1px solid var(--bad)}
+.exam-note{font-size:11.5px;color:var(--muted);line-height:1.5}
+.result-hero{display:flex;align-items:center;gap:32px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:32px;box-shadow:var(--shadow);margin:18px 0 20px}
+.score-ring{
+  --pct:0;flex:0 0 170px;width:170px;height:170px;border-radius:50%;
+  background:conic-gradient(var(--accent) calc(var(--pct)*1%),var(--surface3) 0);
+  display:grid;place-items:center;position:relative;
+}
+.score-ring::after{content:"";position:absolute;inset:11px;border-radius:50%;background:var(--surface)}
+.score-ring>div{position:relative;z-index:1;text-align:center}
+.score-ring strong{display:block;font-family:var(--font-display);font-size:40px;line-height:1;font-weight:600}
+.score-ring span{font-size:11px;color:var(--muted);letter-spacing:.05em;text-transform:uppercase}
+.result-copy{flex:1;min-width:0}
+.result-copy h1{margin-bottom:5px}
+.result-copy p{color:var(--muted)}
+.result-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0}
+.result-stat{background:var(--surface2);border-radius:11px;padding:10px 11px}
+.result-stat b{display:block;font-size:19px;font-family:var(--font-display);font-weight:600}
+.result-stat span{font-size:10.5px;color:var(--muted)}
+.result-actions{display:flex;flex-wrap:wrap;gap:8px}
+.review-list{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+.review-item{border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
+.review-item summary{list-style:none;cursor:pointer;padding:12px 14px;display:flex;align-items:flex-start;gap:10px;font-size:13px}
+.review-item summary::-webkit-details-marker{display:none}
+.review-status{flex:0 0 22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;margin-top:1px}
+.review-item.ok .review-status{background:var(--good-soft);color:var(--good)}
+.review-item.bad .review-status{background:var(--bad-soft);color:var(--bad)}
+.review-q{flex:1;min-width:0}
+.review-q b{display:block;font-weight:600;font-size:13px;margin-bottom:2px}
+.review-q small{color:var(--muted);font-size:11px}
+.review-body{padding:0 14px 14px 46px;font-size:12.5px;color:var(--muted)}
+.review-body .line{margin:5px 0}
+.review-body .line b{color:var(--ink);font-weight:650}
+.review-body .quote{margin-top:8px}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 22px}
+.stats-grid .stat b{font-size:27px}
+.stats-columns{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}
+.bar-row{display:grid;grid-template-columns:1fr 120px 46px;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}
+.bar-row:last-child{border-bottom:0}
+.bar-row .bar-label{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar-track{height:7px;background:var(--surface2);border-radius:999px;overflow:hidden}
+.bar-track i{display:block;height:100%;background:var(--accent);border-radius:999px}
+.bar-row .bar-val{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums;font-size:11px}
+.empty{color:var(--muted);font-size:12.5px;padding:14px;background:var(--surface2);border-radius:11px;text-align:center}
+.session-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+.session-row:last-child{border-bottom:0}
+.session-mode{font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:3px 6px;border-radius:5px;background:var(--accent-soft);color:var(--accent)}
+.session-mode.exam{background:var(--gold-soft);color:var(--gold)}
+.session-main{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.session-main small{display:block;color:var(--muted);font-size:10.5px}
+.session-score{font-weight:800;font-variant-numeric:tabular-nums}
+.data-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.footer{margin-top:38px;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:11px}
+dialog{border:1px solid var(--line);border-radius:18px;background:var(--surface);color:var(--ink);padding:0;max-width:420px;width:calc(100% - 32px);box-shadow:var(--shadow)}
+dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
+.modal-body{padding:22px}
+.modal-body h2{font-size:21px;margin-bottom:7px}
+.modal-body p{color:var(--muted);font-size:13px}
+.modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:20px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--ink);color:var(--bg);padding:10px 15px;border-radius:11px;font-size:12.5px;font-weight:600;z-index:50;transition:.22s;max-width:calc(100% - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* ---------- gamification & arena components ---------- */
+.quiz-streak{display:flex;align-items:center;gap:8px;background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:12.5px;font-weight:700;color:var(--ink)}
+.quiz-streak .flame{width:16px;height:16px;display:inline-block}
+.quiz-streak .flame.lit{animation:flame 2.2s ease-in-out infinite}
+.quiz-streak .pop{animation:countPop .36s ease}
+.quiz-level{display:inline-flex;align-items:center;gap:7px;background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:6px 11px;font-size:12px;color:var(--ink)}
+.quiz-level .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(255,255,255,.12)}
+.option:active:not(:disabled){transform:translateY(1px) scale(.98)}
+.option.correct,.option.wrong,.option.missed{animation:optReveal .34s ease}
+.btn:focus-visible,.option:focus-visible,.palette button:focus-visible,.subject-link:focus-visible,.chip:focus-visible{outline:3px solid var(--accent); outline-offset:2px}
+.result-unlocks{margin-top:14px; border-top:1px solid var(--line); padding-top:14px}
+.unlock-row{display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+@keyframes flame{0%,100%{transform:scale(1) rotate(0); opacity:.9} 50%{transform:scale(1.14) rotate(6deg); opacity:1}}
+@keyframes countPop{0%{transform:scale(1)} 50%{transform:scale(1.4)} 100%{transform:scale(1)}}
+@keyframes optReveal{0%{transform:scale(.96); opacity:.7} 100%{transform:scale(1); opacity:1}}
+@keyframes achPop{0%{transform:scale(.9); opacity:0} 100%{transform:scale(1); opacity:1}}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .hero-card{display:grid;grid-template-columns:1fr 1fr;align-items:start}
+  .plan-note{grid-column:1/-1}
+  .quiz-layout{grid-template-columns:1fr}
+  .quiz-side{display:none}
+  .stats-columns{grid-template-columns:1fr}
+}
+@media (max-width:680px){
+  .app{width:calc(100% - 26px)}
+  .topbar{padding:10px 0}
+  .brand-sub{display:none}
+  .nav{gap:2px;padding:3px}
+  .nav button{padding:7px 9px;font-size:12px}
+  .hero-main{padding:24px}
+  .hero-card{grid-template-columns:1fr}
+  .stat-grid,.stats-grid{grid-template-columns:1fr 1fr}
+  .mode-grid{grid-template-columns:1fr}
+  .setup-grid{grid-template-columns:1fr}
+  .quiz-card{padding:19px}
+  .q-stem{font-size:17px}
+  .quiz-actions{flex-wrap:wrap}
+  .quiz-actions .btn{flex:1}
+  .quiz-actions .spacer{display:none}
+  .result-hero{flex-direction:column;align-items:flex-start;padding:24px;gap:18px}
+  .score-ring{flex-basis:auto;width:140px;height:140px}
+  .score-ring strong{font-size:33px}
+  .result-stats{grid-template-columns:1fr 1fr;width:100%}
+  .result-actions .btn{flex:1}
+  .bar-row{grid-template-columns:1fr 80px 40px}
+  .footer{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+@media (max-width:680px){
+  .topbar{flex-wrap:wrap}
+  .quiz-top{flex-wrap:wrap; gap:10px}
+  .quiz-top .quiz-progress{flex:1 1 100%}
+}
+.subject-strip{display:flex;gap:6px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:none}
+.subject-strip::-webkit-scrollbar{display:none}
+.subject-link{
+  display:inline-flex;align-items:center;gap:7px;white-space:nowrap;text-decoration:none;
+  border:1px solid var(--line);background:var(--surface);color:var(--muted);
+  border-radius:999px;padding:7px 13px;font-size:12.5px;font-weight:650;transition:.16s;
+}
+.subject-link:hover{color:var(--ink);border-color:var(--accent);background:var(--accent-soft)}
+.subject-link.active{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.subject-link .dot-sub{width:8px;height:8px;border-radius:50%;background:var(--sub-accent,var(--accent));display:inline-block}
+.subject-link.active .dot-sub{background:var(--accent-ink)}
+.theme-wipe{
+  position:fixed;inset:0;z-index:100;pointer-events:none;background:var(--wipe-color,var(--accent));
+  clip-path:circle(0 at var(--wipe-x,50%) var(--wipe-y,50%));
+  transition:clip-path .55s cubic-bezier(.7,0,.3,1);
+}
+.theme-wipe.on{clip-path:circle(150% at var(--wipe-x,50%) var(--wipe-y,50%))}
+.theme-wipe.arrive{clip-path:circle(150%);transition:opacity .5s ease .05s;opacity:1}
+.theme-wipe.arrive.fade{opacity:0}
+.theme-wipe.instant{transition:none!important}
+@media (prefers-reduced-motion:reduce){.theme-wipe{display:none}}
+</style>
+<style id="theme">__THEME_CSS__</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <button class="brand" data-nav="home" aria-label="Басты бет">
+      <span class="brand-mark">__BRAND_MARK__</span>
+      <span>
+        <span class="brand-title" style="display:block">__BRAND_TITLE__</span>
+        <span class="brand-sub" id="brandSub">Экзамен-2026</span>
+      </span>
+    </button>
+    <div style="display:flex;align-items:center;gap:8px">
+      <nav class="nav" aria-label="Негізгі мәзір">
+        <button data-nav="home" class="active" id="navHome">Басты бет</button>
+        <button data-nav="stats" id="navStats">Статистика</button>
+      </nav>
+      <div class="quiz-level" id="topLevelPill"><span class="dot" aria-hidden="true"></span>Ур. <b id="topLevelNum">1</b></div>
+      <button class="icon-btn" id="themeBtn" aria-label="Тақырыпты ауыстыру" title="Тақырып">☾</button>
+    </div>
+  </header>
+
+  <nav class="subject-strip" id="subjectNav" aria-label="Предметы">__SUBJECTS_NAV__</nav>
+
+  <main>
+    <section id="screen-home" class="screen">
+      <div class="hero">
+        <div class="hero-main">
+          <p class="eyebrow" id="heroEyebrow">8–9 сынып · олимпиадаға дайындық</p>
+          <h1 id="heroTitle">Тарихты жаттамай,<br>түсініп дайындал.</h1>
+          <p id="heroIntro">Нақты дереккөзге сүйенген сұрақтар, бірден түсіндірме және қателермен жұмыс. Барлығы бір файлда, интернетсіз.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-action="practice">Жаттығуды бастау <span>→</span></button>
+            <button class="btn btn-ghost" data-action="exam">Емтихан тапсыру</button>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <div class="plan-head">
+            <div>
+              <span>Бүгінгі жоспар</span>
+              <h3 style="margin-top:3px" id="planTitle">30 сұрақ · 45 минут</h3>
+            </div>
+            <div class="plan-badge" id="planBadge">Олимпиада</div>
+          </div>
+          <div class="mini-stats">
+            <div class="mini-stat"><b id="homeQuestions">0</b><small>сұрақ банкі</small></div>
+            <div class="mini-stat"><b id="homeAccuracy">—</b><small>жалпы дәлдік</small></div>
+            <div class="mini-stat"><b id="homeDue">0</b><small>қайталауға дайын</small></div>
+            <div class="mini-stat"><b id="homeSessions">0</b><small>өткен сессия</small></div>
+          </div>
+          <p class="plan-note" id="homePlanNote">Алғашқы жаттығудан кейін прогресс осы жерде көрінеді.</p>
+        </aside>
+      </div>
+
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Режимдер</p>
+          <h2>Өзіңе керек тәсілді таңда</h2>
+          <p>Бірден бастауға болады — барлық баптау келесі қадамда.</p>
+        </div>
+      </div>
+      <div class="mode-grid">
+        <article class="mode-card">
+          <div class="mode-icon">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8M8 11h6"/></svg>
+          </div>
+          <h3>Жаттығу</h3>
+          <p>Әр сұрақтан кейін дұрыс жауап, түсіндірме және дереккөз. Асықпай түсіну үшін.</p>
+          <button class="btn btn-soft btn-sm" data-action="practice">Бастау →</button>
+        </article>
+        <article class="mode-card">
+          <div class="mode-icon gold">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5M9 2h6"/></svg>
+          </div>
+          <h3>Емтихан</h3>
+          <p id="examModeNote">30 сұрақ, 45 минут, нәтиже соңында.</p>
+          <button class="btn btn-soft btn-sm" data-action="exam">Тапсыру →</button>
+        </article>
+        <article class="mode-card">
+          <div class="mode-icon bad">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 8v4l3 2"/></svg>
+          </div>
+          <h3>Қателермен жұмыс</h3>
+          <p>Қате жауап берген сұрақтарды қайталап, әлсіз жерді жабу.</p>
+          <button class="btn btn-soft btn-sm" data-action="mistakes">Қайталау → <span class="chip" id="mistakeCount" style="padding:2px 7px;margin-left:2px">0</span></button>
+        </article>
+        <article class="mode-card">
+          <div class="mode-icon good">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 12l9 5 9-5M3 16l9 5 9-5"/></svg>
+          </div>
+          <h3>Аралық қайталау</h3>
+          <p>1, 3, 7, 16, 35 күн аралығымен қайталау. Ұмытуға жол бермеу үшін.</p>
+          <button class="btn btn-soft btn-sm" data-action="srs">Қайталау → <span class="chip" id="dueCountCard" style="padding:2px 7px;margin-left:2px">0</span></button>
+        </article>
+      </div>
+
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Мазмұн</p>
+          <h2>Бөлімдер</h2>
+          <p>Барлық сұрақтар олимпиада жинақтарынан және оқулықтардан алынған.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="chapter-strip" id="homeChapters"></div>
+      </div>
+    </section>
+
+    <section id="screen-setup" class="screen" hidden>
+      <div class="setup-shell">
+        <div class="setup-head">
+          <button class="back-btn" data-nav="home" aria-label="Артқа">←</button>
+          <div>
+            <p class="eyebrow">Баптау</p>
+            <h1 id="setupTitle" style="font-size:34px;margin:0">Жаттығу</h1>
+          </div>
+        </div>
+        <div class="card">
+          <div class="segmented" id="modeSwitch">
+            <button type="button" data-setup-mode="practice" class="active">Жаттығу</button>
+            <button type="button" data-setup-mode="exam">Емтихан</button>
+          </div>
+          <div class="setup-grid">
+            <div class="field">
+              <label for="chapterSelect">Бөлім</label>
+              <select id="chapterSelect"></select>
+            </div>
+            <div class="field">
+              <label for="countInput">Сұрақ саны</label>
+              <div class="stepper">
+                <button type="button" id="countMinus" aria-label="Азайту">−</button>
+                <input id="countInput" type="number" min="1" value="20" inputmode="numeric">
+                <button type="button" id="countPlus" aria-label="Көбейту">+</button>
+              </div>
+            </div>
+            <div class="field" id="timeField">
+              <label for="timeInput">Уақыт (минут)</label>
+              <input id="timeInput" type="number" min="5" max="180" value="45" inputmode="numeric">
+            </div>
+            <div class="field">
+              <label>Параметр</label>
+              <label class="check"><input id="shuffleInput" type="checkbox" checked> Сұрақтарды араластыру</label>
+            </div>
+          </div>
+          <div class="setup-note" id="setupNote"></div>
+          <div id="guideBox" class="guide-box" hidden></div>
+          <div class="setup-actions">
+            <span class="src" id="setupHint">Клавиатура: 1–6 — таңдау, Enter — жалғастыру.</span>
+            <button class="btn btn-primary" id="startBtn">Бастау →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen-quiz" class="screen" hidden>
+      <div class="quiz-top">
+        <button class="quiz-exit" id="quizExit">← Шығу</button>
+        <div class="quiz-progress">
+          <div class="quiz-counter"><span id="quizCounter">1 / 1</span><span id="quizModeLabel">Жаттығу</span></div>
+          <div class="progress-track"><i id="quizBar" style="width:0%"></i></div>
+        </div>
+        <div class="quiz-streak" id="quizStreak"><span class="flame" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50 6 C38 6 28 26 28 46 c0 24 22 54 22 54 s22-30 22-54 c0-20-12-40-22-46" fill="var(--accent)"></svg></span><span id="streakCount">0</span></div>
+        <div class="quiz-level" id="quizLevel"><span class="dot" aria-hidden="true"></span>Ур. <b id="quizLevelNum">1</b></div>
+        <div class="timer" id="timerChip">45:00</div>
+      </div>
+      <div class="quiz-layout" id="quizLayout">
+        <article class="quiz-card">
+          <div class="q-meta"><span class="chip" id="qChapter"></span><span class="chip" id="qSource"></span></div>
+          <h2 class="q-stem" id="qStem"></h2>
+          <p class="hint">Бір немесе бірнеше дұрыс жауапты таңдаңыз.</p>
+          <div class="options" id="qOptions"></div>
+          <div class="feedback" id="qFeedback" hidden></div>
+          <div class="quiz-actions">
+            <button class="btn btn-ghost" id="prevBtn" hidden>← Алдыңғы</button>
+            <span class="spacer"></span>
+            <button class="btn btn-primary" id="checkBtn">Тексеру</button>
+            <button class="btn btn-primary" id="nextBtn" hidden>Келесі →</button>
+          </div>
+        </article>
+        <aside class="quiz-side" id="quizSide">
+          <div class="card">
+            <h3>Навигация</h3>
+            <div class="palette" id="palette"></div>
+            <div class="legend">
+              <span><i class="dot done"></i> жауап берілді</span>
+              <span><i class="dot wrong"></i> қате</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3 id="sideTitle">Емтихан</h3>
+            <p class="exam-note" id="sideNote">Уақыт аяқталғанда жауаптар автоматты түрде тапсырылады.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="screen-result" class="screen" hidden>
+      <div class="result-hero">
+        <div class="score-ring" id="scoreRing" style="--pct:0">
+          <div><strong id="scorePct">0%</strong><span>дұрыс</span></div>
+        </div>
+        <div class="result-copy">
+          <p class="eyebrow" id="resultMode">Емтихан</p>
+          <h1 id="resultTitle">Нәтиже</h1>
+          <p id="resultSub"></p>
+          <div class="result-stats">
+            <div class="result-stat"><b id="resultCorrect">0</b><span>дұрыс</span></div>
+            <div class="result-stat"><b id="resultTotal">0</b><span>барлығы</span></div>
+            <div class="result-stat"><b id="resultDuration">0:00</b><span>уақыт</span></div>
+            <div class="result-stat"><b id="resultMistakes">0</b><span>қате</span></div>
+          </div>
+          <div class="result-actions">
+            <button class="btn btn-primary" id="retryWrong">Қателерді қайталау</button>
+            <button class="btn btn-ghost" id="newExam">Жаңа емтихан</button>
+            <button class="btn btn-ghost" data-nav="home">Басты бет</button>
+          </div>
+          <div class="result-unlocks" id="resultUnlocks" hidden>
+            <p class="eyebrow">Новые достижения</p>
+            <div class="unlock-row" id="unlockList"></div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="section-head" style="margin:0 0 12px">
+          <div>
+            <h2>Жауаптарды талдау</h2>
+            <p>Қателерді ашып, дұрыс жауап пен дереккөзді қара.</p>
+          </div>
+        </div>
+        <div class="review-list" id="reviewList"></div>
+      </div>
+    </section>
+
+    <section id="screen-stats" class="screen" hidden>
+      <p class="eyebrow">Жеке прогресс</p>
+      <h1>Статистика</h1>
+      <p style="color:var(--muted);max-width:620px">Барлық сессиялар осы құрылғыда сақталады. Прогресті файлға сақтап, басқа құрылғыға көшіруге болады.</p>
+      <div class="stats-grid">
+        <div class="stat"><b id="statsQuestions">0</b><span>сұрақ банкі</span></div>
+        <div class="stat"><b id="statsAccuracy">—</b><span>жалпы дәлдік</span></div>
+        <div class="stat"><b id="statsSessions">0</b><span>сессия</span></div>
+        <div class="stat"><b id="statsDue">0</b><span>қайталауға дайын</span></div>
+      </div>
+      <div class="stats-columns">
+        <div class="card">
+          <h2>Бөлімдер бойынша</h2>
+          <p style="color:var(--muted);font-size:12.5px;margin-bottom:8px">Дұрыс жауаптардың үлесі.</p>
+          <div id="chapterStats"></div>
+        </div>
+        <div class="card">
+          <h2>Соңғы сессиялар</h2>
+          <p style="color:var(--muted);font-size:12.5px;margin-bottom:8px">Соңғы 10 әрекет.</p>
+          <div id="recentSessions"></div>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h2>Деректер</h2>
+        <p style="color:var(--muted);font-size:12.5px">Прогресс тек осы браузерде сақталады. Сақтық көшірме жасап қой.</p>
+        <div class="data-actions">
+          <button class="btn btn-soft btn-sm" id="exportBtn">Прогресті сақтау (.json)</button>
+          <button class="btn btn-ghost btn-sm" id="importBtn">Импорттау</button>
+          <button class="btn btn-ghost btn-sm" id="ankiBtn">Anki үшін экспорт (.tsv)</button>
+          <input id="importFile" type="file" accept="application/json,.json" hidden>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>__FOOTER__</span>
+    <span>Офлайн · дереккөзге сүйенген · 2026</span>
+  </footer>
+</div>
+
+<div class="theme-wipe" id="themeWipe" aria-hidden="true"></div>
+<dialog id="modal">
+  <div class="modal-body">
+    <h2 id="modalTitle">Растау</h2>
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost btn-sm" id="modalCancel" type="button">Болдырмау</button>
+      <button class="btn btn-primary btn-sm" id="modalOk" type="button">Растау</button>
+    </div>
+  </div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>window.QUIZ_DATA = __QUIZ_DATA__;</script>
+<script>
+(() => {
+  'use strict';
+
+  const DATA = window.QUIZ_DATA || { meta: {}, questions: [] };
+  const META = DATA.meta || {};
+  const QUESTIONS = Array.isArray(DATA.questions) ? DATA.questions : [];
+  const LETTERS = 'ABCDEF';
+  const ACHIEVEMENTS = [
+    { id: 'first_correct', title: 'Первый дұрыс', icon: '<svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 2.5 L7 7 L10.5 10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>' },
+    { id: 'streak_5', title: 'Серия 5', icon: '<svg viewBox="0 0 14 14"><path d="M2 12 L6 8 L8 11 L12 4 L10 2 L4 10 Z" fill="currentColor"/></svg>' },
+    { id: 'streak_10', title: 'Серия 10', icon: '<svg viewBox="0 0 14 14"><path d="M2 12 L6 8 L8 11 L12 4 L10 2 L4 10 Z" fill="currentColor"/><path d="M7 2 L7 12" stroke="rgba(0,0,0,.35)" stroke-width="1"/></svg>' },
+    { id: 'correct_20', title: '20 дұрыс', icon: '<svg viewBox="0 0 14 14"><rect x="2" y="2" width="10" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5 8 L7 10 L9 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' },
+    { id: 'exam_passed', title: 'Емтихан өткізің', icon: '<svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 3 L7 7 L10 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' }
+  ];
+  const LS_KEY = META.storageKey || 'kzhist.progress.v1';
+
+  function levelFor(xp) {
+    const thresholds = [0, 5, 12, 25, 45, 75, 115, 170, 250, 360];
+    let level = 1;
+    for (const t of thresholds) { if (xp >= t) level += 1; else break; }
+    return Math.min(level, 10);
+  }
+  function awardXp(n) {
+    const g = store.gamification;
+    g.xp = (g.xp || 0) + n;
+    g.level = levelFor(g.xp);
+    if (g.xp >= 20) unlock('correct_20');
+    return g.level;
+  }
+  function unlock(id) {
+    const g = store.gamification;
+    if (!g || !g.achievements || g.achievements[id]) return;
+    const def = ACHIEVEMENTS.find(a => a.id === id);
+    if (!def) return;
+    g.achievements[id] = true;
+    if (session) {
+      session.newUnlocks = session.newUnlocks || [];
+      session.newUnlocks.push(def);
+    }
+    saveStore();
+    toast(`Достижение открыто: ${def.title}`);
+  }
+  const PRACTICE_DEFAULT = Number(META.practiceCount) || 20;
+  const EXAM_DEFAULT = Number(META.examCount) || 30;
+  const TIME_DEFAULT = Number(META.minutes) || 45;
+  const FILE_PREFIX = META.filePrefix || 'kzhist';
+  const INTERVALS = [1, 3, 7, 16, 35];
+  const byId = new Map(QUESTIONS.map(q => [q.id, q]));
+  const MIGRATE_KEYS = Array.isArray(META.migrateFrom) ? META.migrateFrom : [];
+  const LANG = META.lang || 'kk';
+  const L = LANG === 'en'
+    ? {
+        page: p => `p. ${p}`,
+        gradeShort: g => `Grade ${g}`,
+        gradePage: (g, p) => [g ? `grade ${g}` : '', p ? `p. ${p}` : ''].filter(Boolean).join(', '),
+        correct: 'Correct!', wrong: 'Wrong.', answer: 'Correct answer',
+        your: 'Your answer', source: 'Source',
+        examNote: (n, m) => `${n} questions, ${m} minutes, result at the end.`
+      }
+    : {
+        page: p => `${p}-бет`,
+        gradeShort: g => `${g}-сынып`,
+        gradePage: (g, p) => `${g || ''}-сынып, ${p}-бет`,
+        correct: 'Дұрыс!', wrong: 'Қате.', answer: 'Дұрыс жауап',
+        your: 'Сенің жауабың', source: 'Дереккөз',
+        examNote: (n, m) => `${n} сұрақ, ${m} минут, нәтиже соңында.`
+      };
+
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+  const clamp = (n, min, max) => Math.min(max, Math.max(min, n));
+  const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[c]));
+
+  let store = loadStore();
+  let session = null;
+  let streakPop = false;
+  let timerId = null;
+  let modalResolver = null;
+  let activeScreen = 'home';
+  let setup = {
+    mode: 'practice',
+    chapter: 'all',
+    count: PRACTICE_DEFAULT,
+    minutes: TIME_DEFAULT,
+    shuffle: true,
+    pool: null
+  };
+
+  function defaultGamification() {
+    return {
+      xp: 0,
+      level: 1,
+      streak: 0,
+      bestStreak: 0,
+      lastSessionDate: null,
+      achievements: {
+        first_correct: false,
+        streak_5: false,
+        streak_10: false,
+        correct_20: false,
+        exam_passed: false
+      }
+    };
+  }
+  function mergeGamification(raw) {
+    const base = defaultGamification();
+    if (!raw || typeof raw !== 'object') return base;
+    return {
+      ...base, ...raw,
+      achievements: { ...base.achievements, ...(raw.achievements || {}) }
+    };
+  }
+  function defaultStore() {
+    return {
+      version: 1,
+      settings: { theme: null, count: PRACTICE_DEFAULT, minutes: TIME_DEFAULT, shuffle: true },
+      history: [],
+      mistakes: {},
+      srs: {},
+      chapterStats: {},
+      gamification: defaultGamification()
+    };
+  }
+
+  function loadStore() {
+    try {
+      let stored = localStorage.getItem(LS_KEY);
+      if (!stored) {
+        for (const key of MIGRATE_KEYS) {
+          const legacy = localStorage.getItem(key);
+          if (legacy) {
+            stored = legacy;
+            try { localStorage.setItem(LS_KEY, legacy); } catch (err) { /* приватный режим */ }
+            break;
+          }
+        }
+      }
+      const raw = JSON.parse(stored || 'null');
+      if (!raw || typeof raw !== 'object') return defaultStore();
+      const base = defaultStore();
+      return {
+        ...base,
+        ...raw,
+        settings: { ...base.settings, ...(raw.settings || {}) },
+        history: Array.isArray(raw.history) ? raw.history : [],
+        mistakes: raw.mistakes && typeof raw.mistakes === 'object' ? raw.mistakes : {},
+        srs: raw.srs && typeof raw.srs === 'object' ? raw.srs : {},
+        chapterStats: raw.chapterStats && typeof raw.chapterStats === 'object' ? raw.chapterStats : {},
+        gamification: mergeGamification(raw && raw.gamification)
+      };
+    } catch (err) {
+      return defaultStore();
+    }
+  }
+
+  function saveStore() {
+    try {
+      localStorage.setItem(LS_KEY, JSON.stringify(store));
+      scheduleLeaderboardSync();
+    } catch (err) {
+      /* приватный режим — прогресс живёт до перезагрузки */
+    }
+  }
+
+  /* ---------- Supabase leaderboard sync (тихо; работает только если ник задан на главной) ---------- */
+  const LB_PROFILE_KEY_Q = 'kzprep.leaderboard.player.v1';
+  let lbTimer = null;
+  function lbConfigQ() {
+    const c = META.leaderboard || {};
+    const url = String(c.supabaseUrl || '').replace(/\/+$/, '');
+    const table = String(c.table || 'leaderboard_entries').replace(/[^A-Za-z0-9_]/g, '') || 'leaderboard_entries';
+    return { url, anonKey: String(c.anonKey || ''), table, enabled: !!(url && c.anonKey) };
+  }
+  function lbProfileQ() {
+    try {
+      const p = JSON.parse(localStorage.getItem(LB_PROFILE_KEY_Q) || 'null');
+      if (p && p.id && String(p.name || '').trim()) {
+        return { id: String(p.id), name: String(p.name).trim().slice(0, 24) };
+      }
+    } catch (err) { /* ignore */ }
+    return null;
+  }
+  function lbAggregateQ() {
+    const stores = Array.isArray(META.subjectStores) && META.subjectStores.length
+      ? META.subjectStores : [{ storageKey: LS_KEY }];
+    let xp = 0, bestStreak = 0, totalCorrect = 0, totalAnswered = 0, subjectsStarted = 0;
+    const unlocked = new Set();
+    stores.forEach(s => {
+      let raw = null;
+      try { raw = JSON.parse(localStorage.getItem(s.storageKey) || 'null'); } catch (err) { raw = null; }
+      if (!raw || typeof raw !== 'object') return;
+      const g = raw.gamification || {};
+      xp += Number(g.xp) || 0;
+      bestStreak = Math.max(bestStreak, Number(g.bestStreak) || 0);
+      if (Array.isArray(raw.history)) {
+        if (raw.history.length) subjectsStarted += 1;
+        raw.history.forEach(h => {
+          totalCorrect += Number(h.correct) || 0;
+          totalAnswered += Number(h.total) || 0;
+        });
+      }
+      Object.keys(g.achievements || {}).forEach(k => { if (g.achievements[k]) unlocked.add(k); });
+    });
+    return {
+      xp, level: levelFor(xp), bestStreak, totalCorrect, totalAnswered,
+      accuracy: totalAnswered ? Math.round((totalCorrect / totalAnswered) * 100) : 0,
+      achievementsCount: unlocked.size, subjectsStarted
+    };
+  }
+  async function lbSyncQ() {
+    const cfg = lbConfigQ();
+    if (!cfg.enabled) return;
+    const profile = lbProfileQ();
+    if (!profile) return;
+    const agg = lbAggregateQ();
+    if (!agg.xp && !agg.totalAnswered) return;
+    const body = {
+      player_id: profile.id, display_name: profile.name,
+      xp: agg.xp, level: agg.level, best_streak: agg.bestStreak,
+      total_correct: agg.totalCorrect, total_answered: agg.totalAnswered,
+      accuracy: agg.accuracy, achievements_count: agg.achievementsCount,
+      subjects_started: agg.subjectsStarted, updated_at: new Date().toISOString()
+    };
+    try {
+      const params = new URLSearchParams({ on_conflict: 'player_id' });
+      await fetch(`${cfg.url}/rest/v1/${cfg.table}?${params.toString()}`, {
+        method: 'POST',
+        headers: {
+          apikey: cfg.anonKey, Authorization: `Bearer ${cfg.anonKey}`,
+          'Content-Type': 'application/json', Prefer: 'resolution=merge-duplicates,return=minimal'
+        },
+        body: JSON.stringify(body)
+      });
+    } catch (err) { /* офлайн/приватный режим — тихо пропускаем */ }
+  }
+  function scheduleLeaderboardSync() {
+    if (lbTimer) clearTimeout(lbTimer);
+    lbTimer = setTimeout(() => { lbSyncQ(); }, 800);
+  }
+
+  function localDate(date = new Date()) {
+    const shifted = new Date(date.getTime() - date.getTimezoneOffset() * 60000);
+    return shifted.toISOString().slice(0, 10);
+  }
+
+  function addDays(dateStr, days) {
+    const d = new Date(dateStr + 'T12:00:00');
+    d.setDate(d.getDate() + days);
+    return localDate(d);
+  }
+
+  function fmtDuration(seconds) {
+    const s = Math.max(0, Math.round(seconds));
+    const m = Math.floor(s / 60);
+    const r = s % 60;
+    return `${m}:${String(r).padStart(2, '0')}`;
+  }
+
+  function fmtDateTime(iso) {
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return '—';
+    return d.toLocaleString('kk-KZ', {
+      day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit'
+    });
+  }
+
+  function shuffle(items) {
+    const arr = items.slice();
+    for (let i = arr.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  }
+
+  function sameSet(a, b) {
+    if (a.length !== b.length) return false;
+    const left = a.slice().sort((x, y) => x - y);
+    const right = b.slice().sort((x, y) => x - y);
+    return left.every((v, i) => v === right[i]);
+  }
+
+  function chapterKey(q) {
+    if (q.chapter) return q.grade ? `${q.chapter} · ${L.gradeShort(q.grade)}` : q.chapter;
+    if (q.source && q.source.type === 'olympiad') return `Олимпиада ${q.source.year}`;
+    if (q.book === '8-klass') return '8-сынып';
+    if (q.book === '9-klass') return '9-сынып';
+    return 'Басқа';
+  }
+
+  function chapterRank(name) {
+    const oly = name.match(/Олимпиада\s+(\d{4})/);
+    if (oly) return [2, Number(oly[1]), 0, 0];
+    const grade = Number((name.match(/(\d)-сынып/) || [0, 0])[1]);
+    const nums = (name.match(/§\s*(\d+)/g) || []).map(s => Number(s.replace(/\D/g, '')));
+    return [0, grade, nums[0] || 0, nums[nums.length - 1] || 0];
+  }
+
+  function compareChapterNames(a, b) {
+    const ra = chapterRank(a);
+    const rb = chapterRank(b);
+    for (let i = 0; i < ra.length; i++) {
+      if (ra[i] !== rb[i]) return ra[i] - rb[i];
+    }
+    return a.localeCompare(b, 'kk');
+  }
+
+  function chapterList() {
+    const map = new Map();
+    QUESTIONS.forEach(q => {
+      const key = chapterKey(q);
+      map.set(key, (map.get(key) || 0) + 1);
+    });
+    return Array.from(map, ([name, count]) => ({ name, count }))
+      .sort((a, b) => compareChapterNames(a.name, b.name));
+  }
+
+  function sourceShort(q) {
+    if (q.source && q.source.type === 'olympiad') {
+      return `${q.source.number}-сұрақ`;
+    }
+    if (q.source && q.source.page) {
+      return L.page(q.source.page);
+    }
+    return q.book === '8-klass' ? '8-сынып' : q.book === '9-klass' ? '9-сынып' : 'Дереккөз';
+  }
+
+  function correctLetters(q) {
+    return (q.answers || []).map(i => LETTERS[i] || '?').join(', ');
+  }
+
+  function correctText(q) {
+    return (q.answers || []).map(i => q.options[i]).filter(Boolean).join('; ');
+  }
+
+  function explanationText(q) {
+    return q.explanation || `Дұрыс жауап: ${correctLetters(q)} — ${correctText(q)}.`;
+  }
+
+  function overall() {
+    let total = 0;
+    let correct = 0;
+    store.history.forEach(h => {
+      total += Number(h.total) || 0;
+      correct += Number(h.correct) || 0;
+    });
+    return { total, correct, acc: total ? Math.round((correct / total) * 100) : null };
+  }
+
+  function dueCount() {
+    const today = localDate();
+    return Object.keys(store.srs).filter(id => {
+      if (!byId.has(id)) return false;
+      const item = store.srs[id] || {};
+      return !item.due || item.due <= today;
+    }).length;
+  }
+
+  function mistakeCount() {
+    return Object.keys(store.mistakes).filter(id => byId.has(id) && store.mistakes[id] > 0).length;
+  }
+
+  function toast(message) {
+    const el = $('#toast');
+    el.textContent = message;
+    el.classList.add('show');
+    clearTimeout(toast._t);
+    toast._t = setTimeout(() => el.classList.remove('show'), 2600);
+  }
+
+  function applyTheme() {
+    const dark = store.settings.theme === 'light' ? false : true;
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    const btn = $('#themeBtn');
+    if (btn) {
+      btn.textContent = dark ? '☀' : '☾';
+      btn.setAttribute('aria-label', dark ? 'Жарық тақырып' : 'Қараңғы тақырып');
+    }
+  }
+
+  function toggleTheme() {
+    const dark = document.documentElement.dataset.theme === 'dark';
+    store.settings.theme = dark ? 'light' : 'dark';
+    saveStore();
+    applyTheme();
+  }
+
+  function askModal({ title = 'Растау', text = '', ok = 'Растау', cancel = 'Болдырмау' } = {}) {
+    return new Promise(resolve => {
+      if (modalResolver) {
+        const previous = modalResolver;
+        modalResolver = null;
+        previous(false);
+      }
+      const dialog = $('#modal');
+      $('#modalTitle').textContent = title;
+      $('#modalText').textContent = text;
+      $('#modalOk').textContent = ok;
+      $('#modalCancel').textContent = cancel;
+      modalResolver = resolve;
+      if (!dialog.open) dialog.showModal();
+    });
+  }
+
+  function closeModal(value) {
+    const dialog = $('#modal');
+    if (dialog.open) dialog.close();
+    const resolve = modalResolver;
+    modalResolver = null;
+    if (resolve) resolve(value);
+  }
+
+  let screenSwitching = false;
+  function showScreen(name) {
+    activeScreen = name;
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const current = document.querySelector('.screen:not([hidden])');
+    const next = $(`#screen-${name}`);
+    const doFade = !reduce && !screenSwitching && current && next && current.id !== next.id;
+    if (doFade) {
+      screenSwitching = true;
+      current.style.transition = 'opacity .20s ease';
+      current.style.opacity = '0';
+      setTimeout(() => {
+        applyScreen(name);
+        next.style.opacity = '0';
+        next.style.transition = 'opacity .26s ease';
+        requestAnimationFrame(() => { next.style.opacity = '1'; });
+        setTimeout(() => {
+          next.style.transition = '';
+          next.style.opacity = '';
+          screenSwitching = false;
+        }, 360);
+      }, 200);
+      return;
+    }
+    applyScreen(name);
+  }
+  function applyScreen(name) {
+    $$('.screen').forEach(screen => {
+      screen.hidden = screen.id !== `screen-${name}`;
+    });
+    const navHome = $('#navHome');
+    const navStats = $('#navStats');
+    if (navHome) navHome.classList.toggle('active', name === 'home');
+    if (navStats) navStats.classList.toggle('active', name === 'stats');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (name === 'home') renderHome();
+    if (name === 'stats') renderStats();
+  }
+
+  function go(name) {
+    if (session && !session.finished && name !== 'quiz') {
+      askModal({
+        title: 'Сессияны тастайсың ба?',
+        text: 'Ағымдағы жауаптар сақталмайды. Шығуды растайсың ба?',
+        ok: 'Шығу'
+      }).then(ok => {
+        if (!ok) return;
+        stopTimer();
+        session = null;
+        showScreen(name);
+      });
+      return;
+    }
+    showScreen(name);
+  }
+
+  function renderHome() {
+    const totals = overall();
+    $('#homeQuestions').textContent = QUESTIONS.length;
+    $('#homeAccuracy').textContent = totals.acc == null ? '—' : `${totals.acc}%`;
+    $('#homeDue').textContent = dueCount();
+    $('#homeSessions').textContent = store.history.length;
+    const mistakes = $('#mistakeCount');
+    const dueCard = $('#dueCountCard');
+    if (mistakes) mistakes.textContent = mistakeCount();
+    if (dueCard) dueCard.textContent = dueCount();
+
+    const last = store.history[0];
+    $('#homePlanNote').textContent = META.planNote || (last
+      ? `Соңғы сессия: ${fmtDateTime(last.ts)} · ${last.correct}/${last.total} дұрыс.`
+      : 'Алғашқы жаттығудан кейін прогресс осы жерде көрінеді.');
+
+    const chapters = chapterList();
+    const box = $('#homeChapters');
+    if (!chapters.length) {
+      box.innerHTML = '<span class="empty">Сұрақтар әзірге жоқ.</span>';
+    } else {
+      box.innerHTML = chapters.map(item =>
+        `<span class="chip"><b>${esc(item.name)}</b> ${item.count} сұрақ</span>`
+      ).join('');
+    }
+  }
+
+  function setupPool() {
+    if (setup.pool) {
+      return setup.pool.map(id => byId.get(id)).filter(Boolean);
+    }
+    return QUESTIONS.slice();
+  }
+
+  function setupFiltered() {
+    const pool = setupPool();
+    if (setup.chapter === 'all') return pool;
+    return pool.filter(q => chapterKey(q) === setup.chapter);
+  }
+
+  function updateSetupNote() {
+    const max = setupFiltered().length;
+    const count = clamp(Number($('#countInput').value) || 1, 1, Math.max(1, max));
+    $('#countInput').max = Math.max(1, max);
+    $('#startBtn').disabled = max === 0;
+    $('#setupNote').innerHTML = max
+      ? `<b>${max}</b> сұрақ қолжетімді · <b>${count}</b> таңдалады` +
+        (setup.mode === 'exam' ? ` · <b>${setup.minutes}</b> минут` : ' · әр сұрақтан кейін түсіндірме')
+      : 'Бұл бөлімде сұрақ жоқ. Басқа бөлімді таңда.';
+  }
+
+  function openSetup(mode = 'practice') {
+    const count = mode === 'exam' ? EXAM_DEFAULT : (Number(store.settings.count) || PRACTICE_DEFAULT);
+    setup = {
+      mode,
+      chapter: 'all',
+      count: clamp(count, 1, Math.max(1, QUESTIONS.length)),
+      minutes: Number(store.settings.minutes) || TIME_DEFAULT,
+      shuffle: store.settings.shuffle !== false,
+      pool: null
+    };
+    renderSetup();
+    showScreen('setup');
+  }
+
+  function renderSetup() {
+    const chapters = chapterList();
+    if (setup.chapter !== 'all' && !chapters.some(c => c.name === setup.chapter)) {
+      setup.chapter = 'all';
+    }
+    const select = $('#chapterSelect');
+    select.innerHTML = '<option value="all">Барлық бөлімдер</option>' + chapters.map(item =>
+      `<option value="${esc(item.name)}">${esc(item.name)} · ${item.count}</option>`
+    ).join('');
+    select.value = setup.chapter;
+
+    $$('#modeSwitch button').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.setupMode === setup.mode);
+    });
+    $('#setupTitle').textContent = setup.mode === 'exam' ? 'Емтихан' : 'Жаттығу';
+    $('#timeField').hidden = setup.mode !== 'exam';
+    $('#timeInput').value = setup.minutes;
+    $('#shuffleInput').checked = setup.shuffle;
+    $('#countInput').value = setup.count;
+    $('#startBtn').textContent = setup.mode === 'exam' ? 'Емтиханды бастау →' : 'Жаттығуды бастау →';
+    updateSetupNote();
+  }
+
+  function startSetup() {
+    const pool = setupFiltered();
+    if (!pool.length) {
+      toast('Бұл бөлімде сұрақ жоқ.');
+      return;
+    }
+    const requested = clamp(Number($('#countInput').value) || pool.length, 1, pool.length);
+    setup.count = requested;
+    const minutes = clamp(Number($('#timeInput').value) || TIME_DEFAULT, 5, 180);
+    setup.minutes = minutes;
+    setup.shuffle = $('#shuffleInput').checked;
+    store.settings.count = requested;
+    store.settings.minutes = minutes;
+    store.settings.shuffle = setup.shuffle;
+    saveStore();
+    const picked = (setup.shuffle ? shuffle(pool) : pool).slice(0, requested);
+    const label = setup.chapter === 'all' ? 'Барлық бөлімдер' : setup.chapter;
+    startSession(setup.mode, picked, { minutes, label });
+  }
+
+  function startMistakes() {
+    const ids = Object.keys(store.mistakes).filter(id => byId.has(id) && store.mistakes[id] > 0);
+    if (!ids.length) {
+      toast('Қателер жоқ. Алдымен жаттығудан өт.');
+      return;
+    }
+    startSession('practice', shuffle(ids.map(id => byId.get(id))), {
+      label: 'Қателермен жұмыс',
+      isMistakes: true
+    });
+  }
+
+  function startSrs() {
+    const today = localDate();
+    const ids = Object.keys(store.srs).filter(id => {
+      if (!byId.has(id)) return false;
+      const item = store.srs[id] || {};
+      return !item.due || item.due <= today;
+    });
+    if (!ids.length) {
+      toast('Қазір қайталауға сұрақ жоқ. Жаттығу кезінде «Білдім» деп белгіле.');
+      return;
+    }
+    startSession('practice', shuffle(ids.map(id => byId.get(id))), {
+      label: 'Аралық қайталау',
+      isSrs: true
+    });
+  }
+
+  function startSession(mode, questions, opts = {}) {
+    stopTimer();
+    if (!questions.length) {
+      toast('Сұрақ табылмады.');
+      return;
+    }
+    const total = questions.length;
+    session = {
+      mode,
+      questions,
+      index: 0,
+      selected: Array.from({ length: total }, () => []),
+      checked: Array(total).fill(false),
+      correct: Array(total).fill(false),
+      startedAt: Date.now(),
+      finished: false,
+      minutes: mode === 'exam' ? clamp(Number(opts.minutes) || 45, 5, 180) : null,
+      label: opts.label || (mode === 'exam' ? 'Емтихан' : 'Жаттығу'),
+      isMistakes: !!opts.isMistakes,
+      isSrs: !!opts.isSrs,
+      deadline: null,
+      streak: 0,
+      newUnlocks: [],
+      timeLeft: null
+    };
+    if (session.minutes) session.deadline = session.startedAt + session.minutes * 60000;
+    showScreen('quiz');
+    renderQuiz();
+    if (session.minutes) startTimer();
+  }
+
+  function stopTimer() {
+    if (timerId) {
+      clearInterval(timerId);
+      timerId = null;
+    }
+  }
+
+  function startTimer() {
+    stopTimer();
+    updateTimer();
+    timerId = setInterval(updateTimer, 1000);
+  }
+
+  function updateTimer() {
+    if (!session || !session.minutes || session.finished) {
+      stopTimer();
+      return;
+    }
+    const left = Math.max(0, Math.ceil((session.deadline - Date.now()) / 1000));
+    session.timeLeft = left;
+    const chip = $('#timerChip');
+    chip.hidden = false;
+    chip.textContent = fmtDuration(left);
+    chip.classList.toggle('danger', left <= 300);
+    if (left <= 0) {
+      stopTimer();
+      toast('Уақыт бітті. Жауаптар тапсырылады.');
+      finishSession(true);
+    }
+  }
+
+  function renderQuiz() {
+    if (!session) return;
+    const i = session.index;
+    const q = session.questions[i];
+    const checked = session.checked[i];
+    const selected = session.selected[i];
+    const total = session.questions.length;
+
+    $('#quizCounter').textContent = `${i + 1} / ${total}`;
+    $('#quizBar').style.width = `${((i + 1) / total) * 100}%`;
+    $('#quizModeLabel').textContent = session.mode === 'exam' ? 'Емтихан' : session.label;
+    const streakEl = $('#streakCount');
+    if (streakEl) {
+      streakEl.textContent = session.streak || 0;
+      const flame = $('#quizStreak .flame');
+      if (flame) flame.classList.toggle('lit', (session.streak || 0) > 0);
+      if (streakPop) {
+        streakEl.classList.add('pop');
+        setTimeout(() => streakEl.classList.remove('pop'), 360);
+        streakPop = false;
+      }
+    }
+    const gLevel = (store.gamification && store.gamification.level) || 1;
+    $('#quizLevelNum').textContent = gLevel;
+    $('#topLevelNum').textContent = gLevel;
+    const timer = $('#timerChip');
+    timer.hidden = session.mode !== 'exam';
+    if (session.mode === 'exam' && session.timeLeft != null) {
+      timer.textContent = fmtDuration(session.timeLeft);
+      timer.classList.toggle('danger', session.timeLeft <= 300);
+    }
+    $('#qChapter').textContent = chapterKey(q);
+    $('#qSource').textContent = sourceShort(q);
+    $('#qStem').textContent = q.stem;
+
+    $('#qOptions').innerHTML = q.options.map((opt, oi) => {
+      const isSel = selected.includes(oi);
+      const isKey = (q.answers || []).includes(oi);
+      let cls = 'option';
+      if (isSel) cls += ' selected';
+      if (checked && isSel && isKey) cls += ' correct';
+      else if (checked && isSel) cls += ' wrong';
+      else if (checked && isKey) cls += ' missed';
+      return `<button type="button" class="${cls}" data-option="${oi}" ${checked ? 'disabled' : ''}>` +
+        `<span class="opt-letter">${LETTERS[oi]}</span>` +
+        `<span class="opt-text">${esc(opt)}</span>` +
+        `<span class="opt-mark" aria-hidden="true">✓</span></button>`;
+    }).join('');
+
+    const fb = $('#qFeedback');
+    if (!checked) {
+      fb.hidden = true;
+      fb.className = 'feedback';
+      fb.innerHTML = '';
+    } else {
+      const ok = session.correct[i];
+      const expl = esc(q.explanation || '');
+      const quote = q.source && q.source.quote
+        ? `<p class="quote">«${esc(q.source.quote)}»</p>` : '';
+      const page = q.source && q.source.page
+        ? `<p class="src">${L.source}: ${esc(L.gradePage(q.grade, q.source.page))}</p>` : '';
+      const srs = session.mode === 'practice'
+        ? `<div class="srs-row"><span>Қайталауға белгіле:</span>` +
+          `<button type="button" class="btn btn-soft" data-srs="know">Білдім</button>` +
+          `<button type="button" class="btn btn-ghost" data-srs="dont">Білмедім</button></div>`
+        : '';
+      fb.className = `feedback ${ok ? 'good' : 'bad'}`;
+      fb.innerHTML =
+        `<strong>${ok ? L.correct : L.wrong}</strong>` +
+        (expl ? `<p>${expl}</p>` : '') +
+        `<p class="answer-key">${L.answer}: ${correctLetters(q)} — ${esc(correctText(q))}</p>` +
+        quote + page + srs;
+      fb.hidden = false;
+    }
+
+    $('#prevBtn').hidden = i === 0;
+    $('#checkBtn').hidden = session.mode === 'exam' || checked;
+    $('#nextBtn').hidden = session.mode === 'exam' ? false : !checked;
+    $('#nextBtn').textContent = i === total - 1
+      ? (session.mode === 'exam' ? 'Аяқтау' : 'Нәтиже')
+      : 'Келесі →';
+
+    $('#palette').innerHTML = session.questions.map((_, idx) => {
+      let cls = '';
+      if (idx === i) cls = 'current';
+      else if (session.mode === 'practice' && session.checked[idx]) {
+        cls = session.correct[idx] ? 'done' : 'wrong';
+      } else if (session.selected[idx].length) {
+        cls = 'done';
+      }
+      return `<button type="button" class="${cls}" data-jump="${idx}" aria-label="${idx + 1}-сұрақ">${idx + 1}</button>`;
+    }).join('');
+
+    $('#sideTitle').textContent = session.mode === 'exam' ? 'Емтихан' : 'Жаттығу';
+    $('#sideNote').textContent = session.mode === 'exam'
+      ? 'Уақыт аяқталғанда жауаптар автоматты түрде тапсырылады.'
+      : 'Жауапты таңдап, «Тексеру» түймесін бас. Түсіндірме мен дереккөз бірден шығады.';
+  }
+
+  function toggleOption(oi) {
+    if (!session || session.finished) return;
+    const i = session.index;
+    if (session.checked[i]) return;
+    const q = session.questions[i];
+    const current = session.selected[i];
+    if ((q.answers || []).length === 1) {
+      session.selected[i] = [oi];
+    } else {
+      session.selected[i] = current.includes(oi)
+        ? current.filter(x => x !== oi)
+        : current.concat(oi).sort((a, b) => a - b);
+    }
+    renderQuiz();
+  }
+
+  function checkCurrent() {
+    if (!session || session.mode === 'exam') return;
+    const i = session.index;
+    if (session.checked[i]) return;
+    if (!session.selected[i].length) {
+      toast('Алдымен жауап таңда.');
+      return;
+    }
+    const q = session.questions[i];
+    const ok = sameSet(session.selected[i], q.answers || []);
+    session.checked[i] = true;
+    session.correct[i] = ok;
+    const g = store.gamification;
+    if (ok) {
+      if (store.mistakes[q.id]) delete store.mistakes[q.id];
+      const beforeXp = g.xp;
+      awardXp(1);
+      session.streak = (session.streak || 0) + 1;
+      if (beforeXp === 0) unlock('first_correct');
+      if (session.streak === 5) unlock('streak_5');
+      if (session.streak === 10) unlock('streak_10');
+      streakPop = true;
+    } else {
+      store.mistakes[q.id] = (store.mistakes[q.id] || 0) + 1;
+      session.streak = 0;
+    }
+    saveStore();
+    renderQuiz();
+  }
+
+  function nextQuestion() {
+    if (!session) return;
+    if (session.mode === 'practice' && !session.checked[session.index]) {
+      toast('Алдымен «Тексеру» түймесін бас.');
+      return;
+    }
+    if (session.index >= session.questions.length - 1) {
+      askFinish();
+      return;
+    }
+    session.index += 1;
+    renderQuiz();
+  }
+
+  function prevQuestion() {
+    if (!session || session.index === 0) return;
+    session.index -= 1;
+    renderQuiz();
+  }
+
+  function jumpTo(index) {
+    if (!session || index < 0 || index >= session.questions.length) return;
+    session.index = index;
+    renderQuiz();
+  }
+
+  function askFinish() {
+    if (!session) return;
+    const unanswered = session.selected.filter(a => !a.length).length;
+    const text = unanswered
+      ? `${unanswered} сұрақ жауапсыз қалды. Олар қате деп есептеледі. Аяқтайсың ба?`
+      : 'Барлық сұраққа жауап берілді. Нәтижені көресің бе?';
+    askModal({
+      title: 'Сессияны аяқтайсың ба?',
+      text,
+      ok: 'Аяқтау'
+    }).then(ok => {
+      if (ok) finishSession(false);
+    });
+  }
+
+  function finishSession(auto) {
+    if (!session || session.finished) return;
+    stopTimer();
+    const s = session;
+    s.finished = true;
+    const total = s.questions.length;
+
+    s.questions.forEach((q, i) => {
+      if (s.mode === 'exam') {
+        s.checked[i] = true;
+        s.correct[i] = s.selected[i].length > 0 && sameSet(s.selected[i], q.answers || []);
+        if (s.correct[i]) {
+          if (store.mistakes[q.id]) delete store.mistakes[q.id];
+        } else {
+          store.mistakes[q.id] = (store.mistakes[q.id] || 0) + 1;
+        }
+      } else if (!s.checked[i]) {
+        store.mistakes[q.id] = (store.mistakes[q.id] || 0) + 1;
+      }
+    });
+
+    const correct = s.correct.filter(Boolean).length;
+    s.questions.forEach((q, i) => {
+      const key = chapterKey(q);
+      const item = store.chapterStats[key] || { total: 0, correct: 0 };
+      item.total += 1;
+      if (s.correct[i]) item.correct += 1;
+      store.chapterStats[key] = item;
+    });
+    const duration = Math.max(1, Math.round((Date.now() - s.startedAt) / 1000));
+    const pct = total ? Math.round((correct / total) * 100) : 0;
+
+    const g = store.gamification;
+    const today = localDate();
+    if (g.lastSessionDate !== today) {
+      g.streak = (g.lastSessionDate && addDays(g.lastSessionDate, 1) === today)
+        ? (g.streak || 0) + 1 : 1;
+      if ((g.streak || 0) > (g.bestStreak || 0)) g.bestStreak = g.streak;
+      g.lastSessionDate = today;
+    }
+    if (s.mode === 'exam') {
+      awardXp(correct);
+      if (pct >= 70) unlock('exam_passed');
+    }
+
+    store.history.unshift({
+      ts: new Date().toISOString(),
+      mode: s.mode,
+      total,
+      correct,
+      duration,
+      label: s.label
+    });
+    store.history = store.history.slice(0, 100);
+    saveStore();
+    renderResult({ auto: !!auto, duration });
+    showScreen('result');
+  }
+
+  function renderResult(info = {}) {
+    if (!session) return;
+    const s = session;
+    const total = s.questions.length;
+    const correct = s.correct.filter(Boolean).length;
+    const pct = total ? Math.round((correct / total) * 100) : 0;
+
+    $('#scoreRing').style.setProperty('--pct', pct);
+    $('#scorePct').textContent = `${pct}%`;
+    $('#resultMode').textContent = s.mode === 'exam' ? 'Емтихан' : s.label;
+    $('#resultTitle').textContent = pct >= 90 ? 'Тамаша!' : pct >= 70 ? 'Жақсы нәтиже' : pct >= 50 ? 'Орташа' : 'Қайталау керек';
+    $('#resultSub').textContent = info.auto
+      ? 'Уақыт бітті. Жауаптар автоматты түрде тапсырылды.'
+      : `${total} сұрақтың ${correct}-і дұрыс. Қателерді талдап, әлсіз жерді жаб.`;
+    $('#resultCorrect').textContent = correct;
+    $('#resultTotal').textContent = total;
+    $('#resultDuration').textContent = fmtDuration(info.duration || Math.round((Date.now() - s.startedAt) / 1000));
+    $('#resultMistakes').textContent = total - correct;
+    $('#retryWrong').disabled = correct === total;
+
+    const unlockList = $('#unlockList');
+    const unlocksBox = $('#resultUnlocks');
+    if (unlocksBox && unlockList) {
+      const unlocks = session.newUnlocks || [];
+      unlocksBox.hidden = !unlocks.length;
+      if (unlocks.length) {
+        unlockList.innerHTML = unlocks.map(a =>
+          `<span class="ach-chip unlocked">${a.icon}<span>${esc(a.title)}</span></span>`
+        ).join('');
+      }
+    }
+
+    $('#reviewList').innerHTML = s.questions.map((q, i) => {
+      const ok = s.correct[i];
+      const picked = s.selected[i].length
+        ? s.selected[i].map(oi => `${LETTERS[oi]}) ${q.options[oi]}`).join('; ')
+        : '—';
+      const quote = q.source && q.source.quote ? `<div class="line quote">«${esc(q.source.quote)}»</div>` : '';
+      const page = q.source && q.source.page ? `<div class="line"><b>${L.source}:</b> ${esc(L.gradePage(q.grade, q.source.page))}</div>` : '';
+      const expl = q.explanation ? `<div class="line">${esc(q.explanation)}</div>` : '';
+      return `<details class="review-item ${ok ? 'ok' : 'bad'}">` +
+        `<summary><span class="review-status">${ok ? '✓' : '✕'}</span>` +
+        `<span class="review-q"><b>${i + 1}. ${esc(q.stem)}</b>` +
+        `<small>${esc(chapterKey(q))} · ${esc(sourceShort(q))}</small></span></summary>` +
+        `<div class="review-body">` +
+        `<div class="line"><b>${L.your}:</b> ${esc(picked)}</div>` +
+        `<div class="line"><b>${L.answer}:</b> ${correctLetters(q)} — ${esc(correctText(q))}</div>` +
+        expl + quote + page + `</div></details>`;
+    }).join('');
+  }
+
+  function gradeSrs(id, known) {
+    const today = localDate();
+    const item = store.srs[id] || {};
+    const level = known ? Math.min((Number(item.level) || -1) + 1, INTERVALS.length - 1) : 0;
+    store.srs[id] = {
+      level,
+      due: known ? addDays(today, INTERVALS[level]) : today,
+      seen: today
+    };
+    saveStore();
+    $$('#qFeedback [data-srs]').forEach(btn => { btn.disabled = true; });
+    toast(known ? 'Білдім деп белгіленді.' : 'Қайталауға қосылды.');
+  }
+  function renderStats() {
+    const totals = overall();
+    $('#statsQuestions').textContent = QUESTIONS.length;
+    $('#statsAccuracy').textContent = totals.acc == null ? '—' : `${totals.acc}%`;
+    $('#statsSessions').textContent = store.history.length;
+    $('#statsDue').textContent = dueCount();
+
+    const chapters = Object.entries(store.chapterStats || {})
+      .filter(([, value]) => value && Number(value.total) > 0)
+      .sort((a, b) => compareChapterNames(a[0], b[0]));
+    $('#chapterStats').innerHTML = chapters.length
+      ? chapters.map(([name, value]) => {
+          const total = Number(value.total) || 0;
+          const correct = Number(value.correct) || 0;
+          const pct = total ? Math.round((correct / total) * 100) : 0;
+          return `<div class="bar-row"><span class="bar-label" title="${esc(name)}">${esc(name)}</span>` +
+            `<span class="bar-track"><i style="width:${pct}%"></i></span>` +
+            `<span class="bar-val">${correct}/${total}</span></div>`;
+        }).join('')
+      : '<div class="empty">Әзірге дерек жоқ. Бір жаттығудан өт.</div>';
+
+    const recent = store.history.slice(0, 10);
+    $('#recentSessions').innerHTML = recent.length
+      ? recent.map(item => `<div class="session-row">` +
+          `<span class="session-mode ${item.mode === 'exam' ? 'exam' : ''}">${item.mode === 'exam' ? 'Емтихан' : 'Жаттығу'}</span>` +
+          `<span class="session-main">${esc(item.label || 'Сессия')}<small>${esc(fmtDateTime(item.ts))} · ${fmtDuration(item.duration || 0)}</small></span>` +
+          `<span class="session-score">${item.correct}/${item.total}</span></div>`).join('')
+      : '<div class="empty">Әзірге сессия жоқ.</div>';
+  }
+
+  function download(filename, content, mime) {
+    const blob = new Blob([content], { type: mime || 'text/plain;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = filename;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  function exportProgress() {
+    download(`${FILE_PREFIX}-progress-${localDate()}.json`, JSON.stringify(store, null, 2), 'application/json;charset=utf-8');
+    toast('Прогресс файлға сақталды.');
+  }
+
+  function ankiField(value) {
+    return String(value ?? '').replace(/\t/g, ' ').replace(/\r?\n/g, '<br>').trim();
+  }
+
+  function exportAnki() {
+    if (!QUESTIONS.length) {
+      toast('Экспорттайтын сұрақ жоқ.');
+      return;
+    }
+    const lines = QUESTIONS.map(q => {
+      const front = ankiField(q.stem);
+      const source = ankiField(`${chapterKey(q)} · ${sourceShort(q)}`);
+      const back = ankiField(
+        `${correctLetters(q)}) ${correctText(q)}\n${explanationText(q)}\nДереккөз: ${source}`
+      );
+      const tag = q.source && q.source.type === 'olympiad'
+        ? `kzhist olympiad-${q.source.year}`
+        : `kzhist ${q.book || 'textbook'}`;
+      return `${front}\t${back}\t${tag}`;
+    });
+    download(`${FILE_PREFIX}-anki-${localDate()}.tsv`, '\ufeff' + lines.join('\n'), 'text/tab-separated-values;charset=utf-8');
+    toast('Anki үшін TSV дайын.');
+  }
+
+  function importProgress(file) {
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const data = JSON.parse(String(reader.result));
+        if (!data || typeof data !== 'object' || !Array.isArray(data.history)) {
+          throw new Error('bad shape');
+        }
+        askModal({
+          title: 'Прогресті ауыстырасың ба?',
+          text: 'Ағымдағы прогресс осы файлмен алмастырылады. Жалғастырасың ба?',
+          ok: 'Импорттау'
+        }).then(ok => {
+          if (!ok) return;
+          const base = defaultStore();
+          store = {
+            ...base,
+            ...data,
+            settings: { ...base.settings, ...(data.settings || {}) },
+            history: Array.isArray(data.history) ? data.history : [],
+            mistakes: data.mistakes && typeof data.mistakes === 'object' ? data.mistakes : {},
+            srs: data.srs && typeof data.srs === 'object' ? data.srs : {},
+            chapterStats: data.chapterStats && typeof data.chapterStats === 'object' ? data.chapterStats : {},
+            gamification: mergeGamification(data && data.gamification)
+          };
+          saveStore();
+          applyTheme();
+          renderHome();
+          renderStats();
+          toast('Прогресс жүктелді.');
+        });
+      } catch (err) {
+        toast('Файл оқылмады: JSON қате.');
+      }
+    };
+    reader.onerror = () => toast('Файлды оқу мүмкін болмады.');
+    reader.readAsText(file);
+  }
+
+  function bindWipe() {
+    document.addEventListener('click', event => {
+      const link = event.target.closest('[data-subject-link]');
+      if (!link) return;
+      const href = link.getAttribute('href');
+      if (!href) return;
+      event.preventDefault();
+      const wipe = $('#themeWipe');
+      const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!wipe || reduce) {
+        location.href = href;
+        return;
+      }
+      const rect = link.getBoundingClientRect();
+      wipe.style.setProperty('--wipe-x', `${rect.left + rect.width / 2}px`);
+      wipe.style.setProperty('--wipe-y', `${rect.top + rect.height / 2}px`);
+      wipe.classList.add('on');
+      try { sessionStorage.setItem('kzprep.wipe', '1'); } catch (err) { /* приватный режим */ }
+      setTimeout(() => { location.href = href; }, 560);
+    }, true);
+    const wipe = $('#themeWipe');
+    if (!wipe) return;
+    let flag = null;
+    try { flag = sessionStorage.getItem('kzprep.wipe'); } catch (err) { /* приватный режим */ }
+    if (!flag) return;
+    try { sessionStorage.removeItem('kzprep.wipe'); } catch (err) { /* приватный режим */ }
+    wipe.classList.add('arrive');
+    requestAnimationFrame(() => requestAnimationFrame(() => wipe.classList.add('fade')));
+    setTimeout(() => { wipe.classList.remove('arrive', 'fade'); }, 800);
+  }
+
+  function bindEvents() {
+    document.addEventListener('click', event => {
+      const nav = event.target.closest('[data-nav]');
+      if (nav) {
+        event.preventDefault();
+        go(nav.dataset.nav);
+        return;
+      }
+      const action = event.target.closest('[data-action]');
+      if (action) {
+        event.preventDefault();
+        const kind = action.dataset.action;
+        if (kind === 'mistakes') startMistakes();
+        else if (kind === 'srs') startSrs();
+        else openSetup(kind);
+        return;
+      }
+      const setupMode = event.target.closest('[data-setup-mode]');
+      if (setupMode) {
+        setup.mode = setupMode.dataset.setupMode;
+        renderSetup();
+        return;
+      }
+      const option = event.target.closest('[data-option]');
+      if (option) {
+        toggleOption(Number(option.dataset.option));
+        return;
+      }
+      const jump = event.target.closest('[data-jump]');
+      if (jump) {
+        jumpTo(Number(jump.dataset.jump));
+        return;
+      }
+      const srs = event.target.closest('[data-srs]');
+      if (srs && session) {
+        gradeSrs(session.questions[session.index].id, srs.dataset.srs === 'know');
+        return;
+      }
+      if (event.target.closest('#themeBtn')) { toggleTheme(); return; }
+      if (event.target.closest('#quizExit')) { go('home'); return; }
+      if (event.target.closest('#checkBtn')) { checkCurrent(); return; }
+      if (event.target.closest('#nextBtn')) { nextQuestion(); return; }
+      if (event.target.closest('#prevBtn')) { prevQuestion(); return; }
+      if (event.target.closest('#startBtn')) { startSetup(); return; }
+      if (event.target.closest('#retryWrong')) {
+        const ids = session ? session.questions.filter((q, i) => !session.correct[i]).map(q => q.id) : [];
+        if (!ids.length) { toast('Қате жоқ.'); return; }
+        startSession('practice', shuffle(ids.map(id => byId.get(id)).filter(Boolean)), {
+          label: 'Қателермен жұмыс',
+          isMistakes: true
+        });
+        return;
+      }
+      if (event.target.closest('#newExam')) { openSetup('exam'); return; }
+      if (event.target.closest('#exportBtn')) { exportProgress(); return; }
+      if (event.target.closest('#ankiBtn')) { exportAnki(); return; }
+      if (event.target.closest('#importBtn')) { $('#importFile').click(); return; }
+      if (event.target.closest('#countMinus') || event.target.closest('#countPlus')) {
+        const delta = event.target.closest('#countMinus') ? -1 : 1;
+        const input = $('#countInput');
+        input.value = clamp((Number(input.value) || 1) + delta, 1, Number(input.max) || 999);
+        updateSetupNote();
+        return;
+      }
+      if (event.target.closest('#modalOk')) { closeModal(true); return; }
+      if (event.target.closest('#modalCancel')) { closeModal(false); return; }
+    });
+
+    $('#chapterSelect').addEventListener('change', event => {
+      setup.chapter = event.target.value;
+      updateSetupNote();
+    });
+    $('#countInput').addEventListener('input', updateSetupNote);
+    $('#timeInput').addEventListener('input', event => {
+      setup.minutes = clamp(Number(event.target.value) || 45, 5, 180);
+      updateSetupNote();
+    });
+    $('#shuffleInput').addEventListener('change', event => {
+      setup.shuffle = event.target.checked;
+    });
+    $('#importFile').addEventListener('change', event => {
+      const file = event.target.files && event.target.files[0];
+      event.target.value = '';
+      importProgress(file);
+    });
+    const dialog = $('#modal');
+    dialog.addEventListener('cancel', event => {
+      event.preventDefault();
+      closeModal(false);
+    });
+    window.addEventListener('keydown', event => {
+      if (dialog.open) return;
+      const tag = (document.activeElement && document.activeElement.tagName) || '';
+      if (['INPUT', 'SELECT', 'TEXTAREA'].includes(tag)) return;
+      if (document.activeElement && document.activeElement.isContentEditable) return;
+      if (activeScreen !== 'quiz' || !session || session.finished) return;
+      if (/^[1-6]$/.test(event.key)) {
+        const index = Number(event.key) - 1;
+        if (index < session.questions[session.index].options.length) {
+          event.preventDefault();
+          toggleOption(index);
+        }
+        return;
+      }
+      if (event.key === 'Enter') {
+        event.preventDefault();
+        if (!$('#checkBtn').hidden) checkCurrent();
+        else if (!$('#nextBtn').hidden) nextQuestion();
+      } else if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        prevQuestion();
+      } else if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        nextQuestion();
+      }
+    });
+  }
+
+  function applyMeta() {
+    if (META.title) document.title = META.title;
+    if (META.subtitle) $('#brandSub').textContent = META.subtitle;
+    const examNote = $('#examModeNote');
+    if (examNote) examNote.textContent = L.examNote(EXAM_DEFAULT, TIME_DEFAULT);
+    if (META.eyebrow) $('#heroEyebrow').textContent = META.eyebrow;
+    if (META.headline) $('#heroTitle').innerHTML = esc(META.headline).replace(/\n/g, '<br>');
+    if (META.intro) $('#heroIntro').textContent = META.intro;
+    if (META.planTitle) $('#planTitle').textContent = META.planTitle;
+    if (META.planBadge) $('#planBadge').textContent = META.planBadge;
+    if (META.planNote) $('#homePlanNote').textContent = META.planNote;
+    if (META.guideHtml) { const gb = $('#guideBox'); if (gb) { gb.innerHTML = META.guideHtml; gb.hidden = false; } }
+  }
+
+  function init() {
+    applyTheme();
+    bindEvents();
+    bindWipe();
+    renderHome();
+    applyMeta();
+    showScreen('home');
+  }
+
+  init();
+
+})();
+</script>
+</body>
+</html>

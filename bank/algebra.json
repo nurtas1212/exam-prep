@@ -1,0 +1,2369 @@
+{
+ "meta": {
+  "title": "Алгебра · Экзамен-2026",
+  "subtitle": "Экзамен-2026 · Алгебра",
+  "storageKey": "kzprep.algebra.v1",
+  "filePrefix": "kzprep-algebra",
+  "examCount": 20,
+  "practiceCount": 20,
+  "minutes": 36,
+  "planTitle": "20 вопросов · 36 минут",
+  "planBadge": "BTS",
+  "planNote": "Материалы ещё не загружены. Пришли архив BTS — вопросы появятся здесь.",
+  "headline": "Algebra.\n20 вопросов · 36 минут.",
+  "intro": "Готовимся к экзамену 14 декабря. Материалы ещё не загружены: пришли учебник или архив BTS с ключами.",
+  "eyebrow": "9 класс · BTS"
+ },
+ "questions": [
+  {
+   "id": "bts2-alg-001",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "Which of the following is an arithmetic sequence?",
+   "options": [
+    "-2, -4, -6, -8 …",
+    "1, 2, 4, 6…",
+    "-2, -6, -12, -18…",
+    "2, -2, 0, -2…",
+    "1, 1, 2, 3..."
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q1",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-002",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "What is the sum of the first 10 terms in the arithmetic sequence that begins with: 0, 2, 4, …",
+   "options": [
+    "110",
+    "72",
+    "80",
+    "50",
+    "90"
+   ],
+   "answers": [
+    4
+   ],
+   "explanation": "Correct answer: E.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q2",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-003",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Sequences (general term / sum)",
+   "topic": "Sequences (general term / sum)",
+   "difficulty": 2,
+   "stem": "A restaurant has square tables, for four people. When two tables are placed together, six people can be seated. If 20 square tables are placed together to form one long table, how many people can be seated?",
+   "options": [
+    "36",
+    "40",
+    "46",
+    "44",
+    "42"
+   ],
+   "answers": [
+    4
+   ],
+   "explanation": "Correct answer: E.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q3",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-004",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "Insert 43 numbers between a1 = 3 and a45 = 25 to get an arithmetic sequence. Find the value of S45.",
+   "options": [
+    "572",
+    "600",
+    "630",
+    "607",
+    "605"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q4",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-005",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "(an) is an arithmetic sequence with a11 = 8 and a20 = 35. Find a3?",
+   "options": [
+    "22",
+    "-26",
+    "-16",
+    "-3",
+    "-22"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q5",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-006",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Sequences (general term / sum)",
+   "topic": "Sequences (general term / sum)",
+   "difficulty": 2,
+   "stem": "The seats in a theater are arranged so that there are 70 seats in the 1st row, 72 seats in the 2nd row and so on for 30 rows altogether. How many seats are there in the last row?",
+   "options": [
+    "128",
+    "122",
+    "130",
+    "148",
+    "126"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q6",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-007",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "If { 1 2 , a, b, c, 2.5} are five consecutive terms of an arithmetic sequence, find a + b + c.",
+   "options": [
+    "2.5",
+    "5.5",
+    "3.5",
+    "4.5",
+    "1.5"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q7",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-008",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Sequences (general term / sum)",
+   "topic": "Sequences (general term / sum)",
+   "difficulty": 2,
+   "stem": "If a1 = 1 and an = 2 + an-1, the sum of the first four terms is",
+   "options": [
+    "13",
+    "10",
+    "12",
+    "16",
+    "7"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q8",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-010",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "State whether the following sequence is arithmetic or not. If a sequence is arithmetic, find the common difference. 1, 4.5, 9.5, 16.5, ...",
+   "options": [
+    "not arithmetic",
+    "arithmetic, d=1.5",
+    "arithmetic, d=3.5",
+    "arithmetic, d=4.5",
+    "arithmetic, d=5"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q10",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-011",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "(an) is an arithmetic sequence with a1 = 5, a5 = 45. Find the common difference.",
+   "options": [
+    "8",
+    "12",
+    "10",
+    "9",
+    "5"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q11",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-012",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "(an) is an arithmetic sequence with a1 = −1 and common difference is 9. Which term of this sequence is 80?",
+   "options": [
+    "11th",
+    "10th",
+    "9th",
+    "15th",
+    "21st"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q12",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-013",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "Given an arithmetic sequence with a1 = 8 and a6 = 28, find S7.",
+   "options": [
+    "120",
+    "126",
+    "148",
+    "140",
+    "128"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q13",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-014",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "(bn) is a geometric sequence with b1 = 2,q = 3. Find b4.",
+   "options": [
+    "18",
+    "164",
+    "23",
+    "54",
+    "27"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q14",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-015",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "1, x, 4 are three consecutive terms of a geometric sequence. Find the sum of first 4 terms of this sequence.",
+   "options": [
+    "13",
+    "7",
+    "15",
+    "2",
+    "18"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q15",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-016",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Sequences (general term / sum)",
+   "topic": "Sequences (general term / sum)",
+   "difficulty": 2,
+   "stem": "Suppose that city records its first two cases of COVID-19 on day 1. If the number of people infected with COVID-19 doubles each day, how many people will be infected in 5 days period?",
+   "options": [
+    "62",
+    "60",
+    "64",
+    "32",
+    "30"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q16",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-017",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Sequences (general term / sum)",
+   "topic": "Sequences (general term / sum)",
+   "difficulty": 2,
+   "stem": "Baurzhan covers only half of the distance remaining every day. He leaves Almaty for Nur- Sultan. The length of the route is 1200 km. In how many days will he reach 1125 km?",
+   "options": [
+    "20",
+    "4",
+    "2",
+    "10",
+    "6"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q17",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-018",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "Given a geometric sequence with b1 = 2 and q = –3, find S4.",
+   "options": [
+    "32",
+    "-32",
+    "-30",
+    "40",
+    "-40"
+   ],
+   "answers": [
+    4
+   ],
+   "explanation": "Correct answer: E.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q18",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-019",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "Seven numbers are inserted between 16 and 1 16 to form a monotone geometric sequence. Find the fourth term of this sequence.",
+   "options": [
+    "2",
+    "0",
+    "1",
+    "1 2",
+    "4"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q19",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-020",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Sequences (general term / sum)",
+   "topic": "Sequences (general term / sum)",
+   "difficulty": 2,
+   "stem": "Find the infinite sum. 20 + 10 + 5+...",
+   "options": [
+    "35",
+    "40",
+    "45",
+    "-35",
+    "-40"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2091 Q20",
+    "key": "xlsx"
+   },
+   "flags": [
+    "option text cleaned (PDF footer garbage removed)"
+   ]
+  },
+  {
+   "id": "bts2-alg-021",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Sequences (general term / sum)",
+   "topic": "Sequences (general term / sum)",
+   "difficulty": 2,
+   "stem": "Given the sequence with general term an = (−1)n + 3, find a1, a5, a42?",
+   "options": [
+    "a1=2; a5=8; a42=-39",
+    "a1=2; a5= -2; a42=-39",
+    "a1=2; a5=2; a42=4",
+    "a1=4; a5=-2; a42=2"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q1",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-022",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Sequences (general term / sum)",
+   "topic": "Sequences (general term / sum)",
+   "difficulty": 2,
+   "stem": "Find the general term of a sequence: 7, 9, 11, 13 …",
+   "options": [
+    "7n",
+    "-2n+9",
+    "2n-9",
+    "2n+5"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q3",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-023",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "6, 1, -4 are the first three terms of an arithmetic sequence (an). Find 5th term.",
+   "options": [
+    "25",
+    "-14",
+    "-26",
+    "20"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q4",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-024",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "Find the common difference (d) of the arithmetic sequence which have a1 = 5 and a6=30.",
+   "options": [
+    "d = 25",
+    "d = -5",
+    "d = 6",
+    "d = 5"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q5",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-025",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "bn is geometric sequence with b4 = 12 and q = 1 3 . Find b1.",
+   "options": [
+    "36",
+    "108",
+    "324",
+    "39"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q7",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-026",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "Find the sum of first eight terms (S8) of an arithmetic sequence? 1,3,5 …",
+   "options": [
+    "64",
+    "16",
+    "49",
+    "81"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q8",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-027",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "For the geometric sequence (bn), where b1 = − 3 2 and q =2, find the sum of first 4 terms (S4)",
+   "options": [
+    "45 2",
+    "− 45 2",
+    "6",
+    "10"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q9",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-028",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "There are first five terms of an arithmetic sequence. Find 8th term. 32, 25, 18, 11, 4 …",
+   "options": [
+    "-3",
+    "-10",
+    "-17",
+    "-4"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q10",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-029",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "Find the sum of the first 20 terms of the arithmetic sequence that has first term a1 = 3 and common difference d = 4.",
+   "options": [
+    "820",
+    "79",
+    "1640",
+    "41"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q11",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-030",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Sequences (general term / sum)",
+   "topic": "Sequences (general term / sum)",
+   "difficulty": 2,
+   "stem": "Given a5 = 6 and (n+2)an−1 = 3an , for n≥2, find a3.",
+   "options": [
+    "18 7",
+    "9 7",
+    "12",
+    "16"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q12",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-031",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "The second term of an arithmetic sequence is 7. The sum of the first four terms of the arithmetic sequence is 12, find the first term a1.",
+   "options": [
+    "12",
+    "-1",
+    "-8",
+    "15"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q13",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-032",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "Find S6 of the geometric sequence that has fourth term b4 = 8 and common ratio q = 1 2 .",
+   "options": [
+    "64",
+    "14",
+    "252",
+    "126"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q14",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-033",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "Determine 6th term of geometric sequence, if stands for b3 = 8 and b7 = 128.",
+   "options": [
+    "64",
+    "114",
+    "32",
+    "12"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q15",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-034",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "Given two terms in a geometric sequence. Find the sum of 3 terms. b4 = −12 and b5 = −6",
+   "options": [
+    "-84",
+    "-96",
+    "-168",
+    "-190,5"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q16",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-035",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "What is the 5th term of a geometric sequence if the difference between its 3rd and 1st term is 9 and that between 4th and 2nd term is 18?",
+   "options": [
+    "24",
+    "48",
+    "12",
+    "96"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q17",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-036",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Sequences (general term / sum)",
+   "topic": "Sequences (general term / sum)",
+   "difficulty": 2,
+   "stem": "A workman agreed to work under the following conditions. His salary for the first day of work will be $1, for the second day of work $2, for the third day of work $4, and so on. How long does he have to work to earn totally (total sum of all working days) $4095?",
+   "options": [
+    "13 days",
+    "64 days",
+    "12 days",
+    "63 days"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q18",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-037",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "Given an arithmetic sequence (an) with a5 = 14, find a10 = 34. Find the common difference.",
+   "options": [
+    "4",
+    "20",
+    "5",
+    "9.6"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q19",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-038",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "The first term of an arithmetic sequence is 3. The 10th term of the sequence is 30. The sum of the first n terms is 630. Find the n.",
+   "options": [
+    "21",
+    "20",
+    "63",
+    "31"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2091 Q20",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-039",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "What is the 6th term of a geometric sequence if the difference between its 3rd and 1st term is 9 and that between 4th and 2nd term is 18?",
+   "options": [
+    "24",
+    "48",
+    "12",
+    "96"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2092 Q16",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-040",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Sequences (general term / sum)",
+   "topic": "Sequences (general term / sum)",
+   "difficulty": 2,
+   "stem": "Given the sequence with general term an = (−1)n + 5, find a1, a5, a42?",
+   "options": [
+    "a1 = 4; a5 = 6; a42 = 47",
+    "a1 = 4; a5 = 4; a42 = 6",
+    "a1 = 4; a5 = 10; a42 = 6",
+    "a1 = 6; a5 = 10; a42 = 47"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q1",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-041",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Sequences (general term / sum)",
+   "topic": "Sequences (general term / sum)",
+   "difficulty": 2,
+   "stem": "Find the general term of a sequence: 5, 8, 11, 14 …",
+   "options": [
+    "3n + 2",
+    "−2n + 9",
+    "n + 4",
+    "2n + 3"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q3",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-042",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "−8,−3,2 are the first three terms of an arithmetic sequence (an). Find 5th term.",
+   "options": [
+    "12",
+    "-14",
+    "-26",
+    "20"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q4",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-044",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "(bn) is a geometric sequence with b1 = 4,q = 2. Find b4.",
+   "options": [
+    "32",
+    "23",
+    "18",
+    "27"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q6",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-045",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "bn is geometric sequence with b4 = 6 and q = 1 4 . Find b1.",
+   "options": [
+    "1536",
+    "96",
+    "384",
+    "24"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q7",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-046",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "Find the sum of first six terms (S6) of an arithmetic sequence. 4,8,12 …",
+   "options": [
+    "64",
+    "16",
+    "49",
+    "84"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q8",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-047",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "For the geometric sequence (bn), where b1 = 1 3 and q = − 1 2 , find the sum of first five terms (S5).",
+   "options": [
+    "13 48",
+    "11 48",
+    "5 24",
+    "7 48"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q9",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-048",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "There are first three terms of an arithmetic sequence. Find 8th term. 12,19,26 …",
+   "options": [
+    "3",
+    "10",
+    "61",
+    "48"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q10",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-049",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "Find the sum of the first 15 terms of an arithmetic sequence if a1 = 7 and d = −2.",
+   "options": [
+    "−105",
+    "79",
+    "160",
+    "−41"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q11",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-050",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Sequences (general term / sum)",
+   "topic": "Sequences (general term / sum)",
+   "difficulty": 2,
+   "stem": "Given a5 = 12 and (n + 3)an−1 = 2an , for n ≥ 2, find a3.",
+   "options": [
+    "18 7",
+    "6 7",
+    "12",
+    "16"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q12",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-051",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "The second term of an arithmetic sequence is 9. The sum of the first four terms of the arithmetic sequence is 18, find a1.",
+   "options": [
+    "12",
+    "9",
+    "−12",
+    "18"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q13",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-052",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "Find S5 of the geometric sequence if b4 = 24 and q = 2.",
+   "options": [
+    "64",
+    "14",
+    "252",
+    "93"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q14",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-053",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "Find 4th term of geometric sequence, if b1 = 2 and b6 = 64.",
+   "options": [
+    "16",
+    "32",
+    "36",
+    "24"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q15",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-054",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "Find the sum of the first four terms of geometric sequence if b3 = 48 and b6 = 3072.",
+   "options": [
+    "192",
+    "63",
+    "255",
+    "234"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2023 2091 Q16",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-alg-055",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Sequences (general term / sum)",
+   "topic": "Sequences (general term / sum)",
+   "difficulty": 2,
+   "stem": "What is the next number? 2, 3, 5, 7, 11, …",
+   "options": [
+    "12",
+    "13",
+    "15",
+    "17"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q1",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-alg-056",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Sequences (general term / sum)",
+   "topic": "Sequences (general term / sum)",
+   "difficulty": 2,
+   "stem": "What is the 12th term of sequence 0, 3, 8, 15, 24, …",
+   "options": [
+    "101",
+    "155",
+    "143",
+    "168"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q2",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-alg-057",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Sequences (general term / sum)",
+   "topic": "Sequences (general term / sum)",
+   "difficulty": 2,
+   "stem": "Find general term of sequence 1, 0, 1, 0, 1, …",
+   "options": [
+    "an = n − 1",
+    "an = n0 + 1",
+    "an = (−1)n + 1",
+    "an = (−1)n+1+1 2"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q3",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-alg-058",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "Arithmetic sequence with a1 = 4 and common difference 3. Find 15th term of this sequence.",
+   "options": [
+    "46",
+    "45",
+    "44",
+    "43"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q4",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-alg-059",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "Arithmetic sequence with a10 = 41 and common difference 4. Find a3",
+   "options": [
+    "5",
+    "9",
+    "13",
+    "17"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q5",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-alg-060",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "Arithmetic sequence with a7 = 14 and a17 = 19, find the common difference.",
+   "options": [
+    "2",
+    "0.5",
+    "3",
+    "1.5"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q6",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-alg-061",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "Geometric sequence with b1 = 3 and ratio 4. Find 4th term of sequence.",
+   "options": [
+    "192",
+    "48",
+    "196",
+    "162"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q7",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-alg-062",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "Geometric sequence with b6 = 1 2 and ratio 1 2 . Find 1st term of sequence.",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "32"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q8",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-alg-063",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "Geometric sequence with b3 = 18 and b6 = 486, find ratio of this sequence.",
+   "options": [
+    "2",
+    "3",
+    "1 2",
+    "1 3"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q9",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-alg-064",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "Sum of n terms of geometric sequence is given by formula Sn = 2(3n − 1), find 4th term of this sequence.",
+   "options": [
+    "108",
+    "36",
+    "324",
+    "12"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q10",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-alg-065",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "Sum of n terms of arithmetic sequence is given by formula Sn = 2n2 + n, find common difference of this sequence.",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q11",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-alg-066",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "Arithmetic sequence with a12 = 14 is given, find S23.",
+   "options": [
+    "242",
+    "312",
+    "292",
+    "322"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q12",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-alg-067",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Arithmetic sequence",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "Given three consecutive positive elements of arithmetic sequence: x2 − 1,2x + 1,x2 + 3. Find x.",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q15",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-alg-068",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "Given increasing consecutive geometric sequence x − 7,2√x,2x. Find x.",
+   "options": [
+    "5",
+    "7",
+    "9",
+    "11"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q16",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-alg-069",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "Given geometric sequence with b1 = 2 and q = √2 − 1, find 4th term of sequence.",
+   "options": [
+    "5√2 − 7",
+    "5√2 + 6",
+    "10√2 − 14",
+    "14 − 10√2"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q17",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-alg-070",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Sequences (general term / sum)",
+   "topic": "Sequences (general term / sum)",
+   "difficulty": 2,
+   "stem": "Solve: 1 + 4 + 7 + ⋯+ x = 210",
+   "options": [
+    "30",
+    "34",
+    "32",
+    "36"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q18",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-alg-071",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Sequences (general term / sum)",
+   "topic": "Sequences (general term / sum)",
+   "difficulty": 2,
+   "stem": "For sequence with general term an+2 = 5 ∙ an+1 − 2 ∙ an and a1 = 1, a2 = 2, then find 5th term of sequence.",
+   "options": [
+    "164",
+    "186",
+    "216",
+    "192"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q19",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-alg-072",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "Geometric sequence",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "x, y,12 are three consecutive geometric sequence. x, y,9 are three consecutive arithmetic sequence. Find ratio of this geometric sequence.",
+   "options": [
+    "2; 1 2",
+    "3; 3 2",
+    "2; 2 3",
+    "3; 1 2"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2091kz Q20",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-alg-073",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Pascal's triangle",
+   "difficulty": 1,
+   "stem": "What is the sum of all numbers in the 5th row of Pascal's triangle? (The top row containing only 1 is the 1st row.)",
+   "options": [
+    "8",
+    "16",
+    "32",
+    "64"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Row sums double each row: 1, 2, 4, 8, 16. The 5th row sums to 2^4 = 16.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §2.3, Pascal's triangle"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-074",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Pascal's triangle",
+   "difficulty": 1,
+   "stem": "The row 1, 6, 15, 20, 15, 6, 1 appears in Pascal's triangle. Which row is it, counting the top row (1) as the 1st row?",
+   "options": [
+    "5th row",
+    "6th row",
+    "7th row",
+    "8th row"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "The row has 7 numbers, so n = 6 and it is the 7th row: C(6,0)...C(6,6) = 1, 6, 15, 20, 15, 6, 1.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §2.3, Pascal's triangle"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-075",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Pascal's triangle",
+   "difficulty": 2,
+   "stem": "Using Pascal's triangle, find C(7,3).",
+   "options": [
+    "20",
+    "21",
+    "35",
+    "30"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "C(7,3) is the 4th number of the row n = 7: 1, 7, 21, 35, 35, 21, 7, 1. So C(7,3) = 35. Check: 7!/(3!4!) = 35.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §2.3, Pascal's triangle"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-076",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Pascal's triangle",
+   "difficulty": 1,
+   "stem": "Each number inside Pascal's triangle (not on the edges) is equal to:",
+   "options": [
+    "the product of the two numbers above it",
+    "the sum of the two numbers above it",
+    "the difference of the two numbers above it",
+    "the quotient of the two numbers above it"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Pascal's rule: every interior number is the sum of the two numbers directly above it (above-left and above-right). Edge numbers are 1.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §2.3, Pascal's triangle"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-077",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Pascal's triangle",
+   "difficulty": 2,
+   "stem": "The sum of the numbers in one row of Pascal's triangle is 128. Which row is it?",
+   "options": [
+    "6th row",
+    "7th row",
+    "8th row",
+    "9th row"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Row sums are powers of 2: the k-th row (top = 1st) sums to 2^(k-1). 128 = 2^7, so k-1 = 7 and it is the 8th row.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §2.3, Pascal's triangle"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-078",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Pascal's triangle",
+   "difficulty": 2,
+   "stem": "What is the third number in the row n = 8 of Pascal's triangle (the row starts 1, 8, ...)?",
+   "options": [
+    "28",
+    "36",
+    "56",
+    "21"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "The third number is C(8,2) = 8*7/2 = 28. The row is 1, 8, 28, 56, 70, 56, 28, 8, 1.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §2.3, Pascal's triangle"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-079",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Newton's binomial",
+   "difficulty": 1,
+   "stem": "How many terms are there in the expansion of (a + b)^9?",
+   "options": [
+    "9",
+    "10",
+    "8",
+    "11"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Each term uses a decreasing power of a and increasing power of b: (a+b)^n has n+1 terms. For n = 9 there are 10 terms.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §2.3, Newton's binomial"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-080",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Newton's binomial",
+   "difficulty": 2,
+   "stem": "Find the sum of the coefficients in the expansion of (3x + 2y)^7.",
+   "options": [
+    "2315",
+    "128",
+    "78125",
+    "16807"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Substitute x = y = 1: the sum of coefficients equals (3+2)^7 = 5^7 = 78125.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §2.3 (find sum of coefficients)"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-081",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Newton's binomial",
+   "difficulty": 2,
+   "stem": "Find the coefficient of x^3 in the expansion of (x + 2)^6.",
+   "options": [
+    "20",
+    "60",
+    "120",
+    "160"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "The x^3 term is C(6,3) * x^3 * 2^3 = 20 * 8 * x^3 = 160x^3. The coefficient is 160.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §2.3 (find coefficient of x^k)"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-082",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Newton's binomial",
+   "difficulty": 2,
+   "stem": "Find the fourth term of the expansion of (a + b)^7.",
+   "options": [
+    "35a^5b^2",
+    "35a^4b^3",
+    "21a^4b^3",
+    "35a^3b^4"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Term j+1 is C(n,j) a^(n-j) b^j. The 4th term has j = 3: C(7,3) a^4 b^3 = 35a^4b^3.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §2.3 (find the k-th term)"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-083",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Newton's binomial",
+   "difficulty": 3,
+   "stem": "Find the middle term of the expansion of (2c - 5d)^6.",
+   "options": [
+    "20000c^3d^3",
+    "-20000c^3d^3",
+    "-60000c^3d^3",
+    "2000c^3d^3"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "For even n = 6 the middle (4th) term is C(6,3)(2c)^3(-5d)^3 = 20 * 8c^3 * (-125d^3) = -20000c^3d^3.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §2.3 (find the middle term)"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-084",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Newton's binomial",
+   "difficulty": 3,
+   "stem": "Find the constant term in the expansion of (x + 4/x)^4.",
+   "options": [
+    "32",
+    "48",
+    "96",
+    "64"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "The constant term needs equal powers of x and 1/x: it is the 3rd term, C(4,2) * x^2 * (4/x)^2 = 6 * 16 = 96.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §2.3 (constant term)"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-085",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Newton's binomial",
+   "difficulty": 3,
+   "stem": "The coefficient of x^2 in the expansion of (2x + p)^6 equals 960. Find p (p > 0).",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "The x^2 term uses four p's: C(6,4)(2x)^2 p^4 = 15 * 4 * p^4 = 60p^4. 60p^4 = 960 gives p^4 = 16, so p = 2.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §2.3 (given coefficient, find a)"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-086",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Newton's binomial",
+   "difficulty": 3,
+   "stem": "The sum of the coefficients in the expansion of (x + y)^n is 1024. What is the greatest coefficient in this expansion?",
+   "options": [
+    "210",
+    "252",
+    "120",
+    "1024"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "The sum of coefficients is 2^n = 1024, so n = 10. The greatest coefficient is the middle one, C(10,5) = 252.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §2.3, exercise 18"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-087",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Newton's binomial",
+   "difficulty": 2,
+   "stem": "Find the seventh term of the expansion of (x + 1)^9.",
+   "options": [
+    "36x^3",
+    "84x^3",
+    "126x^2",
+    "84x^2"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "The 7th term is C(9,6) x^3 * 1^6 = 84x^3.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §2.3 (find the k-th term)"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-088",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Newton's binomial",
+   "difficulty": 2,
+   "stem": "Find the coefficient of a^2b^3 in the expansion of (a + b)^5.",
+   "options": [
+    "5",
+    "10",
+    "20",
+    "15"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "The a^2b^3 term is C(5,2) a^2 b^3 (choose the 2 positions of a among 5). C(5,2) = 10.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §2.3_PROPERTIES"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-089",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Newton's binomial",
+   "difficulty": 1,
+   "stem": "Expand (a + b)^4.",
+   "options": [
+    "a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4",
+    "a^4 + 4a^3b + 4a^2b^2 + 4ab^3 + b^4",
+    "a^4 + 6a^3b + 6a^2b^2 + 6ab^3 + b^4",
+    "a^4 + 3a^3b + 3a^2b^2 + 3ab^3 + b^4"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Coefficients come from Pascal's row n = 4: 1, 4, 6, 4, 1. So (a+b)^4 = a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §2.3 (expand)"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-090",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Newton's binomial",
+   "difficulty": 2,
+   "stem": "Find C(8,0) + C(8,1) + C(8,2) + ... + C(8,8).",
+   "options": [
+    "64",
+    "128",
+    "256",
+    "512"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "The sum of all binomial coefficients for n = 8 is (1+1)^8 = 2^8 = 256 (put a = b = 1 in Newton's binomial).",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §2.3 properties"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-091",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "An arithmetic sequence has a1 = -3 and common difference d = 4. Find its 10th term.",
+   "options": [
+    "33",
+    "37",
+    "29",
+    "36"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "a_n = a1 + (n-1)d. a10 = -3 + 9*4 = 33.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §3.2"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-092",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "An arithmetic sequence has a1 = 5 and d = 3. Find the sum of its first 12 terms.",
+   "options": [
+    "258",
+    "246",
+    "270",
+    "252"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "a12 = 5 + 11*3 = 38. S12 = 12*(5+38)/2 = 6*43 = 258.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §3.2"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-093",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "A geometric sequence has b1 = 2 and common ratio q = 3. Find its 6th term.",
+   "options": [
+    "486",
+    "729",
+    "324",
+    "162"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "b_n = b1 * q^(n-1). b6 = 2 * 3^5 = 2 * 243 = 486.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §3.3"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-094",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Geometric sequence",
+   "difficulty": 2,
+   "stem": "A geometric sequence has b1 = 1 and q = 2. Find the sum of its first 10 terms.",
+   "options": [
+    "512",
+    "1023",
+    "2047",
+    "1024"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "S_n = b1*(q^n - 1)/(q - 1). S10 = (2^10 - 1)/1 = 1023.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §3.3"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-095",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Arithmetic sequence",
+   "difficulty": 3,
+   "stem": "In an arithmetic sequence a3 = 7 and a9 = 25. Find the common difference d.",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "18"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "a9 - a3 = 6d, so 25 - 7 = 18 = 6d and d = 3.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §3.2"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-096",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Geometric sequence",
+   "difficulty": 3,
+   "stem": "In a geometric sequence b2 = 6 and b5 = 48. Find the common ratio q.",
+   "options": [
+    "2",
+    "3",
+    "8",
+    "4"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "b5/b2 = q^3 = 48/6 = 8, so q = 2.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §3.3"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-097",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Arithmetic sequence",
+   "difficulty": 2,
+   "stem": "A theatre has 18 seats in the first row, and each next row has 3 more seats than the previous one. How many seats are in the 15th row?",
+   "options": [
+    "60",
+    "63",
+    "57",
+    "45"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Rows form an arithmetic sequence with a1 = 18, d = 3. a15 = 18 + 14*3 = 60.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §3.2 word problems"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-098",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Arithmetic sequence",
+   "difficulty": 3,
+   "stem": "Insert five numbers between 3 and 27 so that all seven numbers form an arithmetic sequence. What is the third of the inserted numbers?",
+   "options": [
+    "12",
+    "15",
+    "19",
+    "11"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "With 5 inserted numbers there are 6 gaps: d = (27-3)/6 = 4. The inserted numbers are 7, 11, 15, 19, 23; the third is 15.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §3.2 (insert means)"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-alg-099",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences / Binomial",
+   "topic": "Infinite geometric sequence",
+   "difficulty": 3,
+   "stem": "Find the sum of the infinite geometric sequence with b1 = 8 and q = 1/4.",
+   "options": [
+    "32/3",
+    "10",
+    "8/3",
+    "16"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "For |q| < 1 the sum is S = b1/(1-q) = 8/(1 - 1/4) = 8/(3/4) = 32/3.",
+   "source": {
+    "type": "custom",
+    "ref": "Algebra.pdf §3.4"
+   },
+   "keySource": "authored"
+  }
+ ]
+}

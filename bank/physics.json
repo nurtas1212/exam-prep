@@ -1,0 +1,1377 @@
+{
+ "meta": {
+  "title": "Физика · Экзамен-2026",
+  "subtitle": "Экзамен-2026 · Физика",
+  "storageKey": "kzprep.physics.v1",
+  "filePrefix": "kzprep-physics",
+  "examCount": 20,
+  "practiceCount": 20,
+  "minutes": 36,
+  "planTitle": "20 вопросов · 36 минут",
+  "planBadge": "BTS",
+  "planNote": "Материалы ещё не загружены. Пришли архив BTS — вопросы появятся здесь.",
+  "headline": "Physics.\n20 вопросов · 36 минут.",
+  "intro": "Готовимся к экзамену 15 декабря. Материалы ещё не загружены: пришли учебник или архив BTS с ключами.",
+  "eyebrow": "9 класс · BTS"
+ },
+ "questions": [
+  {
+   "id": "bts2-phys-001",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.2 Newton 1st",
+   "topic": "3.2 Newton 1st",
+   "difficulty": 2,
+   "stem": "Tendency of an object to resist any change in its state of motion",
+   "options": [
+    "mass",
+    "inertia",
+    "torque",
+    "gravity",
+    "tension"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q1",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-002",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.1 Force",
+   "topic": "3.1 Force",
+   "difficulty": 2,
+   "stem": "«If a body is at rest or moving at a constant speed in a straight line, it will remain at rest or keep moving in a straight line at constant speed unless it is acted upon by a force» Which law is this?",
+   "options": [
+    "Newton’s 1st law",
+    "Newton’s 2nd law",
+    "Newton’s 3rd law",
+    "Universal law of gravity",
+    "Archimedes’ principle"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q2",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-003",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.1 Force",
+   "topic": "3.1 Force",
+   "difficulty": 2,
+   "stem": "What should be the magnitude of friction force acting on an object which moves with constant velocity?",
+   "options": [
+    "0",
+    "15 N",
+    "30 N",
+    "60 N",
+    "120 N F = 30 N f = ?"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q3",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-004",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.3 Newton 2nd",
+   "topic": "3.3 Newton 2nd",
+   "difficulty": 2,
+   "stem": "At which time interval net force acting on object is equal to zero?",
+   "options": [
+    "16 s – 24 s",
+    "0 – 24 s",
+    "0 – 10 s",
+    "10 s – 24 s",
+    "10 s – 16 s"
+   ],
+   "answers": [
+    4
+   ],
+   "explanation": "Correct answer: E.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q4",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-005",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.3 Newton 2nd",
+   "topic": "3.3 Newton 2nd",
+   "difficulty": 2,
+   "stem": "Calculate the net force acting on object (cos 60° = 0.5, sin 60° = √3/2)",
+   "options": [
+    "0",
+    "2 N",
+    "2√3 N",
+    "4 N",
+    "8 N"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q5",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-006",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.1 Force",
+   "topic": "3.1 Force",
+   "difficulty": 2,
+   "stem": "Fill in the blank An object released from a height falls to the ground. This indicates that there is a force acting on the object directed towards the centre of the earth. This downward force is called the ___________",
+   "options": [
+    "tension force",
+    "normal force",
+    "friction force",
+    "gravitational force",
+    "elastic force"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q6",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-007",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.3 Newton 2nd",
+   "topic": "3.3 Newton 2nd",
+   "difficulty": 2,
+   "stem": "«The acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass» Which law is this?",
+   "options": [
+    "Newton’s 1st law",
+    "Newton’s 2nd law",
+    "Newton’s 3rd law",
+    "Universal law of gravity",
+    "Archimedes’ principle"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q8",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-008",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.5 Applications",
+   "topic": "3.5 Applications",
+   "difficulty": 2,
+   "stem": "If the distance between two ships, one weighing 8×105 tons and the other 3×105 tons is 2 km. Find the gravitational force between these ships. (Take G = 6.67×10–11 N·m2 /kg2 )",
+   "options": [
+    "≈ 2 N",
+    "≈ 4 N",
+    "≈ 8 N",
+    "≈ 16 N",
+    "≈ 32 N"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q11",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-009",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.8 Weightlessness",
+   "topic": "3.8 Weightlessness",
+   "difficulty": 2,
+   "stem": "Fill in the blank The sensation of ___________, or zero gravity, happens when the effects of gravity are not felt.",
+   "options": [
+    "weightlessness",
+    "equilibrium",
+    "inertia",
+    "potential",
+    "eclipse"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q12",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-010",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.7 Weight & acceleration",
+   "topic": "3.7 Weight & acceleration",
+   "difficulty": 2,
+   "stem": "A 75 kg man stands in an elevator. What is the weight of man if the elevator begins to rise with acceleration 2 m/s2 ? (g = 10 m/s2 )",
+   "options": [
+    "900 N",
+    "825 N",
+    "750 N",
+    "675 N",
+    "600 N"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q13",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-011",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.5 Applications",
+   "topic": "3.5 Applications",
+   "difficulty": 2,
+   "stem": "The mass of the Earth is 81 times greater than that of the Moon. At which point the gravitational force acting on an object between the Earth and the Moon is zero?",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answers": [
+    4
+   ],
+   "explanation": "Correct answer: E.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q15",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-012",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.1 Force",
+   "topic": "3.1 Force",
+   "difficulty": 2,
+   "stem": "Fill in the blank The force exerted by the Earth on an object is called the __________ of that object.",
+   "options": [
+    "energy",
+    "pressure",
+    "inertia",
+    "weight",
+    "speed"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q18",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-013",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.3 Newton 2nd",
+   "topic": "3.3 Newton 2nd",
+   "difficulty": 2,
+   "stem": "A 2-kg object accelerates from rest to 5 m/s in 0.5 s. What is the net force on the object?",
+   "options": [
+    "5 N",
+    "10 N",
+    "20 N",
+    "25 N",
+    "40 N"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q19",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-014",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.7 Weight & acceleration",
+   "topic": "3.7 Weight & acceleration",
+   "difficulty": 2,
+   "stem": "A 70 kg man stands on a scale in an elevator. When the elevator begins to rise, the scale reads 105 kg. What was the acceleration in terms of g?",
+   "options": [
+    "g/4",
+    "g/2",
+    "g",
+    "2g",
+    "4g"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2021 2093 Q20",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-015",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.1 Force",
+   "topic": "3.1 Force",
+   "difficulty": 2,
+   "stem": "What is the resultant force?",
+   "options": [
+    "5N to left",
+    "6N to right",
+    "11N to right",
+    "No resultant force"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q21",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-016",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.1 Force",
+   "topic": "3.1 Force",
+   "difficulty": 2,
+   "stem": "A parachutist of mass 70 kg falls with terminal velocity (constant speed). Which combination gives the weight, air resistance and resultant force acting on him? Weight Air resistance Resultant force",
+   "options": [
+    "70 N down 70 N up Zero",
+    "700 N down Zero 700 N down",
+    "700 N down 700 N up Zero",
+    "700 N down 700 N up 700 N down"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q22",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-017",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.2 Newton 1st",
+   "topic": "3.2 Newton 1st",
+   "difficulty": 2,
+   "stem": "The greater the inertia, the greater an object's",
+   "options": [
+    "speed",
+    "mass",
+    "velocity",
+    "acceleration"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q23",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-018",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.2 Newton 1st",
+   "topic": "3.2 Newton 1st",
+   "difficulty": 2,
+   "stem": "Because of inertia, an object tends to move ______",
+   "options": [
+    "toward a larger object",
+    "in a curved path",
+    "away from a larger object",
+    "in a straight path"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q24",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-019",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.5 Applications",
+   "topic": "3.5 Applications",
+   "difficulty": 2,
+   "stem": "Which body has more attraction Force in 2 cases below: I. the Earth and the Moon pulling each other II. the Earth and the Sun pulling each other a. the Sun; b. the Earth; c. the Moon; d. equal",
+   "options": [
+    "I-b; II-d",
+    "I-b; II-a",
+    "I-d; II-d",
+    "I-c; II-b"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q25",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-020",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.1 Force",
+   "topic": "3.1 Force",
+   "difficulty": 2,
+   "stem": "A wooden beam of 2 kg is pulled horizontally with constant speed using a spring. The coefficient of friction is 0.3. Find the extension of the spring? Spring constant k=100 N/m.",
+   "options": [
+    "4 cm",
+    "0.5 cm",
+    "6 cm",
+    "5 cm"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q27",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-021",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.5 Applications",
+   "topic": "3.5 Applications",
+   "difficulty": 2,
+   "stem": "Determine the acceleration of the free fall of the body at an altitude equal to the radius of the Earth.",
+   "options": [
+    "2g",
+    "g",
+    "g/2",
+    "g/4"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q29",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-022",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.5 Applications",
+   "topic": "3.5 Applications",
+   "difficulty": 2,
+   "stem": "A load weighing 100 kg is lifted up on a rope with an acceleration of 0.1 m/s2 . Find the tension in the rope. Take g=9.8 m/s2",
+   "options": [
+    "990 N",
+    "980 N",
+    "970 N",
+    "10 N Questions 31-32 Two boxes having masses of 3 kg and 6 kg, attached to each other by a rope, rest on a horizontal smooth surface. If the 3-kg box is pulled by a force of 18 N, as shown in the figure, find"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q30",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-023",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.4 Newton 3rd",
+   "topic": "3.4 Newton 3rd",
+   "difficulty": 2,
+   "stem": "Compare the rope tensions in these cases: I. two people pull the rope by the ends with forces F II. one end of the rope is free, and the other end is pulled by a person with a force of F III. one end of the rope is attached to the wall, and the other end is pulled by a person with a force of F",
+   "options": [
+    "I =III>II",
+    "I>III>II",
+    "I=II=III",
+    "III>II=I"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q37",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-024",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.1 Force (Hooke)",
+   "topic": "3.1 Force (Hooke)",
+   "difficulty": 2,
+   "stem": "A spring with a length of L1 = 6 cm, under the action of a force F1 = 50 N, extended by ΔL = 4 mm. Determine the length L2 of the same spring under the action of a force F2 = 200 N",
+   "options": [
+    "22 cm",
+    "1.6 cm",
+    "7.6 cm",
+    "16 cm Questions 39-40 The body of mass m=2 kg is pulled up an inclined plane at an angle 370 with force F= 20N. (sin 370 =0.6 ; cos370 = 0.8)"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2022 2093 Q38",
+    "key": "xlsx"
+   }
+  },
+  {
+   "id": "bts2-phys-025",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.2 Newton 1st",
+   "topic": "3.2 Newton 1st",
+   "difficulty": 2,
+   "stem": "An object is moving at a constant speed on a straight road. According to Newton's First Law, what will happen if no external forces act on the object?",
+   "options": [
+    "The object will gradually come to a stop.",
+    "The object will continue moving at a constant speed.",
+    "The object will speed up.",
+    "None of them."
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q22",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-phys-026",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.1 Force",
+   "topic": "3.1 Force",
+   "difficulty": 2,
+   "stem": "Find the acceleration of the 5 kg box if the force acting on the box is 10 N.",
+   "options": [
+    "50 N/kg",
+    "10 N/kg",
+    "5 N/kg",
+    "2 N/kg"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q24",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-phys-027",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.5 Applications",
+   "topic": "3.5 Applications",
+   "difficulty": 2,
+   "stem": "Two ships are 6 kilometers apart. One ship weighs 8×105 tons, and the other weighs 3×106 tons. What is the gravitational force between them? ( G=6,6×10−11 Nm2 /kg2 ).",
+   "options": [
+    "1,1 N",
+    "2,2 N",
+    "3,3 N",
+    "4,4 N"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q28",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-phys-028",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.7 Weight & acceleration",
+   "topic": "3.7 Weight & acceleration",
+   "difficulty": 2,
+   "stem": "An 80 kg man stands in an elevator. What is the man's weight if the elevator starts moving upward with an acceleration of 2 m/s²?(g=10 m/s2 )",
+   "options": [
+    "800 N",
+    "840 N",
+    "900 N",
+    "960 N"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q29",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-phys-029",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.1 Force",
+   "topic": "3.1 Force",
+   "difficulty": 2,
+   "stem": "Who provided a basis for the study of dynamics?",
+   "options": [
+    "Newton",
+    "Einstein",
+    "Copernicus",
+    "Keppler"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Correct answer: A.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q30",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-phys-030",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.5 Applications",
+   "topic": "3.5 Applications",
+   "difficulty": 2,
+   "stem": "A rocket needs to leave the Earth and go into space. To do this, it must reach a certain speed called \"escape velocity.\" For Earth, the escape velocity is about 11 kilometers per second (km/s). A rocket travels at 5 km/s. Will it escape the Earth?",
+   "options": [
+    "Yes, because 5 km/s is the escape velocity.",
+    "No, because 5 km/s is less than the escape velocity.",
+    "Yes, because it is fast enough.",
+    "None of them For questions 32-33 use this example. A frictionless system consisting of masses m1=2 kg and m2=3 kg is shown in the figure. (sin 370 =0.6, cos 370 =0.8, g=10 m/s2 )"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Correct answer: B.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q31",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-phys-031",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.3 Newton 2nd",
+   "topic": "3.3 Newton 2nd",
+   "difficulty": 2,
+   "stem": "A 2-kg object accelerates from rest to 10 m/s in 5 s.What is the net force acting on the object?",
+   "options": [
+    "50 N",
+    "20 N",
+    "4 N",
+    "2 N"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Correct answer: C.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q39",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-phys-032",
+   "book": "bts2",
+   "grade": 9,
+   "chapter": "3.7 Weight & acceleration",
+   "topic": "3.7 Weight & acceleration",
+   "difficulty": 2,
+   "stem": "What is the weight on earth of a 50 kg person? (g=10 N/kg)",
+   "options": [
+    "5 N",
+    "10 N",
+    "50 N",
+    "500 N"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Correct answer: D.",
+   "source": {
+    "type": "bts",
+    "ref": "BTS-2 2024 2093kz Q40",
+    "key": "derived"
+   }
+  },
+  {
+   "id": "bts2-phys-033",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "1.8 Angular speed",
+   "difficulty": 1,
+   "stem": "A wheel makes 2 full revolutions every second. What is its angular speed?",
+   "options": [
+    "4π rad/s",
+    "2π rad/s",
+    "π rad/s",
+    "8π rad/s"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "One revolution takes 1/2 s, so the frequency is n = 2 Hz. ω = 2πn = 2π*2 = 4π rad/s.",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §1.8 Angular speed"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-034",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "1.8 Angular speed",
+   "difficulty": 2,
+   "stem": "A point rotates with period T = 4 s. What is its angular speed?",
+   "options": [
+    "π/2 rad/s",
+    "2π rad/s",
+    "4π rad/s",
+    "8π rad/s"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "ω = 2π/T = 2π/4 = π/2 rad/s.",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §1.8 Angular speed"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-035",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "1.8 Angular speed",
+   "difficulty": 2,
+   "stem": "A disk rotates with angular speed ω = 10π rad/s. How many revolutions does it make per second?",
+   "options": [
+    "10",
+    "5",
+    "2.5",
+    "20"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "n = ω/(2π) = 10π/(2π) = 5 revolutions per second.",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §1.8 Angular speed"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-036",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "1.8 Angular speed",
+   "difficulty": 2,
+   "stem": "A point on the rim of a wheel of radius 0.2 m rotates with ω = 5π rad/s. What is the linear speed of the point?",
+   "options": [
+    "5π m/s",
+    "π m/s",
+    "0.2π m/s",
+    "25π m/s"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "v = ωR = 5π * 0.2 = π ≈ 3.14 m/s.",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §1.8 (v = ωR)"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-037",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "1.8 Angular speed",
+   "difficulty": 3,
+   "stem": "What is the angular speed of a clock's minute hand?",
+   "options": [
+    "π/1800 rad/s",
+    "π/60 rad/s",
+    "2π rad/s",
+    "60π rad/s"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "The minute hand makes one revolution in 60 min = 3600 s. ω = 2π/3600 = π/1800 rad/s (about 0.00175 rad/s).",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §1.8"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-038",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "1.8 Angular speed",
+   "difficulty": 2,
+   "stem": "Two wheels rotate with the same angular speed. The radius of the first is 0.1 m, the second 0.3 m. How do the linear speeds of points on their rims compare?",
+   "options": [
+    "equal",
+    "the second is 3 times larger",
+    "the first is 3 times larger",
+    "the second is 9 times larger"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "v = ωR with the same ω: speed is proportional to radius. R2/R1 = 0.3/0.1 = 3, so the second point moves 3 times faster.",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §1.8 (v = ωR)"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-039",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "1.9 Centripetal acceleration",
+   "difficulty": 1,
+   "stem": "A car moves in a circle of radius 5 m with speed 10 m/s. Find its centripetal acceleration.",
+   "options": [
+    "2 m/s²",
+    "20 m/s²",
+    "50 m/s²",
+    "0.5 m/s²"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "a = v²/R = 10²/5 = 100/5 = 20 m/s².",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §1.9 Centripetal acceleration"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-040",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "1.9 Centripetal acceleration",
+   "difficulty": 2,
+   "stem": "A car turns on a road with radius of curvature 50 m, moving at 36 km/h. Find the centripetal acceleration.",
+   "options": [
+    "1.44 m/s²",
+    "2 m/s²",
+    "7.2 m/s²",
+    "12.96 m/s²"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "36 km/h = 10 m/s. a = v²/R = 100/50 = 2 m/s².",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §1.9"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-041",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "1.9 Centripetal acceleration",
+   "difficulty": 3,
+   "stem": "A point moves in a circle of radius 1 m with angular speed ω = 2π rad/s. Find its centripetal acceleration.",
+   "options": [
+    "2π m/s²",
+    "4π² m/s² (≈39.5 m/s²)",
+    "π m/s²",
+    "39.5π m/s²"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "a = ω²R = (2π)²*1 = 4π² ≈ 39.5 m/s².",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §1.9 (a = ω²R)"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-042",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "1.9 Centripetal acceleration",
+   "difficulty": 1,
+   "stem": "Centripetal acceleration is always directed:",
+   "options": [
+    "along the velocity, forward",
+    "perpendicular to the velocity, away from the centre",
+    "perpendicular to the velocity, towards the centre of rotation",
+    "tangentially, along the circle"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Centripetal acceleration is perpendicular to the velocity and directed toward the centre of the circle — that is why it changes only the direction of motion.",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §1.9"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-043",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "1.9 Centripetal acceleration",
+   "difficulty": 2,
+   "stem": "A body moves in a circle of fixed radius. If its speed doubles, its centripetal acceleration:",
+   "options": [
+    "stays the same",
+    "doubles",
+    "quadruples",
+    "halves"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "a = v²/R: acceleration depends on speed squared. Doubling v multiplies a by 2² = 4.",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §1.9"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-044",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "1.9 Centripetal acceleration",
+   "difficulty": 2,
+   "stem": "A body moves in a circle with fixed speed. If the radius halves, its centripetal acceleration:",
+   "options": [
+    "halves",
+    "stays the same",
+    "doubles",
+    "quadruples"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "a = v²/R: with v fixed, halving R doubles a.",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §1.9"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-045",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "2.1 Stellar magnitude",
+   "difficulty": 1,
+   "stem": "Two stars have visible (apparent) stellar magnitudes 2 and -1. Which star appears brighter?",
+   "options": [
+    "the star with magnitude 2",
+    "the star with magnitude -1",
+    "they are equally bright",
+    "cannot be determined from magnitudes"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "The smaller the magnitude number, the brighter the object looks. Magnitude -1 is brighter than magnitude 2.",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §2.1 Stellar magnitude"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-046",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "2.1 Stellar magnitude",
+   "difficulty": 2,
+   "stem": "Star A shines 100 times brighter than star B. What is the difference of their visible stellar magnitudes?",
+   "options": [
+    "1",
+    "2.5",
+    "5",
+    "10"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "A difference of 5 magnitudes corresponds to a brightness ratio of about 100 (2.512^5 ≈ 100).",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §2.1 (2.51 per magnitude)"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-047",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "2.1 Stellar magnitude",
+   "difficulty": 1,
+   "stem": "If two stars differ by 1 in visible magnitude, how many times brighter is the one with the smaller magnitude?",
+   "options": [
+    "10 times",
+    "about 2.51 times",
+    "5 times",
+    "2 times"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "By definition of the magnitude scale, a difference of 1 magnitude = a brightness ratio of 2.51 (5 magnitudes = 100 times).",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §2.1"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-048",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "2.1 Stellar magnitude",
+   "difficulty": 1,
+   "stem": "Absolute stellar magnitude is the visible magnitude a star would have if it were located at a distance of:",
+   "options": [
+    "1 parsec",
+    "10 parsecs",
+    "1 light-year",
+    "100 parsecs"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Absolute magnitude is the apparent magnitude at the standard distance of 10 parsecs; it shows the star's true brightness.",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §2.1"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-049",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "2.1 Stellar magnitude",
+   "difficulty": 2,
+   "stem": "Sirius has apparent magnitude -1.46 and Canopus -0.74. Which star looks brighter in the sky?",
+   "options": [
+    "Canopus",
+    "Sirius",
+    "they look equally bright",
+    "the brighter one cannot be told from magnitudes alone"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "-1.46 < -0.74. The smaller magnitude means brighter, so Sirius looks brighter.",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §2.1 (apparent magnitudes)"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-050",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "2.1 Stellar magnitude",
+   "difficulty": 3,
+   "stem": "A star was moved to twice its distance from Earth (everything else unchanged). Its apparent brightness fell 4 times. How did its visible magnitude change?",
+   "options": [
+    "increased by 1.5",
+    "decreased by 1.5",
+    "increased by 3",
+    "decreased by 3"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Δm = 2.5*log10(4) ≈ 1.5. Dimmer means a larger magnitude number, so the magnitude increased by about 1.5.",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §2.1"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-051",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "2.2 Motion of celestial objects. UTC",
+   "difficulty": 2,
+   "stem": "The time in London is 12:00 (UTC+0). What is the time in a city in the UTC+5 zone?",
+   "options": [
+    "07:00",
+    "12:00",
+    "17:00",
+    "19:00"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "UTC+5 is 5 hours ahead of UTC: 12:00 + 5 h = 17:00.",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §2.3 UTC and time zones"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-052",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "2.2 Motion of celestial objects. UTC",
+   "difficulty": 2,
+   "stem": "In Tokyo (UTC+9) it is 21:00 local time. What is the UTC time?",
+   "options": [
+    "06:00",
+    "12:00",
+    "21:00",
+    "03:00 next day"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "UTC is 9 hours behind Tokyo: 21:00 - 9 h = 12:00 UTC.",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §2.3 UTC and time zones"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-053",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "2.2 Motion of celestial objects. UTC",
+   "difficulty": 3,
+   "stem": "A plane departs London (UTC+0) at 10:00 UTC. The flight takes 7 hours. What is the local time on arrival in a UTC+5 city?",
+   "options": [
+    "17:00",
+    "22:00",
+    "15:00",
+    "20:00"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Arrival in UTC: 10:00 + 7 h = 17:00 UTC. Local time UTC+5: 17:00 + 5 h = 22:00.",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §2.3 UTC and time zones"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-054",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "2.2 Motion of celestial objects. UTC",
+   "difficulty": 1,
+   "stem": "Which planet has the shortest orbital period around the Sun?",
+   "options": [
+    "Venus",
+    "Earth",
+    "Mercury",
+    "Mars"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Mercury is closest to the Sun and completes one revolution in about 88 days — the shortest period of all planets.",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §2.3 Motion of celestial objects"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-055",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "2.2 Motion of celestial objects. UTC",
+   "difficulty": 1,
+   "stem": "How long does Earth take to make one full rotation on its axis (sidereal day)?",
+   "options": [
+    "about 24 hours",
+    "12 hours",
+    "about 30 days",
+    "7 days"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Earth rotates once in about 24 hours (23 h 56 min sidereal day), which causes day and night.",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §2.3 Motion of celestial objects"
+   },
+   "keySource": "authored"
+  },
+  {
+   "id": "bts2-phys-056",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Circular motion / Astronomy",
+   "topic": "2.2 Motion of celestial objects. UTC",
+   "difficulty": 1,
+   "stem": "In the heliocentric system the centre of the planetary system is:",
+   "options": [
+    "Earth",
+    "the Sun",
+    "the Moon",
+    "Mars"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "The heliocentric model (Copernicus) puts the Sun at the centre, with planets moving around it.",
+   "source": {
+    "type": "custom",
+    "ref": "Physics.pdf §2.3"
+   },
+   "keySource": "authored"
+  }
+ ]
+}

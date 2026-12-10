@@ -1,0 +1,9 @@
+{
+  "id": "chemistry",
+  "accent": "#7c4dcc",
+  "accent2": "#0e8fa8",
+  "gold": "#c08a2d",
+  "tagline": "Реакции, элементы, строение",
+  "icon": "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 6h12M20 6v14L10 38a4 4 0 0 0 3.6 6h20.8A4 4 0 0 0 38 38L28 20V6\"/><path d=\"M16 30h16\"/></svg>",
+  "patternSvg": "<svg xmlns='http://www.w3.org/2000/svg' width='440' height='440' viewBox='0 0 440 440'><g fill='none' stroke='#7c4dcc' stroke-width='1.4' opacity='.15'><circle cx='110' cy='110' r='16'/><circle cx='170' cy='80' r='10'/><circle cx='170' cy='145' r='10'/><circle cx='60' cy='150' r='10'/><path d='M110 110l60-30M110 110l60 35M110 110l-50 40'/><path d='M300 120l40 23v46l-40 23-40-23v-46z'/><circle cx='300' cy='120' r='7'/><circle cx='340' cy='143' r='7'/><circle cx='340' cy='189' r='7'/><circle cx='300' cy='212' r='7'/><circle cx='260' cy='189' r='7'/><circle cx='260' cy='143' r='7'/><text x='60' y='300' font-family='Georgia,serif' font-size='30' fill='#7c4dcc' stroke='none'>H₂O + CO₂</text><text x='200' y='380' font-family='Georgia,serif' font-size='30' fill='#7c4dcc' stroke='none'>C₆H₁₂O₆</text><path d='M80 400c0-14 10-14 10 0s10 14 10 0 10-14 10 0'/></g></svg>"
+}

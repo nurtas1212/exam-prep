@@ -1,0 +1,9 @@
+{
+  "id": "history",
+  "accent": "#12695b",
+  "accent2": "#a87922",
+  "gold": "#a87922",
+  "tagline": "§4–§11: 1945–1985",
+  "icon": "<svg viewBox=\"0 0 48 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 38h36M10 38V20l14-10 14 10v18\"/><path d=\"M18 38V26h12v12\"/><path d=\"M24 10V4\"/></svg>",
+  "patternSvg": "<svg xmlns='http://www.w3.org/2000/svg' width='460' height='460' viewBox='0 0 460 460'><g fill='none' stroke='#12695b' stroke-width='1.5' opacity='.16'><path d='M0 360c60-40 120 20 180-10s120-50 180-10 80 20 100 10'/><path d='M60 380c20-40 40-40 60 0'/><path d='M320 380c20-40 40-40 60 0'/><circle cx='360' cy='110' r='34'/><path d='M326 110h68M360 76v68'/><path d='M80 90h90m-45-30v60'/><path d='M60 200h80M100 170v60'/><text x='250' y='240' font-family='Georgia,serif' font-size='30' fill='#12695b' stroke='none'>1945–1985</text></g></svg>"
+}
