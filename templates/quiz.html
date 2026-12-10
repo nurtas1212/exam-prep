@@ -307,6 +307,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
 .quiz-level{display:inline-flex;align-items:center;gap:7px;background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:6px 11px;font-size:12px;color:var(--ink)}
 .quiz-level .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(255,255,255,.12)}
 .option:active:not(:disabled){transform:translateY(1px) scale(.98)}
+.q-stem sub,.option sub,.feedback sub{font-size:.62em;line-height:0}
 .option.correct,.option.wrong,.option.missed{animation:optReveal .34s ease}
 .btn:focus-visible,.option:focus-visible,.palette button:focus-visible,.subject-link:focus-visible,.chip:focus-visible{outline:3px solid var(--accent); outline-offset:2px}
 .result-unlocks{margin-top:14px; border-top:1px solid var(--line); padding-top:14px}
@@ -1486,6 +1487,9 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     }
   }
 
+  function fmtMath(s) {
+    return String(s).replace(/\b(S|a|b|c|d|x|y|z|A|B|C|D|X|Y|Z)(\d{1,2})\b/g, '$1<sub>$2</sub>');
+  }
   function renderQuiz() {
     if (!session) return;
     const i = session.index;
@@ -1519,7 +1523,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     }
     $('#qChapter').textContent = chapterKey(q);
     $('#qSource').textContent = sourceShort(q);
-    $('#qStem').textContent = q.stem;
+    $('#qStem').innerHTML = fmtMath(esc(q.stem));
 
     $('#qOptions').innerHTML = q.options.map((opt, oi) => {
       const isSel = selected.includes(oi);
@@ -1533,7 +1537,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
       else if (checked && isKey) cls += ' missed';
       return `<button type="button" class="${cls}" data-option="${oi}" ${checked || elim ? 'disabled' : ''}>` +
         `<span class="opt-letter">${LETTERS[oi]}</span>` +
-        `<span class="opt-text">${esc(opt)}</span>` +
+        `<span class="opt-text">${fmtMath(esc(opt))}</span>` +
         `<span class="opt-mark" aria-hidden="true">✓</span></button>`;
     }).join('');
 
@@ -1544,7 +1548,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
       fb.innerHTML = '';
     } else {
       const ok = session.correct[i];
-      const expl = esc(q.explanation || '');
+      const expl = fmtMath(esc(q.explanation || ''));
       const quote = q.source && q.source.quote
         ? `<p class="quote">«${esc(q.source.quote)}»</p>` : '';
       const page = q.source && q.source.page
@@ -1558,7 +1562,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
       fb.innerHTML =
         `<strong>${session.skipped && session.skipped[i] ? 'Пропущено' : (ok ? L.correct : L.wrong)}</strong>` +
         (expl ? `<p>${expl}</p>` : '') +
-        `<p class="answer-key">${L.answer}: ${correctLetters(q)} — ${esc(correctText(q))}</p>` +
+        `<p class="answer-key">${L.answer}: ${correctLetters(q)} — ${fmtMath(esc(correctText(q)))}</p>` +
         quote + page + srs;
       fb.hidden = false;
     }
@@ -1873,7 +1877,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
         `<small>${esc(chapterKey(q))} · ${esc(sourceShort(q))}</small></span></summary>` +
         `<div class="review-body">` +
         `<div class="line"><b>${L.your}:</b> ${esc(picked)}</div>` +
-        `<div class="line"><b>${L.answer}:</b> ${correctLetters(q)} — ${esc(correctText(q))}</div>` +
+        `<div class="line"><b>${L.answer}:</b> ${correctLetters(q)} — ${fmtMath(esc(correctText(q)))}</div>` +
         expl + quote + page + `</div></details>`;
     }).join('');
   }
