@@ -62,9 +62,9 @@ def leaderboard_config() -> dict:
     raw = {}
     if LEADERBOARD_CONFIG.exists():
         raw = load_json(LEADERBOARD_CONFIG)
-    url = os.environ.get("SUPABASE_URL", raw.get("supabaseUrl", "")).strip().rstrip("/")
-    anon_key = os.environ.get("SUPABASE_ANON_KEY", raw.get("anonKey", "")).strip()
-    table = os.environ.get("SUPABASE_TABLE", raw.get("table", "")).strip() or "leaderboard_entries"
+    url = (os.environ.get("SUPABASE_URL") or raw.get("supabaseUrl", "")).strip().rstrip("/")
+    anon_key = (os.environ.get("SUPABASE_ANON_KEY") or raw.get("anonKey", "")).strip()
+    table = (os.environ.get("SUPABASE_TABLE") or raw.get("table", "")).strip() or "leaderboard_entries"
     return {
         "supabaseUrl": url,
         "anonKey": anon_key,
