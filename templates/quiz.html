@@ -844,6 +844,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     } catch (err) {
       /* приватный режим — прогресс живёт до перезагрузки */
     }
+    scheduleLeaderboardSync();
   }
 
   /* ---------- Supabase leaderboard sync (тихо; работает только если ник задан на главной) ---------- */
@@ -2084,7 +2085,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
       if (reduce) { location.href = href; return; }
       const targetId = href.split('/').pop().replace(/\.html$/, '');
       const names = {}; const accents = {};
-      (META.subjectStores || []).forEach(s => { names[s.id] = s.name; });
+      (META.subjectStores || []).forEach(s => { names[s.id] = s.nameEn || s.name; });
       (META.allThemes || []).forEach(t => { accents[t.id] = t.accent; });
       const oldName = names[META.theme] || META.theme || '';
       const newName = names[targetId] || targetId;

@@ -182,7 +182,32 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
   <div class="days" id="days"></div>
 
 
-  <main class="grid" id="grid"></main>
+    <section class="leaderboard" id="leaderboard" aria-labelledby="leaderboardTitle">
+    <div class="lb-head">
+      <div>
+        <p class="eyebrow">Общий зачёт · шесть предметов</p>
+        <h2 id="leaderboardTitle">Таблица лидеров</h2>
+        <p class="lb-sub">Видны все участники, которые сохранили ник. Сначала XP, затем лучшая серия. Ник один раз сохраняется в этом браузере и дальше прогресс подтягивается сам.</p>
+      </div>
+      <form class="lb-form" id="leaderboardForm">
+        <label class="lb-label" for="lbName">Ваш ник</label>
+        <div class="lb-controls">
+          <input id="lbName" maxlength="24" autocomplete="nickname" placeholder="Например, Aigerim">
+          <button type="submit">Сохранить</button>
+        </div>
+      </form>
+    </div>
+    <p class="lb-status" id="lbStatus" role="status">Загружаю таблицу…</p>
+    <button type="button" class="lb-refresh" id="lbRefresh">↻ Обновить таблицу</button>
+    <div class="lb-table-wrap">
+      <table class="lb-table">
+        <thead><tr><th>#</th><th>Игрок</th><th>XP</th><th>Уровень</th><th>Лучшая серия</th><th>Точность</th></tr></thead>
+        <tbody id="lbBody"><tr><td class="lb-empty" colspan="6">Пока пусто: реши первый вопрос и сохрани ник.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+<main class="grid" id="grid"></main>
 
   <footer class="foot">
     <span>Экзамен-2026 · личный тренажёр</span>
@@ -728,9 +753,9 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
       const targetId = href.split('/').pop().replace(/\.html$/, '');
       const accent = (getComputedStyle(link).getPropertyValue('--card-accent') || '').trim();
       const h3 = link.querySelector('h3');
-      const newName = h3 ? h3.textContent.trim() : targetId;
+      const newName = ((SUBJECTS || []).find(s => s.id === targetId) || {}).nameEn || (h3 ? h3.textContent.trim() : targetId);
       try { sessionStorage.setItem('kzprep.wipe', '1'); } catch (err) { /* приватный режим */ }
-      glitchRun({ oldName: 'Экзамен-2026', newName: newName, oldAccent: '#171a21', newAccent: accent || '#12695b' });
+      glitchRun({ oldName: 'EXAM-2026', newName: newName, oldAccent: '#171a21', newAccent: accent || '#12695b' });
       navTimer = setTimeout(() => { location.href = href; }, 480);
     }, true);
     if (!wipe) return;
@@ -754,6 +779,7 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
   renderCards();
   renderHeader();
   bindWipe();
+  initLeaderboard();
 })();
 </script>
 </body>

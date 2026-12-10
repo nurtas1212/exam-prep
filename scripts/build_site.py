@@ -119,7 +119,7 @@ def build_subject(subject: dict, subjects: list[dict], theme: dict) -> Path:
         meta["migrateFrom"] = ["kzhist.progress.9-4-11.v1"]
     meta["leaderboard"] = leaderboard_config()
     meta["subjectStores"] = [
-        {"id": s["id"], "name": s["name"], "storageKey": s["storageKey"]}
+        {"id": s["id"], "name": s["name"], "nameEn": s["nameEn"], "storageKey": s["storageKey"]}
         for s in subjects
     ]
     meta["allThemes"] = []
