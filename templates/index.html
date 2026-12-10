@@ -110,6 +110,9 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
 .lb-controls button{border:0; border-radius:999px; background:var(--accent); color:#fff; padding:10px 16px; font:inherit; font-size:13px; font-weight:800; cursor:pointer; transition:transform .15s ease, filter .15s ease}
 .lb-controls button:hover{filter:brightness(1.12)}
 .lb-controls button:active{transform:scale(.97)}
+.lb-refresh{margin-top:10px;border:1px solid var(--line);border-radius:999px;background:var(--surface2);color:var(--ink);padding:8px 14px;font:inherit;font-size:12px;font-weight:800;cursor:pointer;transition:transform .15s ease,border-color .15s ease}
+.lb-refresh:hover{border-color:var(--accent)}
+.lb-refresh:active{transform:scale(.97)}
 .lb-status{color:var(--muted); font-size:12px; margin:14px 0 0; min-height:18px}
 .lb-status.error{color:var(--bad)}
 .lb-table-wrap{margin-top:12px; overflow-x:auto; border:1px solid var(--line); border-radius:18px; background:rgba(255,255,255,.02)}
@@ -178,7 +181,7 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
       <div>
         <p class="eyebrow">Общий зачёт · шесть предметов</p>
         <h2 id="leaderboardTitle">Таблица лидеров</h2>
-        <p class="lb-sub">Сначала XP, затем лучшая серия. Ник один раз сохраняется в этом браузере и дальше прогресс подтягивается сам.</p>
+        <p class="lb-sub">Видны все участники, которые сохранили ник. Сначала XP, затем лучшая серия. Ник один раз сохраняется в этом браузере и дальше прогресс подтягивается сам.</p>
       </div>
       <form class="lb-form" id="leaderboardForm">
         <label class="lb-label" for="lbName">Ваш ник</label>
@@ -189,6 +192,7 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
       </form>
     </div>
     <p class="lb-status" id="lbStatus" role="status">Загружаю таблицу…</p>
+    <button type="button" class="lb-refresh" id="lbRefresh">↻ Обновить таблицу</button>
     <div class="lb-table-wrap">
       <table class="lb-table">
         <thead><tr><th>#</th><th>Игрок</th><th>XP</th><th>Уровень</th><th>Лучшая серия</th><th>Точность</th></tr></thead>
@@ -403,8 +407,8 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
       return;
     }
     const ownIndex = list.findIndex(r => r.player_id === currentId);
-    let html = list.slice(0, 20).map((r, i) => lbRenderRow(r, i + 1, currentId)).join('');
-    if (ownIndex >= 20) html += `<tr class="lb-gap"><td colspan="6">···</td></tr>` + lbRenderRow(list[ownIndex], ownIndex + 1, currentId);
+    let html = list.slice(0, 100).map((r, i) => lbRenderRow(r, i + 1, currentId)).join('');
+    if (ownIndex >= 100) html += `<tr class="lb-gap"><td colspan="6">···</td></tr>` + lbRenderRow(list[ownIndex], ownIndex + 1, currentId);
     body.innerHTML = html;
   }
   async function initLeaderboard() {
@@ -423,6 +427,28 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
       best_streak: agg.bestStreak,
       accuracy: agg.accuracy
     });
+    const refreshLeaderboard = async () => {
+      if (!cfg.enabled) {
+        renderLeaderboard([localRow()], profile.id);
+        return;
+      }
+      try {
+        const rows = await lbFetch();
+        renderLeaderboard(rows.length ? rows : [localRow()], profile.id);
+        lbStatus(rows.length
+          ? `В общей таблице участников: ${rows.length}. Обновлено только что.`
+          : (profile.name
+            ? 'Таблица пока пуста: реши первый вопрос — строка появится у всех.'
+            : 'Пока никого нет. Сохрани ник и реши первый вопрос — строка появится в общей таблице.'));
+      } catch (err) {
+        renderLeaderboard([localRow()], profile.id);
+        lbStatus('Не удалось загрузить общую таблицу. Показана ваша строка из этого браузера.', true);
+      }
+    };
+    const refreshBtn = $('#lbRefresh');
+    if (refreshBtn) refreshBtn.addEventListener('click', () => refreshLeaderboard());
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshLeaderboard(); });
+    window.setInterval(() => refreshLeaderboard(), 60000);
     form.addEventListener('submit', async event => {
       event.preventDefault();
       const name = input.value.trim().replace(/\s+/g, ' ').slice(0, 24);
@@ -456,15 +482,10 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
         : 'Онлайн-лидерборд пока не настроен: сохрани ник, таблицу подключит владелец сайта.');
       return;
     }
-    try {
-      if (profile.name) await lbSync(agg, profile);
-      const rows = await lbFetch();
-      renderLeaderboard(rows.length ? rows : [localRow()], profile.id);
-      lbStatus(rows.length ? 'Таблица обновлена только что.' : 'Таблица пуста: сохрани ник и реши первый вопрос.');
-    } catch (err) {
-      renderLeaderboard([localRow()], profile.id);
-      lbStatus('Не удалось загрузить таблицу. Показана ваша строка из этого браузера.', true);
+    if (profile.name) {
+      try { await lbSync(agg, profile); } catch (err) { /* refresh below will show the local row */ }
     }
+    await refreshLeaderboard();
   }
 
   function renderHeader() {
