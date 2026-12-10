@@ -181,31 +181,6 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
 
   <div class="days" id="days"></div>
 
-  <section class="leaderboard" id="leaderboard" aria-labelledby="leaderboardTitle">
-    <div class="lb-head">
-      <div>
-        <p class="eyebrow">Общий зачёт · шесть предметов</p>
-        <h2 id="leaderboardTitle">Таблица лидеров</h2>
-        <p class="lb-sub">Видны все участники, которые сохранили ник. Сначала XP, затем лучшая серия. Ник один раз сохраняется в этом браузере и дальше прогресс подтягивается сам.</p>
-      </div>
-      <form class="lb-form" id="leaderboardForm">
-        <label class="lb-label" for="lbName">Ваш ник</label>
-        <div class="lb-controls">
-          <input id="lbName" maxlength="24" autocomplete="nickname" placeholder="Например, Aigerim">
-          <button type="submit">Сохранить</button>
-        </div>
-      </form>
-    </div>
-    <p class="lb-status" id="lbStatus" role="status">Загружаю таблицу…</p>
-    <button type="button" class="lb-refresh" id="lbRefresh">↻ Обновить таблицу</button>
-    <div class="lb-subjects" id="lbSubjects" role="tablist" aria-label="Предмет"></div>
-    <div class="lb-table-wrap">
-      <table class="lb-table">
-        <thead><tr><th>#</th><th>Игрок</th><th>XP</th><th>Уровень</th><th>Лучшая серия</th><th>Точность</th></tr></thead>
-        <tbody id="lbBody"><tr><td class="lb-empty" colspan="6">Пока пусто: реши первый вопрос и сохрани ник.</td></tr></tbody>
-      </table>
-    </div>
-  </section>
 
   <main class="grid" id="grid"></main>
 
@@ -653,8 +628,95 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
     });
   }
 
+
+  /* ---------- Глитч-переход между предметами (canvas, свой код) ---------- */
+  let glitchState = null;
+  function hexRgb(hex) {
+    const m = String(hex || '').trim().replace('#', '');
+    if (m.length < 6) return [18, 105, 91];
+    return [parseInt(m.slice(0, 2), 16), parseInt(m.slice(2, 4), 16), parseInt(m.slice(4, 6), 16)];
+  }
+  function glitchRun(opts) {
+    // opts: {oldName, newName, oldAccent, newAccent, onDone}
+    const W = window.innerWidth, H = window.innerHeight;
+    const cv = document.createElement('canvas');
+    cv.width = W; cv.height = H;
+    cv.style.cssText = 'position:fixed;inset:0;z-index:9999;pointer-events:none;';
+    document.body.appendChild(cv);
+    const ctx = cv.getContext('2d');
+    const tmp = document.createElement('canvas');
+    const tctx = tmp.getContext('2d');
+    const cOld = hexRgb(opts.oldAccent), cNew = hexRgb(opts.newAccent);
+    const lerp = (a, b, t) => a.map((v, i) => Math.round(v + (b[i] - v) * t));
+    const fontPx = Math.max(34, Math.min(84, W * 0.085));
+    function textCanvas(text) {
+      const c = document.createElement('canvas');
+      c.width = W; c.height = H;
+      const g = c.getContext('2d');
+      g.fillStyle = '#fff';
+      g.font = '800 ' + fontPx + 'px system-ui, sans-serif';
+      g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.fillText(text, W / 2, H / 2);
+      return c;
+    }
+    const oldCv = textCanvas(opts.oldName || '');
+    const newCv = textCanvas(opts.newName || '');
+    const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const DUR = reduced ? 1 : 620;
+    const t0 = performance.now();
+    let raf = null, cancelled = false;
+    function frame(now) {
+      if (cancelled) return;
+      const t = Math.min(1, (now - t0) / DUR);
+      const peak = Math.sin(Math.PI * t);           // 0 -> 1 -> 0
+      const col = lerp(cOld, cNew, t);
+      ctx.globalCompositeOperation = 'source-over';
+      ctx.fillStyle = 'rgb(' + col[0] + ',' + col[1] + ',' + col[2] + ')';
+      ctx.fillRect(0, 0, W, H);
+      const src = t < 0.45 ? oldCv : newCv;
+      const pix = Math.max(2, Math.round(2 + peak * 16));
+      tmp.width = Math.ceil(W / pix); tmp.height = Math.ceil(H / pix);
+      tctx.imageSmoothingEnabled = false;
+      tctx.clearRect(0, 0, tmp.width, tmp.height);
+      tctx.globalCompositeOperation = 'source-over';
+      tctx.drawImage(src, 0, 0, tmp.width, tmp.height);
+      ctx.imageSmoothingEnabled = false;
+      const split = Math.round(peak * 10);
+      const jitX = Math.round((Math.random() - 0.5) * peak * 22);
+      ctx.globalAlpha = 0.75;
+      ctx.drawImage(tmp, -split + jitX, 0, W, H);
+      ctx.globalAlpha = 0.75;
+      ctx.drawImage(tmp, split + jitX, 0, W, H);
+      ctx.globalAlpha = 1;
+      ctx.drawImage(tmp, jitX, 0, W, H);
+      // горизонтальные срезы
+      if (peak > 0.25) {
+        for (let i = 0; i < 5; i++) {
+          const by = Math.random() * H, bh = 4 + Math.random() * 26;
+          const off = (Math.random() - 0.5) * peak * 90;
+          ctx.drawImage(cv, 0, by, W, bh, off, by, W, bh);
+        }
+      }
+      if (t < 1) { raf = requestAnimationFrame(frame); }
+      else if (opts.onDone) { opts.onDone(); }
+    }
+    raf = requestAnimationFrame(frame);
+    glitchState = {
+      cancel(removeCanvas) {
+        cancelled = true;
+        if (raf) cancelAnimationFrame(raf);
+        if (removeCanvas && cv.parentNode) cv.parentNode.removeChild(cv);
+        glitchState = null;
+      },
+      canvas: cv, setDone(fn) { opts.onDone = fn; }
+    };
+    return glitchState;
+  }
+  function glitchCancel() { if (glitchState) glitchState.cancel(true); }
+
   function bindWipe() {
     const wipe = $('#themeWipe');
+    let navTimer = null;
     document.addEventListener('click', event => {
       const link = event.target.closest('[data-subject-link]');
       if (!link) return;
@@ -662,21 +724,20 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
       if (!href) return;
       event.preventDefault();
       const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (!wipe || reduce) {
-        location.href = href;
-        return;
-      }
-      const rect = link.getBoundingClientRect();
-      wipe.style.setProperty('--wipe-x', `${rect.left + rect.width / 2}px`);
-      wipe.style.setProperty('--wipe-y', `${rect.top + rect.height / 2}px`);
-      wipe.style.setProperty('--wipe-color', link.style.getPropertyValue('--card-accent') || '');
-      wipe.classList.add('on');
+      if (reduce) { location.href = href; return; }
+      const targetId = href.split('/').pop().replace(/\.html$/, '');
+      const accent = (getComputedStyle(link).getPropertyValue('--card-accent') || '').trim();
+      const h3 = link.querySelector('h3');
+      const newName = h3 ? h3.textContent.trim() : targetId;
       try { sessionStorage.setItem('kzprep.wipe', '1'); } catch (err) { /* приватный режим */ }
-      setTimeout(() => { location.href = href; }, 200);
+      glitchRun({ oldName: 'Экзамен-2026', newName: newName, oldAccent: '#171a21', newAccent: accent || '#12695b' });
+      navTimer = setTimeout(() => { location.href = href; }, 480);
     }, true);
     if (!wipe) return;
     window.addEventListener('pageshow', event => {
       if (!event.persisted) return;
+      if (navTimer) { clearTimeout(navTimer); navTimer = null; }
+      glitchCancel();
       wipe.classList.remove('on', 'arrive', 'fade');
       try { sessionStorage.removeItem('kzprep.wipe'); } catch (err) { /* приватный режим */ }
     });
@@ -693,7 +754,6 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
   renderCards();
   renderHeader();
   bindWipe();
-  initLeaderboard();
 })();
 </script>
 </body>
