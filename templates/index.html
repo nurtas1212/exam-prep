@@ -308,6 +308,9 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
 
   /* ---------- Supabase leaderboard ---------- */
   const LB_PROFILE_KEY = 'kzprep.leaderboard.player.v1';
+  const ALLOWED_NICKS = ['Серікжан','Темірлан','Иманғали','А.Айбат','Нұрдаулет','Асылхан','Али','Бауыржан','Епох','Сұлтанбек','Қ.Айбат','Нұртас','Нұрасыл','Рамазан','Бехруз','Абдулла','Нұрахмет','Бақдаулет','Бекжан','Едіге','Бағжан','Абдуллах','Сабит','Сұнқар'];
+  const nickKey = s => String(s || '').trim().toLocaleLowerCase('kk-KZ');
+  const canonicalNick = name => ALLOWED_NICKS.find(n => nickKey(n) === nickKey(name)) || null;
   function lbConfig() {
     const c = window.KZPREP_LEADERBOARD_CONFIG || {};
     const url = String(c.supabaseUrl || '').replace(/\/+$/, '');
@@ -473,7 +476,8 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
       const btn = form.querySelector('button[type="submit"]');
       if (btn) { btn.disabled = true; btn.textContent = 'Закреплён'; }
     };
-    if (profile.name) lockNickname(); else document.body.classList.add('nick-locked');
+    const savedCanonical = profile.name ? canonicalNick(profile.name) : null;
+    if (savedCanonical) { if (profile.name !== savedCanonical) profile = lbSaveProfile(savedCanonical); input.value = savedCanonical; lockNickname(); } else { if (profile.name) { profile = lbSaveProfile(''); input.value = ''; } nicknameLocked = false; document.body.classList.add('nick-locked'); }
     const agg = aggregateLeaderboard();
     const localRow = () => {
       const a = aggregateLeaderboard();
@@ -540,8 +544,14 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
         input.focus();
         return;
       }
-      profile = lbSaveProfile(name);
-      input.value = name;
+      const canonical = canonicalNick(name);
+      if (!canonical) {
+        lbStatus('Өз аттарынды жазындар дедік қой, Бар ауыстыр', true);
+        input.focus();
+        return;
+      }
+      profile = lbSaveProfile(canonical);
+      input.value = canonical;
       lockNickname();
       document.body.classList.remove('nick-locked');
       if (!cfg.enabled) {
