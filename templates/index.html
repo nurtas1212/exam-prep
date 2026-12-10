@@ -110,6 +110,7 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
 .lb-controls button{border:0; border-radius:999px; background:var(--accent); color:#fff; padding:10px 16px; font:inherit; font-size:13px; font-weight:800; cursor:pointer; transition:transform .15s ease, filter .15s ease}
 .lb-controls button:hover{filter:brightness(1.12)}
 .lb-controls button:active{transform:scale(.97)}
+.lb-controls button:disabled{opacity:.55;cursor:default;filter:none}
 .lb-refresh{margin-top:10px;border:1px solid var(--line);border-radius:999px;background:var(--surface2);color:var(--ink);padding:8px 14px;font:inherit;font-size:12px;font-weight:800;cursor:pointer;transition:transform .15s ease,border-color .15s ease}
 .lb-refresh:hover{border-color:var(--accent)}
 .lb-refresh:active{transform:scale(.97)}
@@ -418,6 +419,17 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
     const cfg = lbConfig();
     let profile = lbProfile(true);
     input.value = profile.name || '';
+    let nicknameLocked = !!profile.name;
+    const lockNickname = () => {
+      nicknameLocked = true;
+      input.readOnly = true;
+      input.setAttribute('aria-readonly', 'true');
+      const label = document.querySelector('.lb-label');
+      if (label) label.textContent = 'Ваш ник · закреплён за этим устройством';
+      const btn = form.querySelector('button[type="submit"]');
+      if (btn) { btn.disabled = true; btn.textContent = 'Закреплён'; }
+    };
+    if (profile.name) lockNickname();
     const agg = aggregateLeaderboard();
     const localRow = () => ({
       player_id: profile.id,
@@ -452,6 +464,11 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
     form.addEventListener('submit', async event => {
       event.preventDefault();
       const name = input.value.trim().replace(/\s+/g, ' ').slice(0, 24);
+      if (nicknameLocked && name !== profile.name) {
+        input.value = profile.name;
+        lbStatus('Ник уже закреплён за этим устройством и не меняется. Опечатка? Её может исправить владелец сайта.', true);
+        return;
+      }
       if (name.length < 2) {
         lbStatus('Ник должен быть не короче 2 символов.', true);
         input.focus();
@@ -459,6 +476,7 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
       }
       profile = lbSaveProfile(name);
       input.value = name;
+      lockNickname();
       if (!cfg.enabled) {
         lbStatus('Ник сохранён в этом браузере. Онлайн-лидерборд пока не настроен владельцем сайта.');
         renderLeaderboard([localRow()], profile.id);
