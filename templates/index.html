@@ -131,11 +131,10 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
 .lb-empty{color:var(--muted); padding:18px 14px; text-align:center}
 .theme-wipe{
   position:fixed; inset:0; z-index:100; pointer-events:none; background:var(--wipe-color,var(--accent));
-  clip-path:circle(0 at var(--wipe-x,50%) var(--wipe-y,50%));
-  transition:clip-path .55s cubic-bezier(.7,0,.3,1)
+  opacity:0; transition:opacity .18s ease
 }
-.theme-wipe.on{clip-path:circle(150% at var(--wipe-x,50%) var(--wipe-y,50%))}
-.theme-wipe.arrive{clip-path:circle(150%); transition:opacity .5s ease .05s; opacity:1}
+.theme-wipe.on{opacity:1}
+.theme-wipe.arrive{opacity:1; transition:opacity .25s ease}
 .theme-wipe.arrive.fade{opacity:0}
 @media (max-width:900px){
   .grid{grid-template-columns:repeat(2,1fr)}
@@ -673,16 +672,21 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
       wipe.style.setProperty('--wipe-color', link.style.getPropertyValue('--card-accent') || '');
       wipe.classList.add('on');
       try { sessionStorage.setItem('kzprep.wipe', '1'); } catch (err) { /* приватный режим */ }
-      setTimeout(() => { location.href = href; }, 560);
+      setTimeout(() => { location.href = href; }, 200);
     }, true);
     if (!wipe) return;
+    window.addEventListener('pageshow', event => {
+      if (!event.persisted) return;
+      wipe.classList.remove('on', 'arrive', 'fade');
+      try { sessionStorage.removeItem('kzprep.wipe'); } catch (err) { /* приватный режим */ }
+    });
     let flag = null;
     try { flag = sessionStorage.getItem('kzprep.wipe'); } catch (err) { /* приватный режим */ }
     if (!flag) return;
     try { sessionStorage.removeItem('kzprep.wipe'); } catch (err) { /* приватный режим */ }
     wipe.classList.add('arrive');
     requestAnimationFrame(() => requestAnimationFrame(() => wipe.classList.add('fade')));
-    setTimeout(() => { wipe.classList.remove('arrive', 'fade'); }, 800);
+    setTimeout(() => { wipe.classList.remove('arrive', 'fade'); }, 320);
   }
 
   renderDays();
