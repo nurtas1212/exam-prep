@@ -370,7 +370,8 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
 .theme-wipe{
   position:fixed;inset:0;z-index:100;pointer-events:none;background:var(--wipe-color,var(--accent));
   clip-path:circle(0 at var(--wipe-x,50%) var(--wipe-y,50%));
-  transition:clip-path .55s cubic-bezier(.7,0,.3,1);
+  will-change:clip-path;
+  transition:clip-path .45s cubic-bezier(.7,0,.3,1);
 }
 .theme-wipe.on{clip-path:circle(150% at var(--wipe-x,50%) var(--wipe-y,50%))}
 .theme-wipe.arrive{clip-path:circle(150%);transition:opacity .5s ease .05s;opacity:1}
@@ -378,11 +379,13 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
 .theme-wipe.instant{transition:none!important}
 @media (prefers-reduced-motion:reduce){.theme-wipe{display:none}}
 
-.theme-wipe .wipe-layer{position:absolute;inset:0;background-size:460px 460px;background-repeat:repeat}
-.theme-wipe .wipe-new{opacity:0;transition:opacity .45s ease}
-.theme-wipe.on .wipe-new{opacity:1}
-.theme-wipe .wipe-icon{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;opacity:0;transform:scale(.8);transition:opacity .3s ease,transform .3s ease}
-.theme-wipe.on .wipe-icon{opacity:1;transform:scale(1)}
+.theme-wipe .wipe-layer{position:absolute;inset:0;background-size:cover;background-position:center;background-repeat:no-repeat;transition:opacity .5s ease,transform .5s ease}
+.theme-wipe .wipe-old{opacity:1;transform:scale(1)}
+.theme-wipe.on .wipe-old{opacity:0;transform:scale(1.07)}
+.theme-wipe .wipe-new{opacity:0;transform:scale(1.07)}
+.theme-wipe.on .wipe-new{opacity:1;transform:scale(1)}
+.theme-wipe .wipe-icon{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;opacity:0;transform:scale(.85) rotate(-4deg);transition:opacity .3s ease,transform .3s ease}
+.theme-wipe.on .wipe-icon{opacity:1;transform:scale(1) rotate(0deg)}
 .theme-wipe .wipe-icon svg{width:120px;height:120px;filter:drop-shadow(0 8px 24px rgba(0,0,0,.35))}
 #confettiCanvas{position:fixed;inset:0;width:100%;height:100%;z-index:120;pointer-events:none}
 .option.eliminated{opacity:.32;text-decoration:line-through}
@@ -872,6 +875,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     let xp = 0, bestStreak = 0, totalCorrect = 0, totalAnswered = 0, subjectsStarted = 0;
     const unlocked = new Set();
     const perSubject = {};
+    stores.forEach(s => { if (s.id) perSubject[s.id] = 0; });
     stores.forEach(s => {
       let raw = null;
       try { raw = JSON.parse(localStorage.getItem(s.storageKey) || 'null'); } catch (err) { raw = null; }
@@ -1988,6 +1992,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
   }
 
   function bindWipe() {
+    let navTimer = null;
     document.addEventListener('click', event => {
       const link = event.target.closest('[data-subject-link]');
       if (!link) return;
@@ -2011,18 +2016,30 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
         const oldLayer = wipe.querySelector('.wipe-old');
         const newLayer = wipe.querySelector('.wipe-new');
         const iconBox = wipe.querySelector('.wipe-icon');
-        if (target) wipe.style.background = target.accent;
-        if (oldLayer && own) oldLayer.style.backgroundImage = own.pattern;
-        if (newLayer && target) newLayer.style.backgroundImage = target.pattern;
+        if (target) wipe.style.background = 'transparent';
+        if (oldLayer && own) {
+          oldLayer.style.backgroundImage = own.patternWipe || own.pattern;
+          oldLayer.style.backgroundColor = own.accent;
+        }
+        if (newLayer && target) {
+          newLayer.style.backgroundImage = target.patternWipe || target.pattern;
+          newLayer.style.backgroundColor = target.accent;
+        }
         if (iconBox && own) iconBox.innerHTML = own.icon;
-        if (iconBox && target) setTimeout(() => { iconBox.innerHTML = target.icon; }, 280);
+        if (iconBox && target) setTimeout(() => { iconBox.innerHTML = target.icon; }, 200);
       } catch (err) { /* тема не задана — обычный вайп */ }
       wipe.classList.add('on');
       try { sessionStorage.setItem('kzprep.wipe', '1'); } catch (err) { /* приватный режим */ }
-      setTimeout(() => { location.href = href; }, 640);
+      navTimer = setTimeout(() => { location.href = href; }, 520);
     }, true);
     const wipe = $('#themeWipe');
     if (!wipe) return;
+    window.addEventListener('pageshow', event => {
+      if (!event.persisted) return;
+      if (navTimer) { clearTimeout(navTimer); navTimer = null; }
+      wipe.classList.remove('on', 'arrive', 'fade');
+      try { sessionStorage.removeItem('kzprep.wipe'); } catch (err) { /* приватный режим */ }
+    });
     let flag = null;
     try { flag = sessionStorage.getItem('kzprep.wipe'); } catch (err) { /* приватный режим */ }
     if (!flag) return;

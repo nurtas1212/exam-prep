@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 from pathlib import Path
 from urllib.parse import quote
@@ -93,6 +94,13 @@ def replace(html: str, marker: str, value: str, origin: str) -> str:
     return html.replace(marker, value)
 
 
+def wipe_uri(theme: dict) -> str:
+    svg = theme.get("patternSvg", "")
+    svg = re.sub(r"#[0-9a-fA-F]{6}\b", "#ffffff", svg)
+    svg = re.sub(r"opacity='[0-9.]+'", "opacity='.5'", svg)
+    svg = re.sub(r'opacity="[0-9.]+"', 'opacity=".5"', svg)
+    return svg_uri(svg)
+
 def build_subject(subject: dict, subjects: list[dict], theme: dict) -> Path:
     bank = load_json(BASE / subject["bank"])
     meta = bank.setdefault("meta", {})
@@ -122,6 +130,7 @@ def build_subject(subject: dict, subjects: list[dict], theme: dict) -> Path:
             "accent": _theme["accent"],
             "icon": _theme.get("icon", ""),
             "pattern": f'url("{svg_uri(_theme["patternSvg"])}")',
+            "patternWipe": f'url("{wipe_uri(_theme)}")',
         })
 
     html = (TEMPLATES / "quiz.html").read_text(encoding="utf-8")
