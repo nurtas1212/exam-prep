@@ -2397,6 +2397,56 @@
     "ref": "authored: matching/image practice",
     "keySource": "authored"
    }
+  },
+  {
+   "id": "bts2-alg-102",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences and binomial theorem",
+   "topic": "Image: Pascal's triangle",
+   "difficulty": 2,
+   "stem": "The graph shows the parabola y = x^2 - 4x + 3. What are the coordinates of its vertex?",
+   "options": [
+    "(2, -1)",
+    "(1, 0)",
+    "(-2, 3)",
+    "(4, 3)"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Step 1: the vertex is the lowest point of the parabola, marked red on the graph. Step 2: its x-coordinate is 2 (midway between the roots 1 and 3). Step 3: at x = 2, y = 4 - 8 + 3 = -1. Answer: (2, -1).",
+   "source": {
+    "type": "custom",
+    "ref": "authored: matching/image practice",
+    "keySource": "authored"
+   },
+   "image": "img/alg-parabola.svg"
+  },
+  {
+   "id": "bts2-alg-103",
+   "book": "algebra",
+   "grade": 9,
+   "chapter": "Sequences and binomial theorem",
+   "topic": "Image: Pascal's triangle",
+   "difficulty": 2,
+   "stem": "The picture shows Pascal's triangle, rows 0 to 4. What is the sum of the numbers in row 4?",
+   "options": [
+    "10",
+    "16",
+    "15",
+    "8"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: read row 4 from the picture: 1, 4, 6, 4, 1. Step 2: add them: 1 + 4 + 6 + 4 + 1 = 16. Step 3: this matches the rule that row n sums to 2^n: 2^4 = 16. Answer: 16.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: matching/image practice",
+    "keySource": "authored"
+   },
+   "image": "img/alg-pascal.svg"
   }
  ]
 }

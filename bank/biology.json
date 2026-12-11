@@ -1168,6 +1168,56 @@
     "ref": "authored: matching/image practice",
     "keySource": "authored"
    }
+  },
+  {
+   "id": "bts2-bio-049",
+   "book": "biology",
+   "grade": 9,
+   "chapter": "Cell biology and regulation",
+   "topic": "Image: cell diagram",
+   "difficulty": 2,
+   "stem": "The diagram shows an animal cell. Organelle B produces energy for the cell in the form of:",
+   "options": [
+    "DNA replication",
+    "ATP molecules",
+    "proteins",
+    "water"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: label B marks the bean-shaped organelles — mitochondria. Step 2: mitochondria carry out cellular respiration and release energy as ATP. Step 3: DNA is replicated in the nucleus (A), and proteins are built on ribosomes. Answer: ATP molecules.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: matching/image practice",
+    "keySource": "authored"
+   },
+   "image": "img/bio-cell.svg"
+  },
+  {
+   "id": "bts2-bio-050",
+   "book": "biology",
+   "grade": 9,
+   "chapter": "Cell biology and regulation",
+   "topic": "Image: cell diagram",
+   "difficulty": 2,
+   "stem": "The diagram shows a leaf cell. The green structures marked A are chloroplasts. What main process do they carry out?",
+   "options": [
+    "cell division",
+    "photosynthesis",
+    "fermentation",
+    "transport of water"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: chloroplasts contain chlorophyll, the green pigment. Step 2: chlorophyll captures light energy. Step 3: with that energy the cell makes glucose from carbon dioxide and water — photosynthesis. Answer: photosynthesis.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: matching/image practice",
+    "keySource": "authored"
+   },
+   "image": "img/bio-leaf.svg"
   }
  ]
 }

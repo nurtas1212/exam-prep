@@ -1817,6 +1817,56 @@
     "ref": "authored: matching/image practice",
     "keySource": "authored"
    }
+  },
+  {
+   "id": "bts2-chem-077",
+   "book": "chemistry",
+   "grade": 9,
+   "chapter": "Chemistry basics",
+   "topic": "Image: molecule and element tile",
+   "difficulty": 2,
+   "stem": "The picture shows a ball-and-stick model of a molecule: one large red atom (O) joined to two small atoms (H). How many atoms are there in total?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: count the balls in the model: one big red ball and two small white balls. Step 2: 1 + 2 = 3 atoms. Step 3: this is the water molecule, H2O. Answer: 3 atoms.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: matching/image practice",
+    "keySource": "authored"
+   },
+   "image": "img/chem-h2o.svg"
+  },
+  {
+   "id": "bts2-chem-078",
+   "book": "chemistry",
+   "grade": 9,
+   "chapter": "Chemistry basics",
+   "topic": "Image: molecule and element tile",
+   "difficulty": 2,
+   "stem": "The picture shows a periodic-table tile for iron (Fe). The number 26 in the top-left corner of the tile means:",
+   "options": [
+    "the atom has 26 neutrons",
+    "relative atomic mass is 26",
+    "the atom has 26 protons",
+    "the atom has 26 electrons in total shells"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: in a periodic-table tile the top-left number is the atomic number. Step 2: the atomic number equals the number of protons in the nucleus. Step 3: so an iron atom has 26 protons (and 26 electrons when neutral). The mass 55.8 is written at the bottom. Answer: 26 protons.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: matching/image practice",
+    "keySource": "authored"
+   },
+   "image": "img/chem-fe-tile.svg"
   }
  ]
 }
