@@ -760,9 +760,10 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
     if (id === 'physics') {
       const openFull = '<svg class="scene-anim" viewBox="0 0 360 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">';
       return openFull
-        + '<path d="M0,290 Q60,282 120,289 T240,288 T360,290" stroke="rgba(255,255,255,.18)" stroke-width="2" fill="none"/>'
-        + '<ellipse cx="305" cy="289" rx="58" ry="8" fill="rgba(255,255,255,.05)"/>'
-        + '<path d="M305,300 C300,220 295,150 305,84 M303,122 C282,102 256,92 232,98" stroke="#8b5e34" stroke-width="9" fill="none" stroke-linecap="round"/>'
+        + '<path d="M0,300 L0,289 Q60,279 120,287 T240,286 T360,289 L360,300 Z" fill="#14532d"/>'
+        + '<path d="M0,300 L0,295 Q90,287 180,292 T360,294 L360,300 Z" fill="#166534" opacity=".85"/>'
+        + '<path d="M28,293 q3,-12 8,-16 M37,294 q-2,-10 -6,-15 M70,295 q3,-12 8,-16 M112,294 q2,-11 7,-15 M158,295 q3,-12 8,-16 M205,294 q2,-10 6,-14 M250,295 q3,-11 8,-15 M335,294 q3,-12 8,-16 M346,295 q-2,-10 -6,-14" stroke="#4ade80" stroke-width="2.5" fill="none" stroke-linecap="round"/>'
+        + '<path d="M305,300 C300,220 295,150 305,84 M303,122 C282,102 256,92 232,98" stroke="#8b5e34" stroke-width="17" fill="none" stroke-linecap="round"/>'
         + '<circle cx="255" cy="55" r="42" fill="#2e7d32" opacity=".92"/><circle cx="305" cy="40" r="48" fill="#388e3c" opacity=".92"/><circle cx="335" cy="72" r="38" fill="#2e7d32" opacity=".92"/><circle cx="215" cy="70" r="30" fill="#43a047" opacity=".92"/><circle cx="285" cy="86" r="34" fill="#388e3c" opacity=".92"/><circle cx="330" cy="112" r="26" fill="#43a047" opacity=".92"/>'
         + '<circle cx="240" cy="74" r="5" fill="#e53935"/><circle cx="300" cy="58" r="5" fill="#e53935"/><circle cx="322" cy="92" r="5" fill="#e53935"/><circle cx="268" cy="102" r="5" fill="#e53935"/>'
         + '<circle class="nt-apple" cx="228" cy="108" r="6" fill="#e53935"/>'
@@ -772,13 +773,12 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
         + '<path class="fall-leaf" d="M96,160 q9,-5 14,2 q-7,7 -14,-2" fill="#22c55e" opacity=".85"/>'
         + '<path class="fall-leaf" d="M250,140 q9,-5 14,2 q-7,7 -14,-2" fill="#4ade80" opacity=".85"/>'
         + '<path class="fall-leaf" d="M40,120 q9,-5 14,2 q-7,7 -14,-2" fill="#86efac" opacity=".8"/>'
-        + '<g transform="translate(0,-18)"><g class="nt-torso">'
-        + '<path d="M278,235 L268,268 L232,280 L196,286" fill="none" stroke="' + SM + '" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'
-        + '<path d="M270,272 L238,286 L212,292" fill="none" stroke="' + SM + '" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>'
-        + '<path d="M274,248 L254,262 M276,252 L260,268" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
-        + '<g transform="rotate(-8 245 258)"><rect x="228" y="248" width="36" height="22" rx="3" fill="#facc15"/><rect class="nt-page" x="246" y="251" width="16" height="16" fill="#fef9c3"/></g>'
+        + '<g class="nt-torso">'
+        + '<path d="M276,248 L270,274 M268,272 L240,254 L236,284 M272,274 L250,282 L266,286" fill="none" stroke="' + SM + '" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'
+        + '<path d="M274,252 L258,256 L250,248 M276,254 L264,262 L256,254" stroke="' + SM + '" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+        + '<g transform="rotate(-8 246 250)"><rect x="230" y="238" width="34" height="21" rx="3" fill="#facc15"/><rect class="nt-page" x="246" y="241" width="15" height="15" fill="#fef9c3"/></g>'
         + '</g>'
-        + '<g class="nt-head"><circle cx="278" cy="222" r="13" fill="' + SM + '"/><polygon points="262,219 255,205 265,209 263,196 273,205 277,192 283,205 293,196 292,209 302,205 299,219 288,213 278,215 268,213" fill="#e8e8e8"/></g></g>'
+        + '<g class="nt-head"><circle cx="278" cy="228" r="13" fill="' + SM + '"/><polygon points="262,225 255,211 265,215 263,202 273,211 277,198 283,211 293,202 292,215 302,211 299,225 288,219 278,221 268,219" fill="#e8e8e8"/></g>'
         + '</svg>';
     }
     if (id === 'chemistry') {
