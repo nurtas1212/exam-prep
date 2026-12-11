@@ -18,7 +18,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Oxidation state is the conventional charge of an individual atom in a compound. Hydrogen is usually +1 (not -2), oxygen is usually -2 (not -1), and the sum of oxidation states over a neutral molecule is 0 — but each atom has its own value. Answer: oxidation state of an individual atom.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q21",
@@ -43,7 +43,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "K is +1 (twice: +2) and O is -2 (four times: -8). For neutral K2MnO4: 2 + Mn - 8 = 0, so Mn = +6. Answer: +6.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q22",
@@ -68,7 +68,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Oxidation is loss of electrons. Fe going to Fe2+ loses 2 electrons: Fe - 2e- → Fe2+. The reverse direction is reduction. Answer: Fe(s) = Fe2+(aq) + 2e-.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q23",
@@ -93,7 +93,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "In KOH + HCl → KCl + H2O no oxidation states change: H stays +1, K +1, Cl -1, O -2. This is a neutralization, not redox. The others change oxidation states. Answer: KOH + HCl = KCl + H2O.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q24",
@@ -118,7 +118,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Reduction is gain of electrons (the oxidation state decreases). Loss of electrons is oxidation. Answer: gain of electrons.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q26",
@@ -143,7 +143,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Chlorine starts at 0 in Cl2. In the products part of chlorine becomes Cl- (-1, reduction) and part becomes chlorite ClO2- (Cl +3, oxidation). The same element is both oxidized and reduced — disproportionation. Answer: Cl.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q27",
@@ -166,9 +166,9 @@
     "11"
    ],
    "answers": [
-    0
+    4
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Balance the reaction: Cl goes from +5 in KClO3 to -1 in KCl (gains 6 electrons); S goes from -2 in H2S to 0 in S (loses 2 electrons). Ratio 1:3, so KClO3 + 3H2S → KCl + 3S + 3H2O. Sum of coefficients = 1+3+1+3+3 = 11. Answer: 11. (Archive key said 14, which contradicts this equation; corrected to the balanced sum.)",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q28",
@@ -187,13 +187,13 @@
     "Only I",
     "I, II and III",
     "II, III and IV",
-    "I, II and IV",
+    "I, III and IV",
     "All of the above"
    ],
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "About 80% of elements are metals (I true). Metals do NOT have the same melting point — it ranges from -39°C (mercury) to over 3400°C (tungsten) (II false). Metals differ in hardness and malleability (III true). All metals are solid at room temperature except mercury, which is liquid (IV true). Answer: I, III and IV.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q29",
@@ -218,7 +218,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Metals conduct and can be shaped because their valence electrons move freely through the crystal lattice. When layers slide, the electron cloud still holds them together — so metals are malleable and ductile. Answer: the free movement of electrons.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q31",
@@ -243,7 +243,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Ferrous metallurgy in Kazakhstan is based in Temirtau (Karaganda steel plant) and the Lisakovsk iron-ore region. Kashagan is oil, Ekibastuz is coal and power. Answer: I and II.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q32",
@@ -268,7 +268,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Bronze is an alloy of copper and tin (Cu + Sn). Copper+zinc is brass. Answer: copper and tin.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q33",
@@ -293,7 +293,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "In 1000 kg of cast iron there is 950 kg of iron (95%). Steel is 99% iron, and the iron mass stays the same: 950/0.99 ≈ 960 kg of steel. Answer: 960 kg.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q34",
@@ -318,7 +318,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Flotation separates minerals by their wettability: air bubbles carry the valuable mineral up as foam, while the waste rock sinks. It uses surface/wetting properties, not magnets or electrodes. Answer: separation of different minerals using air bubbles (wettability).",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q35",
@@ -343,7 +343,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "62 kg of ore with 50% impurities contains 31 kg of pure Na2O = 500 mol (M = 62 g/mol). From 2Na2O → 4Na, 500 mol of oxide gives 1000 mol Na = 23 kg. Answer: 23 kg.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q36",
@@ -368,7 +368,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "22.4 L of CO2 at STP = 1 mol, so pure CaCO3 = 1 mol = 100 g. In the 125 g sample impurities = 125 - 100 = 25 g, which is 25/125 = 20%. Answer: 20%.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q37",
@@ -393,7 +393,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Metallic properties increase down a group: Li < Na < K < Rb < Cs. The larger the atom, the more easily it gives up electrons. Answer: Li < Na < K < Rb < Cs.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q38",
@@ -418,7 +418,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "2Na + 2H2O → 2NaOH + H2: hydrogen gas is released and a strong alkali forms. Phenolphthalein in alkali turns crimson (violet-pink). Answer: H2 and violet.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q39",
@@ -443,7 +443,7 @@
    "answers": [
     4
    ],
-   "explanation": "Correct answer: E.",
+   "explanation": "Alkali metals (Li, Na, K, Rb, Cs): I — too reactive to occur free in nature, always in compounds. II — one valence electron (group 1). III — they react violently with water and aqueous solutions (including base solutions), releasing hydrogen. IV — they react with water. All statements are true. Answer: all of them.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q40",
