@@ -98,6 +98,40 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
 .card-name{font-family:var(--font-display); font-size:21px; font-weight:600; line-height:1.12; margin:0 0 4px}
 .card-sub{color:var(--muted); font-size:11.5px; margin:0}
 .card-foot{margin-top:auto; display:flex; flex-direction:column; gap:8px}
+.card-scene{display:block;height:96px}
+.card-scene svg{width:100%;height:96px;display:block}
+.motion-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px;color:var(--muted);font-size:12px}
+.motion-row label{display:inline-flex;gap:7px;align-items:center;cursor:pointer;color:var(--ink);font-weight:600}
+.motion-hint{opacity:.75}
+@keyframes pageFlip{0%,100%{transform:scaleX(1)}50%{transform:scaleX(-1)}}
+.page-flip{transform-box:fill-box;transform-origin:left center;animation:pageFlip 2.4s ease-in-out infinite}
+@keyframes appleFall{0%,60%{transform:translateY(0);opacity:1}70%{transform:translateY(46px);opacity:1}76%{transform:translateY(40px);opacity:1}82%{transform:translateY(46px);opacity:1}90%,100%{transform:translateY(46px);opacity:0}}
+.apple-fall{animation:appleFall 6s ease-in infinite}
+@keyframes bubbleRise{0%{transform:translateY(0);opacity:0}25%{opacity:1}100%{transform:translateY(-15px);opacity:0}}
+.bubble{animation:bubbleRise 1.5s linear infinite}
+@keyframes boomPulse{0%,64%{transform:scale(.2);opacity:0}72%{transform:scale(1.15);opacity:1}84%,100%{transform:scale(1.4);opacity:0}}
+.boom{transform-box:fill-box;transform-origin:center;animation:boomPulse 4s linear infinite}
+@keyframes smokeUp{0%,68%{transform:translateY(0);opacity:0}82%{opacity:.85}100%{transform:translateY(-13px);opacity:0}}
+.smoke{animation:smokeUp 4s linear infinite}
+@keyframes armPoint{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-9deg)}}
+.arm-point{transform-box:fill-box;transform-origin:85% 90%;animation:armPoint 2.2s ease-in-out infinite}
+@keyframes chalkIn{0%,10%{opacity:0}20%,88%{opacity:1}100%{opacity:0}}
+.chalk{animation:chalkIn 6s linear infinite}
+@keyframes floatUp{0%{transform:translateY(6px);opacity:0}25%{opacity:1}75%{opacity:1}100%{transform:translateY(-14px);opacity:0}}
+.float-letter{animation:floatUp 3.2s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(5deg)}}
+.sway{transform-box:fill-box;transform-origin:bottom center;animation:sway 3s ease-in-out infinite}
+@keyframes flutterL{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.4)}}
+.wing-l{transform-box:fill-box;transform-origin:right center;animation:flutterL .7s ease-in-out infinite}
+.wing-r{transform-box:fill-box;transform-origin:left center;animation:flutterL .7s ease-in-out infinite}
+@keyframes flagWave{0%,100%{transform:skewY(0deg)}50%{transform:skewY(-5deg)}}
+.flag-wave{transform-box:fill-box;transform-origin:left center;animation:flagWave 1.8s ease-in-out infinite}
+@keyframes dripFall{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(15px);opacity:0}}
+.drip{animation:dripFall 1.6s linear infinite}
+@keyframes headBob{0%,100%{transform:translateY(0)}50%{transform:translateY(1.6px)}}
+.head-bob{animation:headBob 2.6s ease-in-out infinite}
+body.motion-reduced .card-scene svg *{animation-play-state:paused !important}
+body.motion-reduced .card:active .card-scene svg *{animation-play-state:running !important}
 .bar{height:8px; border-radius:999px; background:var(--surface2); overflow:hidden; border:1px solid var(--line)}
 .bar i{display:block; height:100%; border-radius:999px; background:linear-gradient(90deg,var(--card-accent,var(--accent)),var(--card-accent2,var(--card-accent,var(--accent)))); width:0%; transition:width .7s ease}
 .meta-row{display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:11px; color:var(--muted)}
@@ -233,6 +267,10 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
     <p class="lb-status" id="ownerStatus" role="status"></p>
   </section>
 
+<div class="motion-row">
+    <label><input type="checkbox" id="reduceMotionToggle"> Уменьшить движение</label>
+    <span class="motion-hint">вкл — анимации на карточках остановлены и играют только при нажатии; выкл — анимируются сами</span>
+  </div>
 <main class="grid" id="grid"></main>
 
   <footer class="foot">
@@ -723,6 +761,116 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
     ).join('');
   }
 
+  /* ---------- Stickman animated scenes on subject cards ---------- */
+  const SM = '#2fb9ec';
+  const GROUND = '<line x1="8" y1="88" x2="212" y2="88" stroke="rgba(255,255,255,.16)" stroke-width="2" stroke-linecap="round"/>';
+  function sitMan(x, hy) {
+    return '<circle class="head-bob" cx="' + x + '" cy="' + hy + '" r="9" fill="' + SM + '"/>'
+      + '<path d="M' + x + ',' + (hy + 9) + ' L' + (x + 2) + ',' + (hy + 30) + ' L' + (x + 20) + ',' + (hy + 30) + ' L' + (x + 20) + ',' + (hy + 50) + '" fill="none" stroke="' + SM + '" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
+      + '<path d="M' + (x + 1) + ',' + (hy + 16) + ' L' + (x + 15) + ',' + (hy + 24) + '" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>';
+  }
+  function sceneSVG(id) {
+    const open = '<svg class="scene-anim" viewBox="0 0 220 96" aria-hidden="true" focusable="false">';
+    if (id === 'physics') {
+      return open + GROUND
+        + '<path d="M132,88 L136,52 M136,56 L118,44" stroke="#8b5e34" stroke-width="5" fill="none" stroke-linecap="round"/>'
+        + '<circle cx="112" cy="42" r="12" fill="#2e7d32"/><circle cx="146" cy="42" r="12" fill="#2e7d32"/><circle cx="129" cy="32" r="17" fill="#388e3c"/>'
+        + '<circle cx="138" cy="36" r="3.5" fill="#e53935"/><circle cx="120" cy="30" r="3.5" fill="#e53935"/>'
+        + '<circle class="apple-fall" cx="118" cy="40" r="4" fill="#e53935"/>'
+        + sitMan(62, 34)
+        + '<polygon points="51,32 48,24 55,27 54,19 60,24 63,17 66,24 72,19 71,27 78,24 75,32 69,28 63,30 57,28" fill="#e8e8e8"/>'
+        + '<g transform="rotate(-6 88 62)"><rect x="76" y="54" width="26" height="16" rx="2" fill="#f5f5f5"/><rect class="page-flip" x="89" y="56" width="11" height="12" fill="#bfdbfe"/></g>'
+        + '</svg>';
+    }
+    if (id === 'chemistry') {
+      return open + GROUND
+        + '<circle class="head-bob" cx="58" cy="26" r="9" fill="' + SM + '"/>'
+        + '<polygon points="49,24 45,17 52,20 52,12 58,18 63,12 63,20 70,16 67,24 61,21 55,22" fill="#facc15"/>'
+        + '<circle cx="54" cy="26" r="3.4" fill="none" stroke="#111827" stroke-width="1.6"/><circle cx="63" cy="26" r="3.4" fill="none" stroke="#111827" stroke-width="1.6"/><line x1="57.4" y1="26" x2="59.6" y2="26" stroke="#111827" stroke-width="1.6"/>'
+        + '<path d="M50,52 L66,52 L68,74 L48,74 Z" fill="#f8fafc"/>'
+        + '<path d="M54,74 L50,87 M62,74 L66,87" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
+        + '<path d="M63,56 L84,62" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
+        + '<path d="M52,56 L46,68" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
+        + '<rect x="92" y="42" width="9" height="12" fill="none" stroke="#bae6fd" stroke-width="2"/>'
+        + '<path d="M92,54 L82,80 L110,80 Z" fill="rgba(125,211,252,.18)" stroke="#bae6fd" stroke-width="2" stroke-linejoin="round"/>'
+        + '<path d="M87,68 L105,68 L108,79 L84,79 Z" fill="#38bdf8" opacity=".75"/>'
+        + '<circle class="bubble" cx="94" cy="74" r="2" fill="#e0f2fe"/><circle class="bubble" style="animation-delay:.45s" cx="99" cy="72" r="1.6" fill="#e0f2fe"/><circle class="bubble" style="animation-delay:.9s" cx="90" cy="70" r="1.3" fill="#e0f2fe"/>'
+        + '<polygon class="boom" points="118,28 121,37 130,36 123,42 126,50 118,45 111,50 113,42 106,37 115,37" fill="#fb923c"/>'
+        + '<circle class="smoke" cx="116" cy="30" r="4" fill="#cbd5e1"/><circle class="smoke" style="animation-delay:.25s" cx="124" cy="26" r="3" fill="#cbd5e1"/>'
+        + '</svg>';
+    }
+    if (id === 'algebra') {
+      return open + GROUND
+        + '<rect x="14" y="10" width="124" height="64" rx="6" fill="#17352a" stroke="#2f5d46" stroke-width="2"/>'
+        + '<text class="chalk" x="24" y="30" font-family="Arial" font-size="12" fill="#e8f5e9">aₙ = a₁+(n−1)d</text>'
+        + '<text class="chalk" style="animation-delay:1.3s" x="24" y="48" font-family="Arial" font-size="12" fill="#e8f5e9">Sₙ = n(a₁+aₙ)/2</text>'
+        + '<text class="chalk" style="animation-delay:2.6s" x="24" y="66" font-family="Arial" font-size="12" fill="#e8f5e9">x² + y² = r²</text>'
+        + '<circle class="head-bob" cx="176" cy="30" r="8.5" fill="' + SM + '"/>'
+        + '<path d="M176,39 L176,60 M176,60 L167,87 M176,60 L185,87" stroke="' + SM + '" stroke-width="5" fill="none" stroke-linecap="round"/>'
+        + '<g class="arm-point"><path d="M174,44 L150,30" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/></g>'
+        + '<path d="M177,48 L186,64" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
+        + '</svg>';
+    }
+    if (id === 'biology') {
+      return open + GROUND
+        + '<ellipse cx="118" cy="88" rx="24" ry="5" fill="#6d4c2f"/>'
+        + '<g class="sway"><path d="M118,88 L118,62" stroke="#4ade80" stroke-width="3.5" fill="none" stroke-linecap="round"/>'
+        + '<ellipse cx="106" cy="54" rx="11" ry="5.5" fill="#4ade80" transform="rotate(-32 106 54)"/><ellipse cx="130" cy="54" rx="11" ry="5.5" fill="#22c55e" transform="rotate(32 130 54)"/></g>'
+        + '<circle class="head-bob" cx="62" cy="30" r="8.5" fill="' + SM + '"/>'
+        + '<path d="M62,39 L62,62 M62,62 L54,87 M62,62 L70,87" stroke="' + SM + '" stroke-width="5" fill="none" stroke-linecap="round"/>'
+        + '<path d="M63,46 L88,52" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
+        + '<rect x="88" y="44" width="16" height="12" rx="2" fill="#7dd3fc"/><path d="M104,48 L114,54" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>'
+        + '<circle class="drip" cx="112" cy="58" r="2" fill="#7dd3fc"/><circle class="drip" style="animation-delay:.5s" cx="116" cy="58" r="2" fill="#7dd3fc"/><circle class="drip" style="animation-delay:1s" cx="108" cy="58" r="2" fill="#7dd3fc"/>'
+        + '<ellipse class="wing-l" cx="168" cy="30" rx="10" ry="6" fill="#f472b6" opacity=".9" transform="rotate(-18 168 30)"/><ellipse class="wing-r" cx="184" cy="30" rx="10" ry="6" fill="#f472b6" opacity=".9" transform="rotate(18 184 30)"/>'
+        + '<line x1="176" y1="24" x2="176" y2="38" stroke="#fbcfe8" stroke-width="2.5" stroke-linecap="round"/>'
+        + '</svg>';
+    }
+    if (id === 'kazakh') {
+      return open + GROUND
+        + sitMan(62, 36)
+        + '<g transform="rotate(-6 86 66)"><rect x="74" y="58" width="26" height="16" rx="2" fill="#f5f5f5"/><rect class="page-flip" x="87" y="60" width="11" height="12" fill="#fde68a"/></g>'
+        + '<text class="float-letter" x="104" y="44" font-family="Arial" font-size="17" fill="#facc15">ә</text>'
+        + '<text class="float-letter" style="animation-delay:.7s" x="122" y="34" font-family="Arial" font-size="17" fill="#2fb9ec">ғ</text>'
+        + '<text class="float-letter" style="animation-delay:1.4s" x="140" y="46" font-family="Arial" font-size="17" fill="#f8fafc">қ</text>'
+        + '</svg>';
+    }
+    if (id === 'history') {
+      return open + GROUND
+        + '<circle cx="184" cy="20" r="9" fill="#facc15" opacity=".85"/>'
+        + '<circle class="head-bob" cx="64" cy="30" r="8.5" fill="' + SM + '"/>'
+        + '<path d="M58,24 L70,24" stroke="#78350f" stroke-width="3" stroke-linecap="round"/>'
+        + '<path d="M64,39 L64,62 M64,62 L56,87 M64,62 L72,87" stroke="' + SM + '" stroke-width="5" fill="none" stroke-linecap="round"/>'
+        + '<path d="M65,46 L86,44" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
+        + '<line x1="88" y1="88" x2="88" y2="14" stroke="#a16207" stroke-width="3.5" stroke-linecap="round"/>'
+        + '<circle cx="88" cy="12" r="3.5" fill="#facc15"/>'
+        + '<path class="flag-wave" d="M88,18 L120,25 L88,34 Z" fill="#d97706"/>'
+        + '<polygon points="142,88 166,88 154,64" fill="#b45309" opacity=".9"/><rect x="146" y="88" width="40" height="0" fill="none"/>'
+        + '<path d="M150,88 L158,88 L154,74 Z" fill="#451a03"/>'
+        + '</svg>';
+    }
+    return '';
+  }
+
+  /* ---------- Motion setting: reduce motion = pause, animate only on press ---------- */
+  const MOTION_KEY = 'kzprep.motion.v1';
+  function motionIsReduced() {
+    try { const v = localStorage.getItem(MOTION_KEY); if (v !== null) return v === '1'; } catch (e) { /* ignore */ }
+    return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  }
+  function applyMotionSetting() {
+    document.body.classList.toggle('motion-reduced', motionIsReduced());
+    const t = document.getElementById('reduceMotionToggle');
+    if (t) t.checked = motionIsReduced();
+  }
+  (function initMotionSetting() {
+    applyMotionSetting();
+    const t = document.getElementById('reduceMotionToggle');
+    if (t) t.addEventListener('change', () => {
+      try { localStorage.setItem(MOTION_KEY, t.checked ? '1' : '0'); } catch (e) { /* ignore */ }
+      document.body.classList.toggle('motion-reduced', t.checked);
+    });
+  })();
+
   function renderCards() {
     const grid = $('#grid');
     grid.innerHTML = SUBJECTS.map(s => {
@@ -738,6 +886,7 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
           <h2 class="card-name">${esc(s.name)}</h2>
           <p class="card-sub">${esc(s.nameEn)} · 9 класс</p>
         </span>
+        <span class="card-scene" aria-hidden="true">${sceneSVG(s.id)}</span>
         <span class="card-foot">
           <span class="bar"><i data-pct="${pct}"></i></span>
           <span class="meta-row"><span class="tag exam">${esc(humanDate(s.exam))}</span><span>${esc(daysLabel(s.exam))}</span></span>
