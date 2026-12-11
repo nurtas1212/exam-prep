@@ -1263,7 +1263,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "q^3 = b6/b3 = 3072/48 = 64, so q = 4. Then b1 = b3/q^2 = 48/16 = 3. S4 = 3*(1 + 4 + 16 + 64) = 3*85 = 255. Answer: 255.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q16",
@@ -1287,7 +1287,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "2, 3, 5, 7, 11 are prime numbers. The next prime after 11 is 13. Answer: 13.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q1",
@@ -1311,7 +1311,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "The terms are 0 = 1^2-1, 3 = 2^2-1, 8 = 3^2-1, ... so a_n = n^2 - 1. The 12th term: 144 - 1 = 143. Answer: 143.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q2",
@@ -1335,7 +1335,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "For 1, 0, 1, 0 the odd terms are 1 and even terms 0. ((-1)^(n+1) + 1)/2 gives 1 for odd n ((-1)^(even)=1) and 0 for even n. Answer: ((−1)^(n+1) + 1) / 2.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q3",
@@ -1359,7 +1359,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "a15 = 4 + 14*3 = 46. Answer: 46.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q4",
@@ -1383,7 +1383,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Going back 7 steps from a10: a3 = 41 - 7*4 = 13. Answer: 13.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q5",
@@ -1407,7 +1407,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "a17 - a7 = 10d: 19 - 14 = 10d, so d = 0.5. Answer: 0.5.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q6",
@@ -1431,7 +1431,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "b4 = b1*q^3 = 3*4^3 = 3*64 = 192. Answer: 192.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q7",
@@ -1479,7 +1479,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "q^3 = b6/b3 = 486/18 = 27, so q = 3. Answer: 3.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q9",
@@ -1503,7 +1503,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "b_n = S_n - S_(n-1) = 2(3^n - 1) - 2(3^(n-1) - 1) = 4*3^(n-1). Fourth term: b4 = 4*27 = 108. Answer: 108.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q10",
@@ -1527,7 +1527,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "a1 = S1 = 2+1 = 3. a2 = S2 - S1 = (8+2) - 3 = 7. Common difference d = 7 - 3 = 4. Answer: 4.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q11",
@@ -1575,7 +1575,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "In an arithmetic sequence the middle term is the average of its neighbours: 2*(2x+1) = (x^2-1) + (x^2+3), so 4x+2 = 2x^2+2, x^2-2x = 0. x=0 makes the first term negative, so x = 2. Answer: 2.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q15",
@@ -1599,7 +1599,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Geometric middle term: (2√x)^2 = (x-7)*(2x), so 4x = 2x^2 - 14x and x = 9. Terms: 2, 6, 18 — increasing ✓. Answer: 9.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q16",
@@ -1623,7 +1623,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "b4 = 2*(√2-1)^3. (√2-1)^2 = 3-2√2; times (√2-1) gives 5√2-7. So b4 = 2*(5√2-7) = 10√2-14. Answer: 10√2 − 14.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q17",
@@ -1647,7 +1647,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Difference is 3, so with last term x there are n = (x+2)/3 terms. Sum: n*(1+x)/2 = 210 gives (x+2)(x+1) = 1260. Try x = 34: 36*35 = 1260 ✓. Answer: 34.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q18",
@@ -1671,7 +1671,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Iterate the recurrence: a3 = 5*2 - 2*1 = 8; a4 = 5*8 - 2*2 = 36; a5 = 5*36 - 2*8 = 180 - 16 = 164. Answer: 164.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q19",
@@ -1695,7 +1695,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Arithmetic: 2y = x + 9. Geometric: y^2 = 12x. Substitute x = 2y-9: y^2 = 24y - 108, so y^2 - 24y + 108 = 0, y = 6 or y = 18. If y=6, x=3 and q=2; if y=18, x=27 and q=2/3. Both work. Answer: 2; 2/3.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q20",
