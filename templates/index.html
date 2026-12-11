@@ -527,7 +527,14 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
     const body = $('#lbBody');
     if (!body) return;
     const key = subjectFilter && subjectFilter !== 'all' ? `xp_${subjectFilter}` : 'xp';
-    const list = (Array.isArray(rows) ? rows.slice() : []).sort((a, b) =>
+    const byName = new Map();
+    (Array.isArray(rows) ? rows : []).forEach(r => {
+      const nameKey = String(r.display_name || '').trim().toLocaleLowerCase('kk-KZ') || ('id:' + r.player_id);
+      const prev = byName.get(nameKey);
+      const better = !prev || (Number(r[key]) || 0) > (Number(prev[key]) || 0) || ((Number(r[key]) || 0) === (Number(prev[key]) || 0) && String(r.updated_at || '') > String(prev.updated_at || ''));
+      if (better) byName.set(nameKey, r);
+    });
+    const list = Array.from(byName.values()).sort((a, b) =>
       (Number(b[key]) || 0) - (Number(a[key]) || 0) ||
       (Number(b.best_streak) || 0) - (Number(a.best_streak) || 0) ||
       String(a.updated_at || '').localeCompare(String(b.updated_at || '')));
