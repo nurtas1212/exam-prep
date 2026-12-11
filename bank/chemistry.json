@@ -467,7 +467,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Oxidation state is the conventional charge an atom would have if all bonds were ionic — it shows the element's tendency to donate or accept electrons. Iron shows this by having states II and III. Answer: tendency to donate or accept electrons.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q1",
@@ -491,7 +491,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Aluminium is a group 3 metal and always loses 3 electrons in compounds: its oxidation state is +3 (for example in Al2O3). Answer: +3.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q2",
@@ -515,7 +515,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "K is +1 (x2 = +2), O is -2 (x4 = -8). Neutral compound: 2 + Mn - 8 = 0, so Mn = +6. Answer: +6.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q3",
@@ -539,7 +539,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "I is true (oxidation = losing electrons). II is false (reduction is gaining electrons, III true). IV is false (oxidation is losing, not gaining). Correct pair: I and III.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q4",
@@ -563,7 +563,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "For the sulfate ion SO4^2-: S + 4*(-2) = -2, so S = -2 + 8 = +6. Answer: +6.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q5",
@@ -587,7 +587,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "An oxidizing agent forces oxidation on another substance and is itself reduced (I true). A reducing agent reduces another substance and is itself oxidized (IV true). II and III swap these roles, so they are false. Answer: I and IV.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q6",
@@ -611,7 +611,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "In Cu(NO3)2 + Zn → Zn(NO3)2 + Cu, copper goes from +2 to 0 — it gains electrons and is reduced. The substance that is reduced is the oxidizing agent, here the copper ion. Answer: Cu.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q7",
@@ -635,7 +635,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Bromine starts at 0 in Br2. In the products it becomes Br- (-1, reduced) and BrO3- (Br +5, oxidized). The same element is both oxidized and reduced. Answer: Br.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q8",
@@ -659,7 +659,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "In NH3 nitrogen is -3 (H is +1: N + 3 = 0). In NO nitrogen is +2 (O is -2). So nitrogen changes from -3 to +2. Answer: N-3 → N+2.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q9",
@@ -683,7 +683,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Only in Mg + 2HCl → MgCl2 + H2 do oxidation states change (Mg 0→+2, H +1→0). Precipitation, neutralization and absorption here change no oxidation states. Answer: Mg + 2HCl → MgCl2 + H2.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q10",
@@ -707,7 +707,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Metals conduct electricity and heat (free electrons), have metallic shine, and are malleable/ductile — they can be hammered into sheets and drawn into wire. All statements are true. Answer: all of the above.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q11",
@@ -731,7 +731,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Metals typically react with oxygen, with (dilute) acids, and with concentrated acids/oxidizers. Reacting with hydrogen is not a general property of metals. Answer: metal + hydrogen (H2).",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q12",
@@ -755,7 +755,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "An alloy is a homogeneous (uniform) mixture of different metals, sometimes with non-metals like carbon in steel. It is not liquids or gases. Answer: homogeneous mixture of different metals.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q13",
@@ -779,7 +779,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Steel is used in construction, transport and packaging (cans). Clothes are made of fibers, not steel. Answer: clothes.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q15",
@@ -803,7 +803,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Body-centred cubic, face-centred cubic and hexagonal close packing are types of metallic crystal lattices. Nonpolar covalent describes molecular crystals (e.g. iodine), not metals. Answer: nonpolar covalent.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q16",
@@ -851,7 +851,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Mining and metallurgy pollute air (dust, gases), soil and water (waste waters, tailings). Statements limiting pollution to air only, or claiming water is safe or everything is recycled, are false. Answer: pollutants to air, soil and water.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q18",
@@ -875,7 +875,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Pure CaCO3 = 100*(1 - 0.20) = 80 g = 0.8 mol. CaCO3 + 2HCl → CaCl2 + CO2 + H2O gives 0.8 mol CO2 = 0.8*22.4 = 17.92 L at STP. Answer: 17.92 L.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q19",
@@ -923,7 +923,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Li, Na and K are group 1 alkali metals: in all compounds they have oxidation state +1. Answer: +1.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q21",
