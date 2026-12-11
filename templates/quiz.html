@@ -317,6 +317,9 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
 .guide-box td,.guide-box th{border:1px solid var(--line);padding:5px 10px;text-align:left}
 .guide-box h3{margin:18px 0 6px}
 .guide-box p,.guide-box li{line-height:1.55}
+.guide-lang-row{display:flex;gap:8px;margin-bottom:12px}
+.guide-lang-row button{border:1px solid var(--line);background:var(--surface2);color:var(--muted);border-radius:999px;padding:5px 14px;font-size:12px;font-weight:800;cursor:pointer}
+.guide-lang-row button.active{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 .frac{display:inline-flex;flex-direction:column;text-align:center;vertical-align:middle;margin:0 .1em;font-size:.92em}
 .frac .num{border-bottom:1.5px solid currentColor;padding:0 .35em;line-height:1.2}
 .frac .den{padding:0 .35em;line-height:1.2}
@@ -2357,7 +2360,27 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     if (META.planTitle) $('#planTitle').textContent = META.planTitle;
     if (META.planBadge) $('#planBadge').textContent = META.planBadge;
     if (META.planNote) $('#homePlanNote').textContent = META.planNote;
-    if (META.guideHtml) { const gb = $('#guideBox'); if (gb) { gb.innerHTML = META.guideHtml; gb.hidden = false; } }
+    const guidesAll = META.guides || (META.guideHtml ? { ru: META.guideHtml, kk: META.guideHtml, en: META.guideHtml } : null);
+    if (guidesAll) {
+      const gb = $('#guideBox');
+      if (gb) {
+        const renderGuide = () => {
+          let gl = LANG;
+          try { gl = localStorage.getItem('kzprep.guideLang') || LANG; } catch (e) { /* ignore */ }
+          const html = guidesAll[gl] || guidesAll[LANG] || guidesAll.ru || guidesAll.en || guidesAll.kk || '';
+          const langRow = Object.keys(guidesAll).length > 1
+            ? '<div class="guide-lang-row">' + ['kk', 'ru', 'en'].filter(x => guidesAll[x]).map(x => '<button type="button" data-guide-lang="' + x + '" class="' + (x === gl ? 'active' : '') + '">' + x.toUpperCase() + '</button>').join('') + '</div>'
+            : '';
+          gb.innerHTML = langRow + html;
+          gb.hidden = !html;
+          gb.querySelectorAll('[data-guide-lang]').forEach(b => b.addEventListener('click', () => {
+            try { localStorage.setItem('kzprep.guideLang', b.dataset.guideLang); } catch (e) { /* ignore */ }
+            renderGuide();
+          }));
+        };
+        renderGuide();
+      }
+    }
   }
 
   function init() {

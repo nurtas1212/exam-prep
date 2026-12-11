@@ -73,7 +73,8 @@
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q3",
     "key": "xlsx"
-   }
+   },
+   "image": "img/friction-box.svg"
   },
   {
    "id": "bts2-phys-004",
@@ -248,7 +249,8 @@
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q13",
     "key": "xlsx"
-   }
+   },
+   "image": "img/elevator-up.svg"
   },
   {
    "id": "bts2-phys-011",
@@ -348,7 +350,8 @@
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q20",
     "key": "xlsx"
-   }
+   },
+   "image": "img/elevator-up.svg"
   },
   {
    "id": "bts2-phys-015",
@@ -636,7 +639,8 @@
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q24",
     "key": "derived"
-   }
+   },
+   "image": "img/friction-box.svg"
   },
   {
    "id": "bts2-phys-027",
@@ -684,7 +688,8 @@
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q29",
     "key": "derived"
-   }
+   },
+   "image": "img/elevator-up.svg"
   },
   {
    "id": "bts2-phys-029",
@@ -1428,7 +1433,8 @@
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
     "keySource": "authored"
-   }
+   },
+   "image": "img/elevator-up.svg"
   },
   {
    "id": "bts2-phys-060",
@@ -1452,7 +1458,8 @@
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
     "keySource": "authored"
-   }
+   },
+   "image": "img/elevator-down.svg"
   },
   {
    "id": "bts2-phys-061",
@@ -1476,7 +1483,8 @@
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
     "keySource": "authored"
-   }
+   },
+   "image": "img/friction-box.svg"
   },
   {
    "id": "bts2-phys-062",
@@ -1500,7 +1508,8 @@
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
     "keySource": "authored"
-   }
+   },
+   "image": "img/friction-box.svg"
   },
   {
    "id": "bts2-phys-063",
@@ -1524,7 +1533,8 @@
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
     "keySource": "authored"
-   }
+   },
+   "image": "img/blocks-rope.svg"
   },
   {
    "id": "bts2-phys-064",
@@ -1548,7 +1558,8 @@
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
     "keySource": "authored"
-   }
+   },
+   "image": "img/incline.svg"
   },
   {
    "id": "bts2-phys-065",
@@ -1572,7 +1583,8 @@
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
     "keySource": "authored"
-   }
+   },
+   "image": "img/corner.svg"
   },
   {
    "id": "bts2-phys-066",
@@ -1596,7 +1608,8 @@
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
     "keySource": "authored"
-   }
+   },
+   "image": "img/orbit.svg"
   },
   {
    "id": "bts2-phys-067",
@@ -1620,7 +1633,8 @@
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
     "keySource": "authored"
-   }
+   },
+   "image": "img/orbit.svg"
   },
   {
    "id": "bts2-phys-068",
@@ -1836,7 +1850,8 @@
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
     "keySource": "authored"
-   }
+   },
+   "image": "img/friction-box.svg"
   },
   {
    "id": "bts2-phys-076",
@@ -1860,7 +1875,8 @@
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
     "keySource": "authored"
-   }
+   },
+   "image": "img/elevator-cut.svg"
   },
   {
    "id": "bts2-phys-077",
@@ -1884,7 +1900,8 @@
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
     "keySource": "authored"
-   }
+   },
+   "image": "img/wheel.svg"
   },
   {
    "id": "bts2-phys-078",
@@ -1908,7 +1925,8 @@
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
     "keySource": "authored"
-   }
+   },
+   "image": "img/wheel.svg"
   },
   {
    "stem": "Match each quantity to its unit. Choose the correct combination.",
@@ -2246,7 +2264,8 @@
     "type": "custom",
     "ref": "authored: textbook Newton-laws PROBLEMS style (printed p.81), creative variants",
     "keySource": "authored"
-   }
+   },
+   "image": "img/blocks-rope2.svg"
   },
   {
    "id": "bts2-phys-106",
@@ -2342,7 +2361,8 @@
     "type": "custom",
     "ref": "authored: textbook printed pp.82-83 PROBLEMS style (creativ variants)",
     "keySource": "authored"
-   }
+   },
+   "image": "img/incline.svg"
   },
   {
    "id": "bts2-phys-110",
@@ -2366,7 +2386,8 @@
     "type": "custom",
     "ref": "authored: textbook printed pp.82-83 PROBLEMS style (creativ variants)",
     "keySource": "authored"
-   }
+   },
+   "image": "img/pulley.svg"
   },
   {
    "id": "bts2-phys-111",
@@ -2486,7 +2507,8 @@
     "type": "custom",
     "ref": "authored: from teacher lesson slides (Telegram Desktop)",
     "keySource": "authored"
-   }
+   },
+   "image": "img/elevator-up.svg"
   },
   {
    "id": "bts2-phys-116",
@@ -2534,7 +2556,8 @@
     "type": "custom",
     "ref": "authored: from teacher lesson slides (Telegram Desktop)",
     "keySource": "authored"
-   }
+   },
+   "image": "img/forces-box.svg"
   },
   {
    "id": "bts2-phys-118",
@@ -2614,6 +2637,9 @@
   }
  ],
  "meta": {
-  "guideHtml": "<div style=\"border:1px solid var(--line,#888);border-radius:14px;padding:18px 20px;margin-top:18px;background:var(--surface,#fff)\">\n<h2 style=\"margin:0 0 6px;color:var(--accent,#2563eb)\">Физика: шпаргалка по темам БТС-2</h2>\n<p style=\"margin:0 0 14px\">Все формулы главы 1–3 в одном месте. На экзамене: сначала определись, какой раздел, потом бери формулу из его строки.</p>\n\n<h3>1.8–1.9 Угловая скорость и центростремительное ускорение</h3>\n<table>\n<tr><th>Величина</th><th>Формула</th><th>Смысл</th></tr>\n<tr><td>Угловая скорость ω</td><td>ω = 2π/T = 2πν</td><td>угол в радианах за секунду</td></tr>\n<tr><td>Линейная скорость v</td><td>v = 2πR/T = ωR</td><td>скорость по окружности</td></tr>\n<tr><td>Центростремительное a</td><td>a = v²/R = ω²R</td><td>всегда к центру окружности</td></tr>\n</table>\n<p>Пример: v = 10 m/s, R = 100 m → a = 100/100 = 1 m/s². Двойная скорость → ускорение ×4 (зависит от v²).</p>\n\n<h3>2.1 Звёздные величины</h3>\n<ul>\n<li>Яркость: разница в 5 величин = в 100 раз ярче. Отношение = 2.5<sup>Δm</sup> (Δm=1 → 2.5 раза, Δm=6−1=5 → 100 раз).</li>\n<li>Меньшее число = ярче звезда (Солнце −27, Сириус −1, Полярная +2).</li>\n<li>Расстояние ×2 → в 4 раза тусклее (+1.5m); ×4 → в 16 раз (+3m).</li>\n<li>10 пк (pc = парсек) — стандарт: там видимая величина равна абсолютной.</li>\n</ul>\n\n<h3>2.2 Небесные объекты и UTC</h3>\n<ul>\n<li>UTC — всемирное время (Гринвич). Местное = UTC + смещение города. Астана = UTC+6.</li>\n<li>Пример: Токио (UTC+9) 19:00 → Астана = 19 − (9−6) = 16:00.</li>\n<li>Широта по кульминации звезды: φ = 90° + δ − h (δ — склонение, h — высота в кульминации).</li>\n<li>На полюсе звёзды кружат параллельно горизонту и не заходят; на экваторе восходят и заходят вертикально.</li>\n</ul>\n\n<h3>3.1–3.4 Сила и законы Ньютона</h3>\n<ul>\n<li><b>1 закон:</b> без net force скорость не меняется (инерция).</li>\n<li><b>2 закон:</b> F = ma, ускорение — в сторону net force. Единица: 1 Н = 1 кг·м/с².</li>\n<li><b>3 закон:</b> действие = противодействие, силы приложены к РАЗНЫМ телам (нога — земля, пуля — ружьё).</li>\n<li>Net force = 0 ⇔ a = 0 ⇔ скорость постоянна (в т.ч. покой).</li>\n</ul>\n\n<h3>3.5 Применение: трение, наклонная, лифт</h3>\n<ul>\n<li>Трение покоя: f ≤ μ<sub>s</sub>N (держится, «подстраивается» под толчок). Трение скольжения: f = μ<sub>k</sub>N.</li>\n<li>Постоянная скорость по горизонтали → трение = толкающая сила (баланс).</li>\n<li>Наклонная без трения: a = g·sinα, N = mg·cosα.</li>\n<li>Ящик в покое под толчком меньше μ<sub>s</sub>N не сдвинется: трение = толчку.</li>\n</ul>\n\n<h3>3.7–3.8 Вес и ускорение, невесомость</h3>\n<ul>\n<li>Вес покоя: W = mg. Лифт вверх с ускорением a: весы покажут N = m(g+a) — тяжелее.</li>\n<li>Лифт вниз: N = m(g−a) — легче. Свободное падение (a=g): N=0 — невесомость.</li>\n<li>Пример: 80 кг, вверх a=3 m/s² → 80·13 = 1040 Н.</li>\n</ul>\n\n<h3>3.9–3.13 Гравитация и спутники</h3>\n<ul>\n<li>Всемирное тяготение: F = G·m<sub>1</sub>m<sub>2</sub>/r², G = 6.67×10<sup>−11</sup> Н·м²/кг². Расстояние ×3 → сила ÷9.</li>\n<li>g на высоте h: g′ = g·(R/(R+h))². На высоте радиуса Земли (r=2R): g/4.</li>\n<li>Точка нулевой гравитации Земля–Луна: дистанции относятся как √81:1 = 9:1 от Земли (ближе к Луне).</li>\n<li>Круговая орбита: v = √(GM/r), период T = 2π√(r³/(GM)). Выше орбита → скорость меньше, период больше.</li>\n<li>Скорость убегания Земли ≈ 11 km/s: 5 km/s — недостаточно, ракета вернётся.</li>\n</ul>\n</div>\n"
+  "guides": {
+   "ru": "<div style=\"border:1px solid var(--line,#888);border-radius:14px;padding:18px 20px;margin-top:18px;background:var(--surface,#fff)\">\n<h2 style=\"margin:0 0 6px;color:var(--accent,#2563eb)\">Физика: шпаргалка по темам БТС-2</h2>\n<p style=\"margin:0 0 14px\">Все формулы главы 1–3 в одном месте. На экзамене: сначала определись, какой раздел, потом бери формулу из его строки.</p>\n\n<h3>1.8–1.9 Угловая скорость и центростремительное ускорение</h3>\n<table>\n<tr><th>Величина</th><th>Формула</th><th>Смысл</th></tr>\n<tr><td>Угловая скорость ω</td><td>ω = 2π/T = 2πν</td><td>угол в радианах за секунду</td></tr>\n<tr><td>Линейная скорость v</td><td>v = 2πR/T = ωR</td><td>скорость по окружности</td></tr>\n<tr><td>Центростремительное a</td><td>a = v²/R = ω²R</td><td>всегда к центру окружности</td></tr>\n</table>\n<p>Пример: v = 10 m/s, R = 100 m → a = 100/100 = 1 m/s². Двойная скорость → ускорение ×4 (зависит от v²).</p>\n\n<h3>2.1 Звёздные величины</h3>\n<ul>\n<li>Яркость: разница в 5 величин = в 100 раз ярче. Отношение = 2.5<sup>Δm</sup> (Δm=1 → 2.5 раза, Δm=6−1=5 → 100 раз).</li>\n<li>Меньшее число = ярче звезда (Солнце −27, Сириус −1, Полярная +2).</li>\n<li>Расстояние ×2 → в 4 раза тусклее (+1.5m); ×4 → в 16 раз (+3m).</li>\n<li>10 пк (pc = парсек) — стандарт: там видимая величина равна абсолютной.</li>\n</ul>\n\n<h3>2.2 Небесные объекты и UTC</h3>\n<ul>\n<li>UTC — всемирное время (Гринвич). Местное = UTC + смещение города. Астана = UTC+6.</li>\n<li>Пример: Токио (UTC+9) 19:00 → Астана = 19 − (9−6) = 16:00.</li>\n<li>Широта по кульминации звезды: φ = 90° + δ − h (δ — склонение, h — высота в кульминации).</li>\n<li>На полюсе звёзды кружат параллельно горизонту и не заходят; на экваторе восходят и заходят вертикально.</li>\n</ul>\n\n<h3>3.1–3.4 Сила и законы Ньютона</h3>\n<ul>\n<li><b>1 закон:</b> без net force скорость не меняется (инерция).</li>\n<li><b>2 закон:</b> F = ma, ускорение — в сторону net force. Единица: 1 Н = 1 кг·м/с².</li>\n<li><b>3 закон:</b> действие = противодействие, силы приложены к РАЗНЫМ телам (нога — земля, пуля — ружьё).</li>\n<li>Net force = 0 ⇔ a = 0 ⇔ скорость постоянна (в т.ч. покой).</li>\n</ul>\n\n<h3>3.5 Применение: трение, наклонная, лифт</h3>\n<ul>\n<li>Трение покоя: f ≤ μ<sub>s</sub>N (держится, «подстраивается» под толчок). Трение скольжения: f = μ<sub>k</sub>N.</li>\n<li>Постоянная скорость по горизонтали → трение = толкающая сила (баланс).</li>\n<li>Наклонная без трения: a = g·sinα, N = mg·cosα.</li>\n<li>Ящик в покое под толчком меньше μ<sub>s</sub>N не сдвинется: трение = толчку.</li>\n</ul>\n\n<h3>3.7–3.8 Вес и ускорение, невесомость</h3>\n<ul>\n<li>Вес покоя: W = mg. Лифт вверх с ускорением a: весы покажут N = m(g+a) — тяжелее.</li>\n<li>Лифт вниз: N = m(g−a) — легче. Свободное падение (a=g): N=0 — невесомость.</li>\n<li>Пример: 80 кг, вверх a=3 m/s² → 80·13 = 1040 Н.</li>\n</ul>\n\n<h3>3.9–3.13 Гравитация и спутники</h3>\n<ul>\n<li>Всемирное тяготение: F = G·m<sub>1</sub>m<sub>2</sub>/r², G = 6.67×10<sup>−11</sup> Н·м²/кг². Расстояние ×3 → сила ÷9.</li>\n<li>g на высоте h: g′ = g·(R/(R+h))². На высоте радиуса Земли (r=2R): g/4.</li>\n<li>Точка нулевой гравитации Земля–Луна: дистанции относятся как √81:1 = 9:1 от Земли (ближе к Луне).</li>\n<li>Круговая орбита: v = √(GM/r), период T = 2π√(r³/(GM)). Выше орбита → скорость меньше, период больше.</li>\n<li>Скорость убегания Земли ≈ 11 km/s: 5 km/s — недостаточно, ракета вернётся.</li>\n</ul>\n</div>\n",
+   "en": "<div style=\"border:1px solid var(--line,#888);border-radius:14px;padding:18px 20px;margin-top:18px;background:var(--surface,#fff)\">\n<h2 style=\"margin:0 0 6px;color:var(--accent,#2563eb)\">Physics: BTS-2 formula sheet</h2>\n<p style=\"margin:0 0 14px\">All formulas of chapters 1–3 in one place. On the exam: first decide which section it is, then take the formula from its row.</p>\n\n<h3>1.8–1.9 Angular speed and centripetal acceleration</h3>\n<table>\n<tr><th>Quantity</th><th>Formula</th><th>Meaning</th></tr>\n<tr><td>Angular speed ω</td><td>ω = 2π/T = 2πν</td><td>angle in radians per second</td></tr>\n<tr><td>Linear speed v</td><td>v = 2πR/T = ωR</td><td>speed along the circle</td></tr>\n<tr><td>Centripetal a</td><td>a = v²/R = ω²R</td><td>always toward the centre</td></tr>\n</table>\n<p>Example: v = 10 m/s, R = 100 m → a = 100/100 = 1 m/s². Double the speed → acceleration ×4 (depends on v²).</p>\n\n<h3>2.1 Stellar magnitudes</h3>\n<ul>\n<li>Brightness: 5 magnitudes difference = 100 times brighter. Ratio = 2.5<sup>Δm</sup> (Δm=1 → 2.5 times, Δm=6−1=5 → 100 times).</li>\n<li>Smaller number = brighter star (Sun −27, Sirius −1, Polaris +2).</li>\n<li>Distance ×2 → 4 times dimmer (+1.5m); ×4 → 16 times dimmer (+3m).</li>\n<li>10 pc (parsec) is the standard: there apparent magnitude equals absolute magnitude.</li>\n</ul>\n\n<h3>2.2 Celestial objects and UTC</h3>\n<ul>\n<li>UTC is world time (Greenwich). Local time = UTC + city offset. Astana = UTC+6.</li>\n<li>Example: Tokyo (UTC+9) 19:00 → Astana = 19 − (9−6) = 16:00.</li>\n<li>Latitude from culmination: φ = 90° + δ − h (δ — declination, h — altitude at culmination).</li>\n<li>At the pole stars circle parallel to the horizon and never set; at the equator they rise and set vertically.</li>\n</ul>\n\n<h3>3.1–3.4 Force and Newton's laws</h3>\n<ul>\n<li><b>1st law:</b> without net force the velocity does not change (inertia).</li>\n<li><b>2nd law:</b> F = ma, acceleration is in the net force direction. Unit: 1 N = 1 kg·m/s².</li>\n<li><b>3rd law:</b> action = reaction, forces act on DIFFERENT bodies (foot–ground, bullet–rifle).</li>\n<li>Net force = 0 ⇔ a = 0 ⇔ velocity constant (including rest).</li>\n</ul>\n\n<h3>3.5 Applications: friction, incline, lift</h3>\n<ul>\n<li>Static friction: f ≤ μ<sub>s</sub>N (holds, \"adjusts\" to the push). Kinetic friction: f = μ<sub>k</sub>N.</li>\n<li>Constant speed horizontally → friction equals the pushing force (balance).</li>\n<li>Frictionless incline: a = g·sinα, N = mg·cosα.</li>\n<li>A box at rest under a push smaller than μ<sub>s</sub>N will not move: friction equals the push.</li>\n</ul>\n\n<h3>3.7–3.8 Weight and acceleration, weightlessness</h3>\n<ul>\n<li>Weight at rest: W = mg. Lift accelerating up with a: scales read N = m(g+a) — heavier.</li>\n<li>Lift accelerating down: N = m(g−a) — lighter. Free fall (a=g): N=0 — weightlessness.</li>\n<li>Example: 80 kg, up a=3 m/s² → 80·13 = 1040 N.</li>\n</ul>\n\n<h3>3.9–3.13 Gravitation and satellites</h3>\n<ul>\n<li>Universal gravitation: F = G·m<sub>1</sub>m<sub>2</sub>/r², G = 6.67×10<sup>−11</sup> N·m²/kg². Distance ×3 → force ÷9.</li>\n<li>g at height h: g′ = g·(R/(R+h))². At height equal to Earth's radius (r=2R): g/4.</li>\n<li>Zero-gravity point Earth–Moon: distances are in ratio √81:1 = 9:1 from Earth (closest to the Moon).</li>\n<li>Circular orbit: v = √(GM/r), period T = 2π√(r³/(GM)). Higher orbit → slower speed, longer period.</li>\n<li>Escape velocity of Earth ≈ 11 km/s: 5 km/s is not enough, the rocket will come back.</li>\n</ul>\n</div>\n"
+  }
  }
 }
