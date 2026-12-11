@@ -57,18 +57,18 @@
    "chapter": "3.1 Force",
    "topic": "3.1 Force",
    "difficulty": 2,
-   "stem": "What should be the magnitude of friction force acting on an object which moves with constant velocity?",
+   "stem": "A box is pushed horizontally with a force F = 30 N and moves with constant velocity. What should be the magnitude of the friction force acting on the box?",
    "options": [
     "0",
     "15 N",
     "30 N",
     "60 N",
-    "120 N F = 30 N f = ?"
+    "120 N"
    ],
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Step 1: the velocity is constant, so the acceleration is zero. Step 2: by Newton's first law the net force is zero. Step 3: therefore friction must exactly balance the pushing force: f = F = 30 N, directed opposite to the motion. Answer: 30 N.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q3",
