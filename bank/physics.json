@@ -2199,6 +2199,294 @@
     "ref": "authored: textbook Newton-laws PROBLEMS style (printed p.81), creative variants",
     "keySource": "authored"
    }
+  },
+  {
+   "id": "bts2-phys-106",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Stopping force",
+   "difficulty": 3,
+   "stem": "A truck of mass 2 tons moves at 72 km/h. What average braking force stops it in 40 m?",
+   "options": [
+    "2500 N",
+    "10000 N",
+    "4000 N",
+    "20000 N"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: 72 km/h = 20 m/s. Step 2: deceleration a = v^2/(2*s) = 400/80 = 5 m/s^2. Step 3: F = m*a = 2000*5 = 10000 N. Answer: 10000 N.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: textbook printed pp.82-83 PROBLEMS style (creativ variants)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-107",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Bullet in barrel",
+   "difficulty": 3,
+   "stem": "A 20 g bullet leaves a 50 cm rifle barrel at 300 m/s. What is the average force on the bullet inside the barrel?",
+   "options": [
+    "900 N",
+    "1800 N",
+    "3600 N",
+    "180 N"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: acceleration in the barrel a = v^2/(2*s) = 90000/1.0 = 90000 m/s^2. Step 2: F = m*a = 0.02*90000 = 1800 N. Answer: 1800 N.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: textbook printed pp.82-83 PROBLEMS style (creativ variants)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-108",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Weight on Jupiter",
+   "difficulty": 3,
+   "stem": "A man weighs 600 N on Earth (g = 10 N/kg). On Jupiter g = 25 N/kg. What is his weight on Jupiter?",
+   "options": [
+    "600 N",
+    "900 N",
+    "1500 N",
+    "240 N"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: his mass is 600/10 = 60 kg — mass does not change between planets. Step 2: weight on Jupiter = 60*25 = 1500 N. Answer: 1500 N.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: textbook printed pp.82-83 PROBLEMS style (creativ variants)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-109",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Frictionless incline",
+   "difficulty": 3,
+   "stem": "A frictionless inclined plane makes sin(alpha) = 0.6 with the horizontal. With g = 10 m/s^2, what is the acceleration of the sliding object?",
+   "options": [
+    "8 m/s^2",
+    "10 m/s^2",
+    "3.6 m/s^2",
+    "6 m/s^2"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Step 1: along a frictionless incline only the component mg*sin(alpha) pulls the body. Step 2: a = g*sin(alpha) = 10*0.6 = 6 m/s^2. Answer: 6 m/s^2.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: textbook printed pp.82-83 PROBLEMS style (creativ variants)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-110",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Pulley system (Atwood)",
+   "difficulty": 3,
+   "stem": "Masses of 1 kg and 3 kg are tied over a frictionless pulley and released (g = 10 m/s^2). What is the acceleration of the system?",
+   "options": [
+    "10 m/s^2",
+    "2.5 m/s^2",
+    "5 m/s^2",
+    "20 m/s^2"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: the heavier mass pulls with (3-1)*g = 20 N of net driving force. Step 2: total mass 4 kg, so a = 20/4 = 5 m/s^2. Answer: 5 m/s^2.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: textbook printed pp.82-83 PROBLEMS style (creativ variants)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-111",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "2.2 Motion of celestial objects. UTC",
+   "topic": "UTC: time in Astana",
+   "difficulty": 2,
+   "stem": "It is 14:00 in Sydney (UTC+10). What time is it in Astana (UTC+6) at the same moment?",
+   "options": [
+    "18:00",
+    "10:00",
+    "14:00",
+    "04:00"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: Astana = Sydney time + (6 - 10) = Sydney time - 4 h. Step 2: 14:00 - 4 h = 10:00. Answer: 10:00 in Astana.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: from teacher lesson slides (Telegram Desktop)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-112",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "2.2 Motion of celestial objects. UTC",
+   "topic": "Latitude by culmination",
+   "difficulty": 3,
+   "stem": "A star with declination -10 degrees culminates at an altitude of 40 degrees. What is the latitude of the observer?",
+   "options": [
+    "50 degrees",
+    "80 degrees",
+    "30 degrees",
+    "40 degrees"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Step 1: use the lesson formula: latitude = 90 + declination - altitude. Step 2: 90 + (-10) - 40 = 40. Answer: 40 degrees latitude.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: from teacher lesson slides (Telegram Desktop)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-113",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "2.1 Stellar magnitude",
+   "topic": "Brightness ratio",
+   "difficulty": 2,
+   "stem": "Star A has apparent magnitude 1, star B has apparent magnitude 6. How many times brighter is star A than star B?",
+   "options": [
+    "5 times",
+    "2.5 times",
+    "100 times",
+    "15 times"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: difference of magnitudes dm = 6 - 1 = 5. Step 2: brightness ratio = 2.5^dm = 2.5^5 ≈ 100. Answer: about 100 times brighter (the smaller magnitude is brighter).",
+   "source": {
+    "type": "custom",
+    "ref": "authored: from teacher lesson slides (Telegram Desktop)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-114",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "3.4 Newton 3rd",
+   "topic": "Action-reaction pair",
+   "difficulty": 2,
+   "stem": "Which pair of forces is an action-reaction pair (Newton's third law)?",
+   "options": [
+    "gravity on a book and the book's weight",
+    "a foot pushing the ground and the ground pushing the foot back",
+    "a book on a table and gravity on the table",
+    "friction on a sled and gravity on the sled"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: action-reaction forces act on two DIFFERENT bodies, are equal and opposite. Step 2: foot on ground (action) and ground on foot (reaction) act on different bodies. Step 3: the other pairs act on one body or are not equal-opposite. Answer: foot-ground pair.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: from teacher lesson slides (Telegram Desktop)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-115",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "3.7 Weight & acceleration",
+   "topic": "Elevator scale reading",
+   "difficulty": 3,
+   "stem": "A 50 kg person stands on scales in an elevator accelerating upward at 2 m/s^2 (g = 10 m/s^2). What does the scale read?",
+   "options": [
+    "500 N",
+    "400 N",
+    "600 N",
+    "700 N"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: accelerating upward, N - mg = ma, so N = m*(g + a). Step 2: N = 50*(10 + 2) = 600 N. Answer: 600 N — heavier than the usual 500 N.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: from teacher lesson slides (Telegram Desktop)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-116",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "3.9 Universal law of gravitation",
+   "topic": "Gravity scaling with distance",
+   "difficulty": 2,
+   "stem": "The distance between two masses is tripled. What happens to the gravitational force between them?",
+   "options": [
+    "it becomes 3 times larger",
+    "it becomes 9 times smaller",
+    "it becomes 3 times smaller",
+    "it stays the same"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: F = G*m1*m2/d^2 — the force depends on distance squared. Step 2: d -> 3d means d^2 -> 9d^2. Step 3: F -> F/9. Answer: 9 times smaller.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: from teacher lesson slides (Telegram Desktop)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-117",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "3.1 Force",
+   "topic": "Net force opposite directions",
+   "difficulty": 2,
+   "stem": "Forces of 10 N east and 4 N west act on a box. What is the net force?",
+   "options": [
+    "14 N east",
+    "6 N west",
+    "6 N east",
+    "0 N"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: opposite forces subtract: net = 10 - 4 = 6 N. Step 2: the direction follows the larger force — east. Answer: 6 N east.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: from teacher lesson slides (Telegram Desktop)",
+    "keySource": "authored"
+   }
   }
  ]
 }
