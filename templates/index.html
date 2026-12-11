@@ -750,16 +750,19 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
   /* ---------- Stickman animated scenes on subject cards ---------- */
   const SM = '#2fb9ec';
   const GROUND = '<line x1="8" y1="88" x2="212" y2="88" stroke="rgba(255,255,255,.16)" stroke-width="2" stroke-linecap="round"/>';
-  function sitMan(x, hy) {
-    return '<circle class="head-bob" cx="' + x + '" cy="' + hy + '" r="9" fill="' + SM + '"/>'
-      + '<path d="M' + x + ',' + (hy + 9) + ' L' + (x + 2) + ',' + (hy + 30) + ' L' + (x + 20) + ',' + (hy + 30) + ' L' + (x + 20) + ',' + (hy + 50) + '" fill="none" stroke="' + SM + '" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
-      + '<path d="M' + (x + 1) + ',' + (hy + 16) + ' L' + (x + 15) + ',' + (hy + 24) + '" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>';
+  function gridLines() {
+    let g = '';
+    for (let x = 36; x < 360; x += 36) g += '<line x1="' + x + '" y1="0" x2="' + x + '" y2="300" stroke="rgba(255,255,255,.045)" stroke-width="1"/>';
+    for (let y = 36; y < 300; y += 36) g += '<line x1="0" y1="' + y + '" x2="360" y2="' + y + '" stroke="rgba(255,255,255,.045)" stroke-width="1"/>';
+    return g;
   }
   function sceneSVG(id) {
-    const open = '<svg class="scene-anim" viewBox="0 0 220 96" aria-hidden="true" focusable="false">';
+    const open = '<svg class="scene-anim" viewBox="0 0 360 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">';
     if (id === 'physics') {
-      const openFull = '<svg class="scene-anim" viewBox="0 0 360 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">';
-      return openFull
+      return open
+        + '<rect width="360" height="300" fill="#052e22" fill-opacity=".5"/>'
+        + '<ellipse cx="275" cy="95" rx="125" ry="95" fill="#22c55e" opacity=".10"/>'
+        + gridLines()
         + '<path d="M0,300 L0,289 Q60,279 120,287 T240,286 T360,289 L360,300 Z" fill="#14532d"/>'
         + '<path d="M0,300 L0,295 Q90,287 180,292 T360,294 L360,300 Z" fill="#166534" opacity=".85"/>'
         + '<path d="M28,293 q3,-12 8,-16 M37,294 q-2,-10 -6,-15 M70,295 q3,-12 8,-16 M112,294 q2,-11 7,-15 M158,295 q3,-12 8,-16 M205,294 q2,-10 6,-14 M250,295 q3,-11 8,-15 M335,294 q3,-12 8,-16 M346,295 q-2,-10 -6,-14" stroke="#4ade80" stroke-width="2.5" fill="none" stroke-linecap="round"/>'
@@ -778,41 +781,64 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
         + '<path d="M274,252 L258,256 L250,248 M276,254 L264,262 L256,254" stroke="' + SM + '" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
         + '<g transform="rotate(-8 246 250)"><rect x="230" y="238" width="34" height="21" rx="3" fill="#facc15"/><rect class="nt-page" x="246" y="241" width="15" height="15" fill="#fef9c3"/></g>'
         + '</g>'
-        + '<g class="nt-head"><circle cx="278" cy="228" r="13" fill="' + SM + '"/><polygon points="262,225 255,211 265,215 263,202 273,211 277,198 283,211 293,202 292,215 302,211 299,225 288,219 278,221 268,219" fill="#e8e8e8"/></g>'
+        + '<g class="nt-head"><circle cx="278" cy="228" r="13" fill="' + SM + '"/><polygon points="262,225 255,211 265,215 263,202 273,211 277,198 283,211 293,202 292,215 302,211 299,225 288,219 278,221 268,219" fill="#e8e8e8"/><polygon points="264,204 270,192 278,200 286,190 292,200 300,194 297,208 266,208" fill="#facc15"/></g>'
         + '</svg>';
     }
     if (id === 'chemistry') {
-      return open + GROUND
-        + '<circle class="chem-head" cx="58" cy="26" r="9" fill="' + SM + '"/>'
-        + '<polygon points="49,24 45,17 52,20 52,12 58,18 63,12 63,20 70,16 67,24 61,21 55,22" fill="#facc15"/>'
-        + '<circle cx="54" cy="26" r="3.4" fill="none" stroke="#111827" stroke-width="1.6"/><circle cx="63" cy="26" r="3.4" fill="none" stroke="#111827" stroke-width="1.6"/><line x1="57.4" y1="26" x2="59.6" y2="26" stroke="#111827" stroke-width="1.6"/>'
-        + '<path d="M50,52 L66,52 L68,74 L48,74 Z" fill="#f8fafc"/>'
-        + '<path d="M54,74 L50,87 M62,74 L66,87" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
-        + '<path d="M63,56 L84,62" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
-        + '<path d="M52,56 L46,68" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
-        + '<rect x="92" y="42" width="9" height="12" fill="none" stroke="#bae6fd" stroke-width="2"/>'
-        + '<path d="M92,54 L82,80 L110,80 Z" fill="rgba(125,211,252,.18)" stroke="#bae6fd" stroke-width="2" stroke-linejoin="round"/>'
-        + '<path d="M87,68 L105,68 L108,79 L84,79 Z" fill="#38bdf8" opacity=".75"/>'
-        + '<circle class="bubble" cx="94" cy="74" r="2" fill="#e0f2fe"/><circle class="bubble" cx="99" cy="72" r="1.6" fill="#e0f2fe"/><circle class="bubble" cx="90" cy="70" r="1.3" fill="#e0f2fe"/>'
-        + '<polygon class="boom" points="118,28 121,37 130,36 123,42 126,50 118,45 111,50 113,42 106,37 115,37" fill="#fb923c"/>'
-        + '<circle class="smoke" cx="116" cy="30" r="4" fill="#cbd5e1"/><circle class="smoke" cx="124" cy="26" r="3" fill="#cbd5e1"/>'
+      return open
+        + '<rect width="360" height="300" fill="#2e1065" fill-opacity=".5"/>'
+        + '<ellipse cx="185" cy="165" rx="175" ry="120" fill="#8b5cf6" opacity=".13"/>'
+        + gridLines()
+        + '<line x1="20" y1="270" x2="340" y2="270" stroke="rgba(255,255,255,.18)" stroke-width="2"/>'
+        + '<circle class="prop-float" cx="88" cy="118" r="7" fill="#38bdf8"/><circle class="prop-float" cx="104" cy="106" r="5" fill="#f472b6"/><circle class="prop-float" cx="104" cy="131" r="5" fill="#facc15"/><path d="M92,114 L100,109 M93,122 L100,128" stroke="#e2e8f0" stroke-width="2"/>'
+        + '<polygon class="prop-float" points="292,92 306,100 306,116 292,124 278,116 278,100" fill="none" stroke="#f472b6" stroke-width="2.5"/>'
+        + '<g transform="translate(24,14)"><circle class="chem-head" cx="122" cy="152" r="14" fill="' + SM + '"/>'
+        + '<polygon points="108,145 102,132 112,137 112,126 121,135 128,125 129,137 138,131 134,144 125,139 117,141" fill="#facc15"/>'
+        + '<polygon points="112,132 118,121 126,129 134,120 139,131 142,127 140,138 114,138" fill="#facc15"/>'
+        + '<circle cx="117" cy="153" r="5.2" fill="none" stroke="#111827" stroke-width="2"/><circle cx="132" cy="153" r="5.2" fill="none" stroke="#111827" stroke-width="2"/><line x1="122.2" y1="153" x2="126.8" y2="153" stroke="#111827" stroke-width="2"/>'
+        + '<path d="M116,162 q6,4 12,0" stroke="#0c4a6e" stroke-width="2" fill="none" stroke-linecap="round"/>'
+        + '<path d="M102,182 L142,182 L150,252 L94,252 Z" fill="#f8fafc"/>'
+        + '<path d="M116,182 L128,182 L124,212 Z" fill="#38bdf8"/>'
+        + '<path d="M108,252 L102,270 M136,252 L142,270" stroke="' + SM + '" stroke-width="6" stroke-linecap="round"/>'
+        + '<path d="M140,198 L186,214" stroke="' + SM + '" stroke-width="6" stroke-linecap="round"/>'
+        + '<path d="M104,198 L94,228" stroke="' + SM + '" stroke-width="6" stroke-linecap="round"/>'
+        + '</g>'
+        + '<ellipse cx="207" cy="220" rx="34" ry="30" fill="#38bdf8" opacity=".16"/>'
+        + '<rect x="201" y="172" width="13" height="18" fill="none" stroke="#bae6fd" stroke-width="2.5"/>'
+        + '<path d="M201,190 L182,250 L233,250 Z" fill="rgba(125,211,252,.18)" stroke="#bae6fd" stroke-width="2.5" stroke-linejoin="round"/>'
+        + '<path d="M190,220 L225,220 L231,248 L184,248 Z" fill="#38bdf8" opacity=".8"/>'
+        + '<circle class="bubble" cx="200" cy="238" r="3" fill="#e0f2fe"/><circle class="bubble" cx="208" cy="232" r="2.4" fill="#e0f2fe"/><circle class="bubble" cx="196" cy="226" r="2" fill="#e0f2fe"/>'
+        + '<polygon class="boom" points="252,132 257,145 271,143 261,153 266,166 254,157 243,166 246,153 236,144 249,144" fill="#fb923c"/>'
+        + '<circle class="smoke" cx="214" cy="158" r="5" fill="#cbd5e1"/><circle class="smoke" cx="224" cy="150" r="4" fill="#cbd5e1"/>'
+        + '<rect x="288" y="238" width="64" height="9" rx="2" fill="#92400e"/>'
+        + '<rect x="296" y="208" width="11" height="32" rx="5" fill="rgba(186,230,253,.25)" stroke="#bae6fd" stroke-width="1.6"/><path d="M297,224 L306,224 L306,238 L297,238 Z" fill="#f472b6"/>'
+        + '<rect x="316" y="208" width="11" height="32" rx="5" fill="rgba(186,230,253,.25)" stroke="#bae6fd" stroke-width="1.6"/><path d="M317,230 L326,230 L326,238 L317,238 Z" fill="#38bdf8"/>'
+        + '<rect x="336" y="208" width="11" height="32" rx="5" fill="rgba(186,230,253,.25)" stroke="#bae6fd" stroke-width="1.6"/><path d="M337,220 L346,220 L346,238 L337,238 Z" fill="#a78bfa"/>'
         + '</svg>';
     }
     if (id === 'algebra') {
       return open
+        + '<rect width="360" height="300" fill="#1e1b4b" fill-opacity=".5"/>'
+        + '<ellipse cx="180" cy="150" rx="175" ry="120" fill="#6366f1" opacity=".14"/>'
+        + gridLines()
         + '<defs>'
-        + '<clipPath id="algClip1"><rect x="18" y="14" width="0" height="16"/></clipPath>'
-        + '<clipPath id="algClip2"><rect x="18" y="32" width="0" height="16"/></clipPath>'
-        + '<clipPath id="algClip3"><rect x="18" y="50" width="0" height="16"/></clipPath>'
+        + '<clipPath id="algClip1"><rect x="66" y="100" width="0" height="18"/></clipPath>'
+        + '<clipPath id="algClip2"><rect x="66" y="124" width="0" height="18"/></clipPath>'
+        + '<clipPath id="algClip3"><rect x="66" y="148" width="0" height="18"/></clipPath>'
         + '</defs>'
-        + GROUND
-        + '<rect x="10" y="6" width="132" height="72" rx="6" fill="#17352a" stroke="#2f5d46" stroke-width="2"/>'
-        + '<g clip-path="url(#algClip1)"><text x="20" y="26" font-family="Arial" font-size="11" fill="#e8f5e9">aₙ = a₁+(n−1)d</text></g>'
-        + '<g clip-path="url(#algClip2)"><text x="20" y="44" font-family="Arial" font-size="11" fill="#e8f5e9">Sₙ = n(a₁+aₙ)/2</text></g>'
-        + '<g clip-path="url(#algClip3)"><text x="20" y="62" font-family="Arial" font-size="11" fill="#e8f5e9">x²+y²=r²</text></g>'
-        + '<path class="ul1" d="M20,30 H116" stroke="#a7f3d0" stroke-width="1.6" fill="none"/>'
-        + '<path class="ul2" d="M20,48 H118" stroke="#a7f3d0" stroke-width="1.6" fill="none"/>'
-        + '<path class="ul3" d="M20,66 H82" stroke="#a7f3d0" stroke-width="1.6" fill="none"/>'
+        + '<g transform="translate(10,52)"><rect x="58" y="92" width="150" height="104" rx="8" fill="#0f2e23" stroke="#2f5d46" stroke-width="2"/>'
+        + '<g clip-path="url(#algClip1)"><text x="70" y="116" font-family="Arial" font-size="13" fill="#e8f5e9">aₙ = a₁+(n−1)d</text></g>'
+        + '<g clip-path="url(#algClip2)"><text x="70" y="140" font-family="Arial" font-size="13" fill="#e8f5e9">Sₙ = n(a₁+aₙ)/2</text></g>'
+        + '<g clip-path="url(#algClip3)"><text x="70" y="164" font-family="Arial" font-size="13" fill="#e8f5e9">x²+y²=r²</text></g>'
+        + '<path class="ul1" d="M70,121 H174" stroke="#a7f3d0" stroke-width="1.8" fill="none"/>'
+        + '<path class="ul2" d="M70,145 H182" stroke="#a7f3d0" stroke-width="1.8" fill="none"/>'
+        + '<path class="ul3" d="M70,169 H136" stroke="#a7f3d0" stroke-width="1.8" fill="none"/>'
+        + '<text class="prop-float" x="218" y="86" font-family="Arial" font-size="14" fill="#a5b4fc">a²+b²=c²</text>'
+        + '<path d="M232,150 L232,104 M232,150 L272,150 M232,142 C246,132 258,118 268,106" stroke="#7dd3fc" stroke-width="2" fill="none"/>'
+        + '<path class="prop-float" d="M252,196 L276,204 L276,224 L252,216 Z M252,196 L262,186 L286,194 L276,204 M262,186 L262,206" stroke="#c4b5fd" stroke-width="2" fill="none"/>'
+        + '<text class="prop-float" x="42" y="140" font-family="Arial" font-size="20" fill="#fda4af">÷</text>'
+        + '<text class="prop-float" x="46" y="206" font-family="Arial" font-size="18" fill="#fca5a5">×</text>'
+        + '<text class="prop-float" x="300" y="120" font-family="Arial" font-size="15" fill="#7dd3fc">√x</text>'
         + '<g class="alg-man">'
         + '<line class="leg-l" x1="0" y1="-9" x2="-5" y2="0" stroke="' + SM + '" stroke-width="4" stroke-linecap="round"/>'
         + '<line class="leg-r" x1="0" y1="-9" x2="6" y2="0" stroke="' + SM + '" stroke-width="4" stroke-linecap="round"/>'
@@ -820,50 +846,81 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
         + '<circle cx="0" cy="-31" r="7.5" fill="' + SM + '"/>'
         + '<line x1="0" y1="-20" x2="-7" y2="-10" stroke="' + SM + '" stroke-width="4" stroke-linecap="round"/>'
         + '<g class="alg-arm"><line x1="0" y1="-20" x2="6" y2="-14" stroke="' + SM + '" stroke-width="4" stroke-linecap="round"/><circle cx="7" cy="-13" r="1.9" fill="#ffffff"/></g>'
-        + '</g>'
+        + '</g></g>'
+        + '<line x1="20" y1="272" x2="340" y2="272" stroke="rgba(255,255,255,.14)" stroke-width="2"/>'
         + '</svg>';
     }
     if (id === 'biology') {
-      return open + GROUND
-        + '<path id="bioFlight" d="M158,30 C176,12 204,16 198,36 C193,52 164,50 156,38 C151,30 153,27 158,30" fill="none" stroke="none"/>'
-        + '<ellipse cx="118" cy="88" rx="24" ry="5" fill="#6d4c2f"/>'
-        + '<g class="sprout"><path d="M118,88 L118,62" stroke="#4ade80" stroke-width="3.5" fill="none" stroke-linecap="round"/>'
-        + '<ellipse cx="106" cy="54" rx="11" ry="5.5" fill="#4ade80" transform="rotate(-32 106 54)"/><ellipse cx="130" cy="54" rx="11" ry="5.5" fill="#22c55e" transform="rotate(32 130 54)"/></g>'
-        + '<circle class="head-bob" cx="62" cy="30" r="8.5" fill="' + SM + '"/>'
-        + '<path d="M62,39 L62,62 M62,62 L54,87 M62,62 L70,87" stroke="' + SM + '" stroke-width="5" fill="none" stroke-linecap="round"/>'
-        + '<path d="M63,46 L88,52" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
-        + '<rect x="88" y="44" width="16" height="12" rx="2" fill="#7dd3fc"/><path d="M104,48 L114,54" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>'
-        + '<circle class="drip" cx="112" cy="58" r="2" fill="#7dd3fc"/><circle class="drip" cx="116" cy="58" r="2" fill="#7dd3fc"/><circle class="drip" cx="108" cy="58" r="2" fill="#7dd3fc"/>'
-        + '<g class="butterfly"><ellipse class="wing-l" cx="168" cy="30" rx="10" ry="6" fill="#f472b6" opacity=".9" transform="rotate(-18 168 30)"/><ellipse class="wing-r" cx="184" cy="30" rx="10" ry="6" fill="#f472b6" opacity=".9" transform="rotate(18 184 30)"/><line x1="176" y1="24" x2="176" y2="38" stroke="#fbcfe8" stroke-width="2.5" stroke-linecap="round"/></g>'
+      return open
+        + '<rect width="360" height="300" fill="#052e16" fill-opacity=".5"/>'
+        + '<ellipse cx="180" cy="170" rx="175" ry="125" fill="#22c55e" opacity=".12"/>'
+        + gridLines()
+        + '<path id="bioFlight" d="M60,84 C140,44 260,52 300,92 C322,114 262,142 202,122 C152,106 122,96 60,84" fill="none" stroke="none"/>'
+        + '<ellipse cx="198" cy="270" rx="125" ry="17" fill="#4a2f1d"/>'
+        + '<path d="M60,272 Q120,262 190,268 T330,270 L330,278 Q190,286 60,280 Z" fill="#5d3a22"/>'
+        + '<g class="sprout"><path d="M210,268 L210,206" stroke="#4ade80" stroke-width="5" fill="none" stroke-linecap="round"/>'
+        + '<ellipse cx="192" cy="196" rx="19" ry="9" fill="#4ade80" transform="rotate(-32 192 196)"/><ellipse cx="230" cy="196" rx="19" ry="9" fill="#22c55e" transform="rotate(32 230 196)"/><ellipse cx="210" cy="182" rx="12" ry="7" fill="#86efac" transform="rotate(-8 210 182)"/></g>'
+        + '<g stroke="#16a34a" stroke-width="3" fill="none" stroke-linecap="round"><path d="M88,268 L88,238"/><path d="M312,268 L312,244"/></g>'
+        + '<ellipse cx="76" cy="230" rx="11" ry="5.5" fill="#16a34a" transform="rotate(-30 76 230)"/><ellipse cx="101" cy="232" rx="11" ry="5.5" fill="#22c55e" transform="rotate(28 101 232)"/>'
+        + '<ellipse cx="300" cy="236" rx="10" ry="5" fill="#16a34a" transform="rotate(-28 300 236)"/><ellipse cx="324" cy="238" rx="10" ry="5" fill="#22c55e" transform="rotate(26 324 238)"/>'
+        + '<g class="prop-float"><circle cx="288" cy="118" r="6" fill="#f472b6"/><circle cx="288" cy="102" r="3.2" fill="#f9a8d4"/><circle cx="302" cy="110" r="3.2" fill="#f9a8d4"/><circle cx="302" cy="126" r="3.2" fill="#f9a8d4"/><circle cx="288" cy="134" r="3.2" fill="#f9a8d4"/><circle cx="274" cy="126" r="3.2" fill="#f9a8d4"/><circle cx="274" cy="110" r="3.2" fill="#f9a8d4"/></g>'
+        + '<g class="prop-float"><circle cx="118" cy="98" r="5" fill="#f472b6"/><circle cx="118" cy="85" r="2.8" fill="#f9a8d4"/><circle cx="130" cy="92" r="2.8" fill="#f9a8d4"/><circle cx="130" cy="105" r="2.8" fill="#f9a8d4"/><circle cx="118" cy="112" r="2.8" fill="#f9a8d4"/><circle cx="106" cy="105" r="2.8" fill="#f9a8d4"/><circle cx="106" cy="92" r="2.8" fill="#f9a8d4"/></g>'
+        + '<circle class="head-bob" cx="102" cy="168" r="11" fill="' + SM + '"/>'
+        + '<path d="M102,179 L102,226 M102,226 L92,268 M102,226 L112,268" stroke="' + SM + '" stroke-width="6" fill="none" stroke-linecap="round"/>'
+        + '<path d="M103,190 L140,202" stroke="' + SM + '" stroke-width="6" stroke-linecap="round"/>'
+        + '<rect x="140" y="190" width="24" height="17" rx="3" fill="#7dd3fc"/><path d="M164,196 L182,208" stroke="#7dd3fc" stroke-width="4" stroke-linecap="round"/>'
+        + '<circle class="drip" cx="188" cy="214" r="2.6" fill="#7dd3fc"/><circle class="drip" cx="196" cy="216" r="2.6" fill="#7dd3fc"/><circle class="drip" cx="182" cy="218" r="2.6" fill="#7dd3fc"/>'
+        + '<g class="butterfly"><ellipse class="wing-l" cx="-10" cy="0" rx="11" ry="6.5" fill="#f472b6" opacity=".9" transform="rotate(-18 -10 0)"/><ellipse class="wing-r" cx="10" cy="0" rx="11" ry="6.5" fill="#f472b6" opacity=".9" transform="rotate(18 10 0)"/><line x1="0" y1="-7" x2="0" y2="8" stroke="#fbcfe8" stroke-width="2.5" stroke-linecap="round"/></g>'
         + '</svg>';
     }
     if (id === 'kazakh') {
-      return open + GROUND
-        + sitMan(62, 36)
-        + '<g transform="rotate(-6 86 66)"><rect x="74" y="58" width="26" height="16" rx="2" fill="#f5f5f5"/><rect class="page-flip" x="87" y="60" width="11" height="12" fill="#fde68a"/></g>'
-        + '<text class="float-letter" x="104" y="44" font-family="Arial" font-size="17" fill="#facc15">ә</text>'
-        + '<text class="float-letter" x="122" y="34" font-family="Arial" font-size="17" fill="#2fb9ec">ғ</text>'
-        + '<text class="float-letter" x="140" y="46" font-family="Arial" font-size="17" fill="#f8fafc">қ</text>'
+      return open
+        + '<rect width="360" height="300" fill="#431407" fill-opacity=".5"/>'
+        + '<ellipse cx="180" cy="165" rx="175" ry="120" fill="#ea580c" opacity=".14"/>'
+        + gridLines()
+        + '<line x1="20" y1="272" x2="340" y2="272" stroke="rgba(255,255,255,.14)" stroke-width="2"/>'
+        + '<rect x="64" y="120" width="26" height="72" rx="6" fill="#78350f"/>'
+        + '<g transform="translate(16,14)"><circle class="head-bob" cx="150" cy="148" r="13" fill="' + SM + '"/>'
+        + '<path d="M150,161 L150,212 M150,212 L138,240 M150,212 L164,240" stroke="' + SM + '" stroke-width="6" fill="none" stroke-linecap="round"/>'
+        + '<path d="M151,178 L176,206 M149,178 L168,208" stroke="' + SM + '" stroke-width="5" fill="none" stroke-linecap="round"/>'
+        + '<rect x="52" y="238" width="256" height="11" rx="3" fill="#78350f"/><rect x="66" y="249" width="10" height="23" fill="#451a03"/><rect x="284" y="249" width="10" height="23" fill="#451a03"/>'
+        + '<g transform="rotate(-4 192 230)"><rect x="166" y="218" width="52" height="24" rx="3" fill="#f5f5f5"/><rect class="page-flip" x="192" y="221" width="24" height="18" fill="#fde68a"/><line x1="192" y1="219" x2="192" y2="241" stroke="#d6d3d1" stroke-width="2"/></g>'
+        + '</g>'
+        + '<rect x="258" y="232" width="44" height="8" rx="2" fill="#b91c1c"/><rect x="261" y="224" width="38" height="8" rx="2" fill="#1d4ed8"/><rect x="265" y="216" width="32" height="8" rx="2" fill="#d97706"/>'
+        + '<text class="float-letter" x="228" y="150" font-family="Arial" font-size="27" fill="#facc15">ә</text>'
+        + '<text class="float-letter" x="262" y="122" font-family="Arial" font-size="24" fill="#7dd3fc">ғ</text>'
+        + '<text class="float-letter" x="292" y="156" font-family="Arial" font-size="27" fill="#f8fafc">қ</text>'
+        + '<rect class="prop-float" x="76" y="128" width="10" height="10" fill="none" stroke="#facc15" stroke-width="2" transform="rotate(45 81 133)"/>'
+        + '<rect class="prop-float" x="312" y="196" width="10" height="10" fill="none" stroke="#facc15" stroke-width="2" transform="rotate(45 317 201)"/>'
         + '</svg>';
     }
     if (id === 'history') {
-      return open + GROUND
-        + '<circle class="sun" cx="184" cy="20" r="9" fill="#facc15" opacity=".85"/>'
-        + '<circle class="head-bob" cx="64" cy="30" r="8.5" fill="' + SM + '"/>'
-        + '<path d="M58,24 L70,24" stroke="#78350f" stroke-width="3" stroke-linecap="round"/>'
-        + '<path d="M64,39 L64,62 M64,62 L56,87 M64,62 L72,87" stroke="' + SM + '" stroke-width="5" fill="none" stroke-linecap="round"/>'
-        + '<path d="M65,46 L86,44" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
-        + '<line x1="88" y1="88" x2="88" y2="14" stroke="#a16207" stroke-width="3.5" stroke-linecap="round"/>'
-        + '<circle cx="88" cy="12" r="3.5" fill="#facc15"/>'
-        + '<path class="flag-wave" d="M88,18 L120,25 L88,34 Z" fill="#d97706"/>'
-        + '<polygon points="142,88 166,88 154,64" fill="#b45309" opacity=".9"/>'
-        + '<path d="M150,88 L158,88 L154,74 Z" fill="#451a03"/>'
+      return open
+        + '<rect width="360" height="300" fill="#422006" fill-opacity=".5"/>'
+        + '<ellipse cx="240" cy="120" rx="170" ry="115" fill="#ca8a04" opacity=".12"/>'
+        + gridLines()
+        + '<circle class="sun" cx="302" cy="82" r="17" fill="#facc15"/><circle cx="302" cy="82" r="27" fill="#facc15" opacity=".18"/>'
+        + '<path d="M58,52 a19,19 0 1,0 20,38 a15,15 0 1,1 -20,-38" fill="#e7e5e4" opacity=".85"/>'
+        + '<path d="M0,272 Q120,250 240,264 T360,260 L360,300 L0,300 Z" fill="#3f3722"/>'
+        + '<path d="M0,286 Q140,270 360,282 L360,300 L0,300 Z" fill="#292524"/>'
+        + '<path d="M232,266 C232,222 254,202 278,202 C302,202 324,222 324,266 Z" fill="#d6c7a8"/>'
+        + '<path d="M240,238 C260,230 296,230 316,238" stroke="#a16207" stroke-width="4" fill="none"/>'
+        + '<path d="M266,266 L266,238 L290,238 L290,266 Z" fill="#451a03"/>'
+        + '<path d="M232,266 L324,266" stroke="#a16207" stroke-width="3"/>'
+        + '<circle class="head-bob" cx="108" cy="152" r="11" fill="' + SM + '"/>'
+        + '<path d="M100,144 L116,144" stroke="#78350f" stroke-width="4" stroke-linecap="round"/>'
+        + '<path d="M108,163 L108,220 M108,220 L97,266 M108,220 L119,266" stroke="' + SM + '" stroke-width="6" fill="none" stroke-linecap="round"/>'
+        + '<path d="M109,178 L134,172" stroke="' + SM + '" stroke-width="6" stroke-linecap="round"/>'
+        + '<path d="M100,178 L92,204" stroke="' + SM + '" stroke-width="6" stroke-linecap="round"/>'
+        + '<line x1="136" y1="268" x2="136" y2="118" stroke="#a16207" stroke-width="4" stroke-linecap="round"/>'
+        + '<circle cx="136" cy="115" r="4.5" fill="#facc15"/>'
+        + '<g class="flag-wave"><path d="M136,126 L192,138 L136,154 Z" fill="#38bdf8"/><circle cx="154" cy="139" r="5" fill="#facc15"/><path d="M154,139 L164,139 M154,139 L160,133 M154,145 L160,145" stroke="#facc15" stroke-width="1.6"/></g>'
         + '</svg>';
     }
     return '';
   }
 
-  /* ---------- GSAP card scene engine (visible-only, exam-pause, reduced-motion aware) ---------- */
+/* ---------- GSAP card scene engine (visible-only, exam-pause, reduced-motion aware) ---------- */
   let sceneEntries = [];
   let sceneNavigating = false;
   function refreshScenes() {
@@ -886,33 +943,33 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
     const legsOff = () => { legs.pause(); armBob.pause(); gsap.to([legL, legR], { rotation: 0, duration: .15, overwrite: 'auto' }); };
     const clips = [q('#algClip1 rect'), q('#algClip2 rect'), q('#algClip3 rect')];
     const lines = [q('.ul1'), q('.ul2'), q('.ul3')];
-    const widths = [96, 100, 62];
-    const ys = [38, 56, 74];
+    const widths = [104, 112, 66];
+    const ys = [128, 152, 176];
     const tl = gsap.timeline({ repeat: -1, paused: true, defaults: { ease: 'none' } });
-    tl.set(man, { x: 12, y: ys[0] })
+    tl.set(man, { x: 60, y: ys[0] })
       .set(clips, { attr: { width: 0 } })
       .set(lines, { drawSVG: '0%' });
     widths.forEach((w, i) => {
       if (i > 0) tl.to(man, { y: ys[i], duration: .35, ease: 'power2.out' });
       tl.call(legsOn);
       const at = 'w' + i;
-      tl.to(man, { x: 12 + w, duration: 2.2 }, at)
+      tl.to(man, { x: 60 + w, duration: 2.2 }, at)
         .fromTo(clips[i], { attr: { width: 0 } }, { attr: { width: w }, duration: 2.2 }, at)
         .fromTo(lines[i], { drawSVG: '0%' }, { drawSVG: '100%', duration: 2.2 }, at);
       tl.call(legsOff);
       if (i < 2) {
         tl.call(legsOn);
-        tl.to(man, { x: 12, duration: 1.3 });
+        tl.to(man, { x: 60, duration: 1.3 });
         tl.call(legsOff);
       }
     });
     tl.to({}, { duration: 1.4 });
     tl.call(legsOn);
-    tl.to(man, { x: 12, y: ys[0], duration: 1.4 }, 'erase')
+    tl.to(man, { x: 60, y: ys[0], duration: 1.4 }, 'erase')
       .to(clips, { attr: { width: 0 }, duration: .7, stagger: .12 }, 'erase')
       .to(lines, { drawSVG: '0%', duration: .7, stagger: .12 }, 'erase');
     tl.call(legsOff);
-    gsap.set(man, { x: 12, y: ys[0] });
+    gsap.set(man, { x: 60, y: ys[0], scale: 1.3, transformOrigin: '50% 100%' });
     return { play: [tl], pause: [tl, legs, armBob] };
   }
   function buildPhysicsScene(card) {
@@ -1005,6 +1062,11 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
       let built = null;
       try { built = b(card); } catch (e) { built = null; }
       if (!built) return;
+      const props = card.querySelectorAll('.prop-float');
+      if (props.length) {
+        const floatTw = gsap.to(props, { y: -7, duration: 1.6, yoyo: true, repeat: -1, ease: 'sine.inOut', stagger: .35, paused: true });
+        built.play.push(floatTw); built.pause.push(floatTw);
+      }
       const entry = { card: card, play: built.play, pause: built.pause, visible: false, pressed: false };
       sceneEntries.push(entry);
       card.addEventListener('pointerdown', () => { entry.pressed = true; refreshScenes(); });
@@ -1060,7 +1122,7 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
           <h2 class="card-name">${esc(s.name)}</h2>
           <p class="card-sub">${esc(s.nameEn)} · 9 класс</p>
         </span>
-        <span class="card-scene${s.id === 'physics' ? ' card-scene--full' : ''}" aria-hidden="true">${sceneSVG(s.id)}</span>
+        <span class="card-scene card-scene--full" aria-hidden="true">${sceneSVG(s.id)}</span>
         <span class="card-foot">
           <span class="bar"><i data-pct="${pct}"></i></span>
           <span class="meta-row"><span class="tag exam">${esc(humanDate(s.exam))}</span><span>${esc(daysLabel(s.exam))}</span></span>
