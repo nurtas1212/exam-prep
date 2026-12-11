@@ -107,7 +107,7 @@
    "chapter": "Arithmetic sequence",
    "topic": "Arithmetic sequence",
    "difficulty": 2,
-   "stem": "(an) is an arithmetic sequence with a11 = 8 and a20 = 35. Find a3?",
+   "stem": "(a_n) is an arithmetic sequence with a11 = 8 and a20 = 35. Find a3?",
    "options": [
     "22",
     "-26",
@@ -182,7 +182,7 @@
    "chapter": "Sequences (general term / sum)",
    "topic": "Sequences (general term / sum)",
    "difficulty": 2,
-   "stem": "If a1 = 1 and an = 2 + an-1, the sum of the first four terms is",
+   "stem": "If a1 = 1 and a_n = 2 + a_n-1, the sum of the first four terms is",
    "options": [
     "13",
     "10",
@@ -232,7 +232,7 @@
    "chapter": "Arithmetic sequence",
    "topic": "Arithmetic sequence",
    "difficulty": 2,
-   "stem": "(an) is an arithmetic sequence with a1 = 5, a5 = 45. Find the common difference.",
+   "stem": "(a_n) is an arithmetic sequence with a1 = 5, a5 = 45. Find the common difference.",
    "options": [
     "8",
     "12",
@@ -257,7 +257,7 @@
    "chapter": "Arithmetic sequence",
    "topic": "Arithmetic sequence",
    "difficulty": 2,
-   "stem": "(an) is an arithmetic sequence with a1 = −1 and common difference is 9. Which term of this sequence is 80?",
+   "stem": "(a_n) is an arithmetic sequence with a1 = −1 and common difference is 9. Which term of this sequence is 80?",
    "options": [
     "11th",
     "10th",
@@ -307,7 +307,7 @@
    "chapter": "Geometric sequence",
    "topic": "Geometric sequence",
    "difficulty": 2,
-   "stem": "(bn) is a geometric sequence with b1 = 2,q = 3. Find b4.",
+   "stem": "(b_n) is a geometric sequence with b1 = 2,q = 3. Find b4.",
    "options": [
     "18",
     "164",
@@ -485,7 +485,7 @@
    "chapter": "Sequences (general term / sum)",
    "topic": "Sequences (general term / sum)",
    "difficulty": 2,
-   "stem": "Given the sequence with general term an = (−1)n + 3, find a1, a5, a42?",
+   "stem": "Given the sequence with general term a_n = (−1)n + 3, find a1, a5, a42?",
    "options": [
     "a1=2; a5=8; a42=-39",
     "a1=2; a5= -2; a42=-39",
@@ -533,7 +533,7 @@
    "chapter": "Arithmetic sequence",
    "topic": "Arithmetic sequence",
    "difficulty": 2,
-   "stem": "6, 1, -4 are the first three terms of an arithmetic sequence (an). Find 5th term.",
+   "stem": "6, 1, -4 are the first three terms of an arithmetic sequence (a_n). Find 5th term.",
    "options": [
     "25",
     "-14",
@@ -581,7 +581,7 @@
    "chapter": "Geometric sequence",
    "topic": "Geometric sequence",
    "difficulty": 2,
-   "stem": "bn is geometric sequence with b4 = 12 and q = 1/3. Find b1.",
+   "stem": "b_n is geometric sequence with b4 = 12 and q = 1/3. Find b1.",
    "options": [
     "36",
     "108",
@@ -629,7 +629,7 @@
    "chapter": "Geometric sequence",
    "topic": "Geometric sequence",
    "difficulty": 2,
-   "stem": "For the geometric sequence (bn), where b1 = −3/2 and q =2, find the sum of first 4 terms (S4)",
+   "stem": "For the geometric sequence (b_n), where b1 = −3/2 and q =2, find the sum of first 4 terms (S4)",
    "options": [
     "45/2",
     "−45/2",
@@ -701,7 +701,7 @@
    "chapter": "Sequences (general term / sum)",
    "topic": "Sequences (general term / sum)",
    "difficulty": 2,
-   "stem": "Given a5 = 6 and (n+2)an−1 = 3an , for n≥2, find a3.",
+   "stem": "Given a5 = 6 and (n+2)a_n−1 = 3an , for n≥2, find a3.",
    "options": [
     "18/7",
     "9/7",
@@ -869,7 +869,7 @@
    "chapter": "Arithmetic sequence",
    "topic": "Arithmetic sequence",
    "difficulty": 2,
-   "stem": "Given an arithmetic sequence (an) with a5 = 14, find a10 = 34. Find the common difference.",
+   "stem": "Given an arithmetic sequence (a_n) with a5 = 14, find a10 = 34. Find the common difference.",
    "options": [
     "4",
     "20",
@@ -941,7 +941,7 @@
    "chapter": "Sequences (general term / sum)",
    "topic": "Sequences (general term / sum)",
    "difficulty": 2,
-   "stem": "Given the sequence with general term an = (−1)n + 5, find a1, a5, a42?",
+   "stem": "Given the sequence with general term a_n = (−1)n + 5, find a1, a5, a42?",
    "options": [
     "a1 = 4; a5 = 6; a42 = 47",
     "a1 = 4; a5 = 4; a42 = 6",
@@ -989,7 +989,7 @@
    "chapter": "Arithmetic sequence",
    "topic": "Arithmetic sequence",
    "difficulty": 2,
-   "stem": "−8,−3,2 are the first three terms of an arithmetic sequence (an). Find 5th term.",
+   "stem": "−8,−3,2 are the first three terms of an arithmetic sequence (a_n). Find 5th term.",
    "options": [
     "12",
     "-14",
@@ -1013,7 +1013,7 @@
    "chapter": "Geometric sequence",
    "topic": "Geometric sequence",
    "difficulty": 2,
-   "stem": "(bn) is a geometric sequence with b1 = 4,q = 2. Find b4.",
+   "stem": "(b_n) is a geometric sequence with b1 = 4,q = 2. Find b4.",
    "options": [
     "32",
     "23",
@@ -1037,7 +1037,7 @@
    "chapter": "Geometric sequence",
    "topic": "Geometric sequence",
    "difficulty": 2,
-   "stem": "bn is geometric sequence with b4 = 6 and q = 1/4. Find b1.",
+   "stem": "b_n is geometric sequence with b4 = 6 and q = 1/4. Find b1.",
    "options": [
     "1536",
     "96",
@@ -1085,7 +1085,7 @@
    "chapter": "Geometric sequence",
    "topic": "Geometric sequence",
    "difficulty": 2,
-   "stem": "For the geometric sequence (bn), where b1 = 1/3 and q = −1/2 , find the sum of first five terms (S5).",
+   "stem": "For the geometric sequence (b_n), where b1 = 1/3 and q = −1/2 , find the sum of first five terms (S5).",
    "options": [
     "13/48",
     "11/48",
@@ -1157,7 +1157,7 @@
    "chapter": "Sequences (general term / sum)",
    "topic": "Sequences (general term / sum)",
    "difficulty": 2,
-   "stem": "Given a5 = 12 and (n + 3)an−1 = 2an , for n ≥ 2, find a3.",
+   "stem": "Given a5 = 12 and (n + 3)a_n−1 = 2an , for n ≥ 2, find a3.",
    "options": [
     "18/7",
     "6/7",
@@ -1327,10 +1327,10 @@
    "difficulty": 2,
    "stem": "Find general term of sequence 1, 0, 1, 0, 1, …",
    "options": [
-    "an = n − 1",
-    "an = n0 + 1",
-    "an = (−1)n + 1",
-    "an = ((−1)^(n+1) + 1) / 2"
+    "a_n = n − 1",
+    "a_n = n0 + 1",
+    "a_n = (−1)n + 1",
+    "a_n = ((−1)^(n+1) + 1) / 2"
    ],
    "answers": [
     3
@@ -1493,7 +1493,7 @@
    "chapter": "Geometric sequence",
    "topic": "Geometric sequence",
    "difficulty": 2,
-   "stem": "Sum of n terms of geometric sequence is given by formula Sn = 2(3n − 1), find 4th term of this sequence.",
+   "stem": "Sum of n terms of geometric sequence is given by formula S_n = 2(3n − 1), find 4th term of this sequence.",
    "options": [
     "108",
     "36",
@@ -1517,7 +1517,7 @@
    "chapter": "Arithmetic sequence",
    "topic": "Arithmetic sequence",
    "difficulty": 2,
-   "stem": "Sum of n terms of arithmetic sequence is given by formula Sn = 2n2 + n, find common difference of this sequence.",
+   "stem": "Sum of n terms of arithmetic sequence is given by formula S_n = 2n2 + n, find common difference of this sequence.",
    "options": [
     "3",
     "4",
@@ -1661,7 +1661,7 @@
    "chapter": "Sequences (general term / sum)",
    "topic": "Sequences (general term / sum)",
    "difficulty": 2,
-   "stem": "For sequence with general term an+2 = 5 ∙ an+1 − 2 ∙ an and a1 = 1, a2 = 2, then find 5th term of sequence.",
+   "stem": "For sequence with general term a_n+2 = 5 ∙ a_n+1 − 2 ∙ an and a1 = 1, a2 = 2, then find 5th term of sequence.",
    "options": [
     "164",
     "186",

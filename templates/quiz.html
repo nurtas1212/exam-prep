@@ -314,6 +314,9 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
 .guide-box td,.guide-box th{border:1px solid var(--line);padding:5px 10px;text-align:left}
 .guide-box h3{margin:18px 0 6px}
 .guide-box p,.guide-box li{line-height:1.55}
+.frac{display:inline-flex;flex-direction:column;text-align:center;vertical-align:middle;margin:0 .1em;font-size:.92em}
+.frac .num{border-bottom:1.5px solid currentColor;padding:0 .35em;line-height:1.2}
+.frac .den{padding:0 .35em;line-height:1.2}
 .option.correct,.option.wrong,.option.missed{animation:optReveal .34s ease}
 .btn:focus-visible,.option:focus-visible,.palette button:focus-visible,.subject-link:focus-visible,.chip:focus-visible{outline:3px solid var(--accent); outline-offset:2px}
 .result-unlocks{margin-top:14px; border-top:1px solid var(--line); padding-top:14px}
@@ -1513,7 +1516,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
   }
 
   function fmtMath(s) {
-    return String(s).replace(/\b(S|a|b|c|d|x|y|z|A|B|C|D|X|Y|Z)(\d{1,2})\b/g, '$1<sub>$2</sub>').replace(/\^(\d{1,2})/g, '<sup>$1</sup>');
+    return String(s).replace(/([A-Za-z])_(\d{1,2}|[a-zA-Z])/g, '$1<sub>$2</sub>').replace(/\b(S|a|b|c|d|x|y|z|A|B|C|D|X|Y|Z)(\d{1,2})\b/g, '$1<sub>$2</sub>').replace(/\^(\d{1,2})/g, '<sup>$1</sup>').replace(/(\d+)\s*\/\s*(\d+)/g, '<span class="frac"><span class="num">$1</span><span class="den">$2</span></span>');
   }
   function renderQuiz() {
     if (!session) return;
