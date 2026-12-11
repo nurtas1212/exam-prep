@@ -1,11 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="460" height="300" viewBox="0 0 460 300">
 <rect width="460" height="300" fill="#ffffff"/>
-<line x1="60" y1="250" x2="420" y2="250" stroke="#111" stroke-width="2"/>
-<line x1="60" y1="250" x2="60" y2="30" stroke="#111" stroke-width="2"/>
-<polygon points="60,250 420,70 420,250" fill="#bcd7ff" stroke="#2456a6" stroke-width="2"/>
-<text x="400" y="52" font-family="Arial" font-size="18" fill="#111">16 m/s</text>
-<text x="380" y="272" font-family="Arial" font-size="18" fill="#111">8 s</text>
-<text x="18" y="45" font-family="Arial" font-size="18" fill="#111">v</text>
-<text x="425" y="255" font-family="Arial" font-size="18" fill="#111">t</text>
-<text x="150" y="170" font-family="Arial" font-size="15" fill="#2456a6">v grows linearly</text>
+<line x1="70" y1="240" x2="70" y2="42" stroke="#111" stroke-width="2.5"/>
+<polygon points="70,32 64,48 76,48" fill="#111"/>
+<line x1="70" y1="240" x2="418" y2="240" stroke="#111" stroke-width="2.5"/>
+<polygon points="428,240 412,234 412,246" fill="#111"/>
+<text x="54" y="38" font-family="Arial" font-size="19" fill="#111">v</text>
+<text x="436" y="246" font-family="Arial" font-size="19" fill="#111">t</text>
+<polygon points="70,240 380,80 380,240" fill="#bcd7ff" stroke="#2456a6" stroke-width="2.5"/>
+<line x1="62" y1="80" x2="70" y2="80" stroke="#111" stroke-width="2.5"/>
+<line x1="380" y1="240" x2="380" y2="250" stroke="#111" stroke-width="2.5"/>
+<line x1="70" y1="80" x2="380" y2="80" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="60" y="86" font-family="Arial" font-size="16" fill="#111" text-anchor="end">16 m/s</text>
+<text x="380" y="268" font-family="Arial" font-size="16" fill="#111" text-anchor="middle">8 s</text>
+<text x="398" y="84" font-family="Arial" font-size="15" fill="#dc2626" text-anchor="start">16 m/s</text>
+<text x="285" y="205" font-family="Arial" font-size="16" fill="#2456a6" text-anchor="middle">area under the graph</text>
+<text x="285" y="226" font-family="Arial" font-size="16" fill="#2456a6" text-anchor="middle">= distance</text>
+<line x1="150" y1="198" x2="330" y2="198" stroke="#2563eb" stroke-width="2.5"/>
+<polygon points="150,198 162,193 162,203" fill="#2563eb"/>
+<polygon points="330,198 318,193 318,203" fill="#2563eb"/>
+<text x="240" y="188" font-family="Arial" font-size="15" fill="#2563eb" text-anchor="middle">Δt = 8 s</text>
 </svg>
