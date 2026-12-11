@@ -461,6 +461,27 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
       perSubject
     };
   }
+  async function lbAdoptByName(profile) {
+    const cfg = lbConfig();
+    const canonical = profile && profile.name ? canonicalNick(profile.name) : null;
+    if (!cfg.enabled || !canonical || !profile.id) return profile;
+    try {
+      const params = new URLSearchParams({ select: 'player_id', limit: '5' });
+      params.set('display_name', 'ilike.' + canonical);
+      const res = await fetch(cfg.url + '/rest/v1/' + cfg.table + '?' + params.toString(), { headers: lbHeaders() });
+      if (!res.ok) return profile;
+      const rows = await res.json();
+      const existing = (Array.isArray(rows) ? rows : []).find(r => r.player_id && r.player_id !== profile.id);
+      if (existing) {
+        const p = lbProfile(true);
+        p.id = existing.player_id;
+        p.name = canonical;
+        try { localStorage.setItem(LB_PROFILE_KEY, JSON.stringify(p)); } catch (e) { /* ignore */ }
+        return p;
+      }
+    } catch (e) { /* offline: keep local id */ }
+    return profile;
+  }
   async function lbSync(agg, profile) {
     const cfg = lbConfig();
     const name = String((profile && profile.name) || '').trim().slice(0, 24);
@@ -481,6 +502,26 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
     };
     const subjectBody = { ...body };
     Object.entries(agg.perSubject || {}).forEach(([sid, v]) => { subjectBody[`xp_${sid}`] = Number(v) || 0; });
+    try {
+      const exParams = new URLSearchParams({ select: 'xp,xp_algebra,xp_physics,xp_biology,xp_chemistry,xp_kazakh,xp_history,best_streak,total_correct,total_answered,achievements_count,subjects_started', limit: '1' });
+      exParams.set('player_id', 'eq.' + profile.id);
+      const exRes = await fetch(cfg.url + '/rest/v1/' + cfg.table + '?' + exParams.toString(), { headers: lbHeaders() });
+      if (exRes.ok) {
+        const exRows = await exRes.json();
+        const ex = Array.isArray(exRows) ? exRows[0] : null;
+        if (ex) {
+          ['xp', 'best_streak', 'total_correct', 'total_answered', 'achievements_count', 'subjects_started'].forEach(k => {
+            subjectBody[k] = Math.max(Number(subjectBody[k]) || 0, Number(ex[k]) || 0);
+          });
+          Object.keys(subjectBody).filter(k => k.indexOf('xp_') === 0).forEach(k => {
+            subjectBody[k] = Math.max(Number(subjectBody[k]) || 0, Number(ex[k]) || 0);
+          });
+          subjectBody.accuracy = subjectBody.total_answered ? Math.round((subjectBody.total_correct / subjectBody.total_answered) * 100) : 0;
+          subjectBody.level = levelFor(subjectBody.xp);
+          ['xp', 'best_streak', 'total_correct', 'total_answered', 'accuracy', 'achievements_count', 'subjects_started', 'level'].forEach(k => { body[k] = subjectBody[k]; });
+        }
+      }
+    } catch (e) { /* offline: proceed with local values */ }
     const send = async payload => {
       const params = new URLSearchParams({ on_conflict: 'player_id' });
       return fetch(`${cfg.url}/rest/v1/${cfg.table}?${params.toString()}`, {
@@ -644,6 +685,7 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
       input.value = canonical;
       lockNickname();
       document.body.classList.remove('nick-locked');
+      profile = await lbAdoptByName(profile);
       if (!cfg.enabled) {
         lbStatus('Ник сохранён в этом браузере. Онлайн-лидерборд пока не настроен владельцем сайта.');
         renderLeaderboard([localRow()], profile.id, lbSubject);
@@ -668,6 +710,7 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
       return;
     }
     if (profile.name) {
+      profile = await lbAdoptByName(profile);
       try { await lbSync(agg, profile); } catch (err) { /* refresh below will show the local row */ }
     }
     await refreshLeaderboard();

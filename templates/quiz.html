@@ -921,11 +921,33 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
       achievementsCount: unlocked.size, subjectsStarted, perSubject
     };
   }
+  async function lbAdoptQ(profile) {
+    const cfg = lbConfigQ();
+    if (!cfg.enabled || !profile || !profile.id || !profile.name) return profile;
+    try {
+      const params = new URLSearchParams({ select: 'player_id', limit: '5' });
+      params.set('display_name', 'ilike.' + profile.name);
+      const res = await fetch(`${cfg.url}/rest/v1/${cfg.table}?${params.toString()}`, {
+        headers: { apikey: cfg.anonKey, Authorization: `Bearer ${cfg.anonKey}` }
+      });
+      if (!res.ok) return profile;
+      const rows = await res.json();
+      const existing = (Array.isArray(rows) ? rows : []).find(r => r.player_id && r.player_id !== profile.id);
+      if (existing) {
+        const p = lbProfileQ() || profile;
+        p.id = existing.player_id;
+        try { localStorage.setItem(LB_PROFILE_KEY_Q, JSON.stringify(p)); } catch (e) { /* ignore */ }
+        return p;
+      }
+    } catch (e) { /* offline: keep local id */ }
+    return profile;
+  }
   async function lbSyncQ() {
     const cfg = lbConfigQ();
     if (!cfg.enabled) return;
-    const profile = lbProfileQ();
+    let profile = lbProfileQ();
     if (!profile) return;
+    profile = await lbAdoptQ(profile);
     const agg = lbAggregateQ();
     if (!agg.xp && !agg.totalAnswered) return;
     const body = {
@@ -937,6 +959,28 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     };
     const subjectBody = { ...body };
     Object.entries(agg.perSubject || {}).forEach(([sid, v]) => { subjectBody[`xp_${sid}`] = Number(v) || 0; });
+    try {
+      const exParams = new URLSearchParams({ select: 'xp,xp_algebra,xp_physics,xp_biology,xp_chemistry,xp_kazakh,xp_history,best_streak,total_correct,total_answered,achievements_count,subjects_started', limit: '1' });
+      exParams.set('player_id', 'eq.' + profile.id);
+      const exRes = await fetch(`${cfg.url}/rest/v1/${cfg.table}?${exParams.toString()}`, {
+        headers: { apikey: cfg.anonKey, Authorization: `Bearer ${cfg.anonKey}` }
+      });
+      if (exRes.ok) {
+        const exRows = await exRes.json();
+        const ex = Array.isArray(exRows) ? exRows[0] : null;
+        if (ex) {
+          ['xp', 'best_streak', 'total_correct', 'total_answered', 'achievements_count', 'subjects_started'].forEach(k => {
+            subjectBody[k] = Math.max(Number(subjectBody[k]) || 0, Number(ex[k]) || 0);
+          });
+          Object.keys(subjectBody).filter(k => k.indexOf('xp_') === 0).forEach(k => {
+            subjectBody[k] = Math.max(Number(subjectBody[k]) || 0, Number(ex[k]) || 0);
+          });
+          subjectBody.accuracy = subjectBody.total_answered ? Math.round((subjectBody.total_correct / subjectBody.total_answered) * 100) : 0;
+          subjectBody.level = levelFor(subjectBody.xp);
+          ['xp', 'best_streak', 'total_correct', 'total_answered', 'accuracy', 'achievements_count', 'subjects_started', 'level'].forEach(k => { body[k] = subjectBody[k]; });
+        }
+      }
+    } catch (err) { /* offline: proceed with local values */ }
     const sendQ = async payload => {
       const params = new URLSearchParams({ on_conflict: 'player_id' });
       const res = await fetch(`${cfg.url}/rest/v1/${cfg.table}?${params.toString()}`, {
