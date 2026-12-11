@@ -1379,7 +1379,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "H is +1 (x2 = +2), O is -2 (x4 = -8). Neutral acid: 2 + 2C - 8 = 0, so 2C = 6 and C = +3. Answer: +3.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q1",
@@ -1403,7 +1403,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Sodium is always +1, magnesium and zinc always +2 in compounds. Copper is variable: +1 in Cu2O and +2 in CuO/CuSO4. Answer: copper.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q2",
@@ -1427,7 +1427,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Reduction is gain of electrons. In Br2 + 2e- → 2Br- bromine atoms gain electrons (0 → -1). The other equations show loss of electrons (oxidation). Answer: Br2 + 2e- → 2Br-.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q3",
@@ -1451,7 +1451,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "CaSO3 → CaO + SO2 is a decomposition with no electron transfer: Ca stays +2, S stays +4, O stays -2. All other reactions change oxidation states. Answer: CaSO3 → CaO + SO2.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q4",
@@ -1475,7 +1475,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Fe in FeO goes from +2 to 0 — it is reduced, so FeO is the oxidizing agent (carbon is oxidized to CO). Answer: FeO.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q5",
@@ -1499,7 +1499,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Balance: C + 4HNO3 → CO2 + 4NO2 + 2H2O (check: H 4=4, N 4=4, O 12=2+8+2). The oxidizing agent is HNO3, its coefficient is 4. Answer: 4.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q6",
@@ -1523,7 +1523,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "A metallic bond is the electrostatic attraction between the positive metal ions and the sea of delocalized (free) electrons. Answer: attraction between positive ions and delocalized electrons.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q7",
@@ -1547,7 +1547,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "In the blast furnace carbon/CO reduces iron ore and burns to carbon dioxide, which leaves as waste gas: CO2. Answer: CO2.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q8",
@@ -1571,7 +1571,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Metal ions sit in layers held by the electron sea. When the metal is hammered, layers slide over each other without breaking the bond — that sliding gives malleability. Answer: ability of layers to slide over each other.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q9",
@@ -1595,7 +1595,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Sodium reacts violently with cold water (2Na + 2H2O → 2NaOH + H2). Copper and iron do not react with water under normal conditions; aluminum is protected by its oxide film. Answer: sodium.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q10",
@@ -1619,7 +1619,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Alloys are made to improve properties: steel is stronger than pure iron, bronze is harder and more corrosion-resistant than copper. Answer: improved mechanical properties.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q11",
@@ -1643,7 +1643,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Fe, Zn and Cu oxides can be reduced by carbon on heating. Calcium is too active — it is obtained by electrolysis, not carbon reduction. Answer: Ca.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q12",
@@ -1667,7 +1667,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "NaOH neutralizes HCl, reacts with the acidic oxide CO2, and attacks amphoteric aluminum. Iron does not react with alkali solutions. Answer: Fe.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q14",
@@ -1691,7 +1691,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Aluminium is too reactive for carbon reduction; it is extracted from alumina by electrolysis of the melt (Hall-Héroult process). Answer: electrolysis.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q16",
@@ -1715,7 +1715,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Quicklime slakes in water: CaO + H2O → Ca(OH)2 + heat. Calcium hydroxide forms (and the reaction is strongly exothermic). Answer: it produces calcium hydroxide and releases heat.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q17",
@@ -1739,7 +1739,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Alkali metals (group 1, charge +1) form oxides X2O (two metal atoms per oxygen) and hydroxides XOH. Answer: X2O and XOH.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q18",
@@ -1763,7 +1763,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Cast iron is iron with a high carbon content (about 2-4.5%), which makes it hard but brittle. Steel has low carbon; pure iron is not cast iron. Answer: an alloy with a high percentage of carbon.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q20",
