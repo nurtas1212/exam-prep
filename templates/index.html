@@ -103,35 +103,14 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
 .motion-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px;color:var(--muted);font-size:12px}
 .motion-row label{display:inline-flex;gap:7px;align-items:center;cursor:pointer;color:var(--ink);font-weight:600}
 .motion-hint{opacity:.75}
-@keyframes pageFlip{0%,100%{transform:scaleX(1)}50%{transform:scaleX(-1)}}
-.page-flip{transform-box:fill-box;transform-origin:left center;animation:pageFlip 2.4s ease-in-out infinite}
-@keyframes appleFall{0%,60%{transform:translateY(0);opacity:1}70%{transform:translateY(46px);opacity:1}76%{transform:translateY(40px);opacity:1}82%{transform:translateY(46px);opacity:1}90%,100%{transform:translateY(46px);opacity:0}}
-.apple-fall{animation:appleFall 6s ease-in infinite}
-@keyframes bubbleRise{0%{transform:translateY(0);opacity:0}25%{opacity:1}100%{transform:translateY(-15px);opacity:0}}
-.bubble{animation:bubbleRise 1.5s linear infinite}
-@keyframes boomPulse{0%,64%{transform:scale(.2);opacity:0}72%{transform:scale(1.15);opacity:1}84%,100%{transform:scale(1.4);opacity:0}}
-.boom{transform-box:fill-box;transform-origin:center;animation:boomPulse 4s linear infinite}
-@keyframes smokeUp{0%,68%{transform:translateY(0);opacity:0}82%{opacity:.85}100%{transform:translateY(-13px);opacity:0}}
-.smoke{animation:smokeUp 4s linear infinite}
-@keyframes armPoint{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-9deg)}}
-.arm-point{transform-box:fill-box;transform-origin:85% 90%;animation:armPoint 2.2s ease-in-out infinite}
-@keyframes chalkIn{0%,10%{opacity:0}20%,88%{opacity:1}100%{opacity:0}}
-.chalk{animation:chalkIn 6s linear infinite}
-@keyframes floatUp{0%{transform:translateY(6px);opacity:0}25%{opacity:1}75%{opacity:1}100%{transform:translateY(-14px);opacity:0}}
-.float-letter{animation:floatUp 3.2s ease-in-out infinite}
-@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(5deg)}}
-.sway{transform-box:fill-box;transform-origin:bottom center;animation:sway 3s ease-in-out infinite}
-@keyframes flutterL{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.4)}}
-.wing-l{transform-box:fill-box;transform-origin:right center;animation:flutterL .7s ease-in-out infinite}
-.wing-r{transform-box:fill-box;transform-origin:left center;animation:flutterL .7s ease-in-out infinite}
-@keyframes flagWave{0%,100%{transform:skewY(0deg)}50%{transform:skewY(-5deg)}}
-.flag-wave{transform-box:fill-box;transform-origin:left center;animation:flagWave 1.8s ease-in-out infinite}
-@keyframes dripFall{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(15px);opacity:0}}
-.drip{animation:dripFall 1.6s linear infinite}
-@keyframes headBob{0%,100%{transform:translateY(0)}50%{transform:translateY(1.6px)}}
-.head-bob{animation:headBob 2.6s ease-in-out infinite}
-body.motion-reduced .card-scene svg *{animation-play-state:paused !important}
-body.motion-reduced .card:active .card-scene svg *{animation-play-state:running !important}
+.page-flip,.boom,.sway,.wing-l,.wing-r,.flag-wave{transform-box:fill-box}
+.page-flip{transform-origin:left center}
+.boom{transform-origin:center}
+.arm-point{transform-origin:85% 90%}
+.sway{transform-origin:bottom center}
+.wing-l{transform-origin:right center}
+.wing-r{transform-origin:left center}
+.flag-wave{transform-origin:left center}
 .bar{height:8px; border-radius:999px; background:var(--surface2); overflow:hidden; border:1px solid var(--line)}
 .bar i{display:block; height:100%; border-radius:999px; background:linear-gradient(90deg,var(--card-accent,var(--accent)),var(--card-accent2,var(--card-accent,var(--accent)))); width:0%; transition:width .7s ease}
 .meta-row{display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:11px; color:var(--muted)}
@@ -281,6 +260,9 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
 
 <script>const SUBJECTS = __SUBJECTS_DATA__;</script>
 <script>window.KZPREP_LEADERBOARD_CONFIG = __LEADERBOARD_CONFIG__;</script>
+<script src="js/gsap.min.js"></script>
+<script src="js/MotionPathPlugin.min.js"></script>
+<script src="js/DrawSVGPlugin.min.js"></script>
 <script>
 (() => {
   'use strict';
@@ -776,15 +758,19 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
         + '<path d="M132,88 L136,52 M136,56 L118,44" stroke="#8b5e34" stroke-width="5" fill="none" stroke-linecap="round"/>'
         + '<circle cx="112" cy="42" r="12" fill="#2e7d32"/><circle cx="146" cy="42" r="12" fill="#2e7d32"/><circle cx="129" cy="32" r="17" fill="#388e3c"/>'
         + '<circle cx="138" cy="36" r="3.5" fill="#e53935"/><circle cx="120" cy="30" r="3.5" fill="#e53935"/>'
-        + '<circle class="apple-fall" cx="118" cy="40" r="4" fill="#e53935"/>'
-        + sitMan(62, 34)
-        + '<polygon points="51,32 48,24 55,27 54,19 60,24 63,17 66,24 72,19 71,27 78,24 75,32 69,28 63,30 57,28" fill="#e8e8e8"/>'
-        + '<g transform="rotate(-6 88 62)"><rect x="76" y="54" width="26" height="16" rx="2" fill="#f5f5f5"/><rect class="page-flip" x="89" y="56" width="11" height="12" fill="#bfdbfe"/></g>'
+        + '<circle class="nt-apple" cx="118" cy="40" r="4" fill="#e53935"/>'
+        + '<g class="nt-torso">'
+        + '<path d="M64,43 L66,64 L84,64 L84,84" fill="none" stroke="' + SM + '" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
+        + '<path d="M65,50 L80,58" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
+        + '<path d="M64,50 L58,62" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
+        + '<g transform="rotate(-6 88 62)"><rect x="76" y="54" width="26" height="16" rx="2" fill="#f5f5f5"/><rect class="nt-page" x="89" y="56" width="11" height="12" fill="#bfdbfe"/></g>'
+        + '</g>'
+        + '<g class="nt-head"><circle cx="62" cy="34" r="9" fill="' + SM + '"/><polygon points="51,32 48,24 55,27 54,19 60,24 63,17 66,24 72,19 71,27 78,24 75,32 69,28 63,30 57,28" fill="#e8e8e8"/></g>'
         + '</svg>';
     }
     if (id === 'chemistry') {
       return open + GROUND
-        + '<circle class="head-bob" cx="58" cy="26" r="9" fill="' + SM + '"/>'
+        + '<circle class="chem-head" cx="58" cy="26" r="9" fill="' + SM + '"/>'
         + '<polygon points="49,24 45,17 52,20 52,12 58,18 63,12 63,20 70,16 67,24 61,21 55,22" fill="#facc15"/>'
         + '<circle cx="54" cy="26" r="3.4" fill="none" stroke="#111827" stroke-width="1.6"/><circle cx="63" cy="26" r="3.4" fill="none" stroke="#111827" stroke-width="1.6"/><line x1="57.4" y1="26" x2="59.6" y2="26" stroke="#111827" stroke-width="1.6"/>'
         + '<path d="M50,52 L66,52 L68,74 L48,74 Z" fill="#f8fafc"/>'
@@ -794,35 +780,48 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
         + '<rect x="92" y="42" width="9" height="12" fill="none" stroke="#bae6fd" stroke-width="2"/>'
         + '<path d="M92,54 L82,80 L110,80 Z" fill="rgba(125,211,252,.18)" stroke="#bae6fd" stroke-width="2" stroke-linejoin="round"/>'
         + '<path d="M87,68 L105,68 L108,79 L84,79 Z" fill="#38bdf8" opacity=".75"/>'
-        + '<circle class="bubble" cx="94" cy="74" r="2" fill="#e0f2fe"/><circle class="bubble" style="animation-delay:.45s" cx="99" cy="72" r="1.6" fill="#e0f2fe"/><circle class="bubble" style="animation-delay:.9s" cx="90" cy="70" r="1.3" fill="#e0f2fe"/>'
+        + '<circle class="bubble" cx="94" cy="74" r="2" fill="#e0f2fe"/><circle class="bubble" cx="99" cy="72" r="1.6" fill="#e0f2fe"/><circle class="bubble" cx="90" cy="70" r="1.3" fill="#e0f2fe"/>'
         + '<polygon class="boom" points="118,28 121,37 130,36 123,42 126,50 118,45 111,50 113,42 106,37 115,37" fill="#fb923c"/>'
-        + '<circle class="smoke" cx="116" cy="30" r="4" fill="#cbd5e1"/><circle class="smoke" style="animation-delay:.25s" cx="124" cy="26" r="3" fill="#cbd5e1"/>'
+        + '<circle class="smoke" cx="116" cy="30" r="4" fill="#cbd5e1"/><circle class="smoke" cx="124" cy="26" r="3" fill="#cbd5e1"/>'
         + '</svg>';
     }
     if (id === 'algebra') {
-      return open + GROUND
-        + '<rect x="14" y="10" width="124" height="64" rx="6" fill="#17352a" stroke="#2f5d46" stroke-width="2"/>'
-        + '<text class="chalk" x="24" y="30" font-family="Arial" font-size="12" fill="#e8f5e9">aₙ = a₁+(n−1)d</text>'
-        + '<text class="chalk" style="animation-delay:1.3s" x="24" y="48" font-family="Arial" font-size="12" fill="#e8f5e9">Sₙ = n(a₁+aₙ)/2</text>'
-        + '<text class="chalk" style="animation-delay:2.6s" x="24" y="66" font-family="Arial" font-size="12" fill="#e8f5e9">x² + y² = r²</text>'
-        + '<circle class="head-bob" cx="176" cy="30" r="8.5" fill="' + SM + '"/>'
-        + '<path d="M176,39 L176,60 M176,60 L167,87 M176,60 L185,87" stroke="' + SM + '" stroke-width="5" fill="none" stroke-linecap="round"/>'
-        + '<g class="arm-point"><path d="M174,44 L150,30" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/></g>'
-        + '<path d="M177,48 L186,64" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
+      return open
+        + '<defs>'
+        + '<clipPath id="algClip1"><rect x="18" y="14" width="0" height="16"/></clipPath>'
+        + '<clipPath id="algClip2"><rect x="18" y="32" width="0" height="16"/></clipPath>'
+        + '<clipPath id="algClip3"><rect x="18" y="50" width="0" height="16"/></clipPath>'
+        + '</defs>'
+        + GROUND
+        + '<rect x="10" y="6" width="132" height="72" rx="6" fill="#17352a" stroke="#2f5d46" stroke-width="2"/>'
+        + '<g clip-path="url(#algClip1)"><text x="20" y="26" font-family="Arial" font-size="11" fill="#e8f5e9">aₙ = a₁+(n−1)d</text></g>'
+        + '<g clip-path="url(#algClip2)"><text x="20" y="44" font-family="Arial" font-size="11" fill="#e8f5e9">Sₙ = n(a₁+aₙ)/2</text></g>'
+        + '<g clip-path="url(#algClip3)"><text x="20" y="62" font-family="Arial" font-size="11" fill="#e8f5e9">x²+y²=r²</text></g>'
+        + '<path class="ul1" d="M20,30 H116" stroke="#a7f3d0" stroke-width="1.6" fill="none"/>'
+        + '<path class="ul2" d="M20,48 H118" stroke="#a7f3d0" stroke-width="1.6" fill="none"/>'
+        + '<path class="ul3" d="M20,66 H82" stroke="#a7f3d0" stroke-width="1.6" fill="none"/>'
+        + '<g class="alg-man">'
+        + '<line class="leg-l" x1="0" y1="-9" x2="-5" y2="0" stroke="' + SM + '" stroke-width="4" stroke-linecap="round"/>'
+        + '<line class="leg-r" x1="0" y1="-9" x2="6" y2="0" stroke="' + SM + '" stroke-width="4" stroke-linecap="round"/>'
+        + '<line x1="0" y1="-24" x2="0" y2="-9" stroke="' + SM + '" stroke-width="4.5" stroke-linecap="round"/>'
+        + '<circle cx="0" cy="-31" r="7.5" fill="' + SM + '"/>'
+        + '<line x1="0" y1="-20" x2="-7" y2="-10" stroke="' + SM + '" stroke-width="4" stroke-linecap="round"/>'
+        + '<g class="alg-arm"><line x1="0" y1="-20" x2="6" y2="-14" stroke="' + SM + '" stroke-width="4" stroke-linecap="round"/><circle cx="7" cy="-13" r="1.9" fill="#ffffff"/></g>'
+        + '</g>'
         + '</svg>';
     }
     if (id === 'biology') {
       return open + GROUND
+        + '<path id="bioFlight" d="M158,30 C176,12 204,16 198,36 C193,52 164,50 156,38 C151,30 153,27 158,30" fill="none" stroke="none"/>'
         + '<ellipse cx="118" cy="88" rx="24" ry="5" fill="#6d4c2f"/>'
-        + '<g class="sway"><path d="M118,88 L118,62" stroke="#4ade80" stroke-width="3.5" fill="none" stroke-linecap="round"/>'
+        + '<g class="sprout"><path d="M118,88 L118,62" stroke="#4ade80" stroke-width="3.5" fill="none" stroke-linecap="round"/>'
         + '<ellipse cx="106" cy="54" rx="11" ry="5.5" fill="#4ade80" transform="rotate(-32 106 54)"/><ellipse cx="130" cy="54" rx="11" ry="5.5" fill="#22c55e" transform="rotate(32 130 54)"/></g>'
         + '<circle class="head-bob" cx="62" cy="30" r="8.5" fill="' + SM + '"/>'
         + '<path d="M62,39 L62,62 M62,62 L54,87 M62,62 L70,87" stroke="' + SM + '" stroke-width="5" fill="none" stroke-linecap="round"/>'
         + '<path d="M63,46 L88,52" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
         + '<rect x="88" y="44" width="16" height="12" rx="2" fill="#7dd3fc"/><path d="M104,48 L114,54" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>'
-        + '<circle class="drip" cx="112" cy="58" r="2" fill="#7dd3fc"/><circle class="drip" style="animation-delay:.5s" cx="116" cy="58" r="2" fill="#7dd3fc"/><circle class="drip" style="animation-delay:1s" cx="108" cy="58" r="2" fill="#7dd3fc"/>'
-        + '<ellipse class="wing-l" cx="168" cy="30" rx="10" ry="6" fill="#f472b6" opacity=".9" transform="rotate(-18 168 30)"/><ellipse class="wing-r" cx="184" cy="30" rx="10" ry="6" fill="#f472b6" opacity=".9" transform="rotate(18 184 30)"/>'
-        + '<line x1="176" y1="24" x2="176" y2="38" stroke="#fbcfe8" stroke-width="2.5" stroke-linecap="round"/>'
+        + '<circle class="drip" cx="112" cy="58" r="2" fill="#7dd3fc"/><circle class="drip" cx="116" cy="58" r="2" fill="#7dd3fc"/><circle class="drip" cx="108" cy="58" r="2" fill="#7dd3fc"/>'
+        + '<g class="butterfly"><ellipse class="wing-l" cx="168" cy="30" rx="10" ry="6" fill="#f472b6" opacity=".9" transform="rotate(-18 168 30)"/><ellipse class="wing-r" cx="184" cy="30" rx="10" ry="6" fill="#f472b6" opacity=".9" transform="rotate(18 184 30)"/><line x1="176" y1="24" x2="176" y2="38" stroke="#fbcfe8" stroke-width="2.5" stroke-linecap="round"/></g>'
         + '</svg>';
     }
     if (id === 'kazakh') {
@@ -830,13 +829,13 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
         + sitMan(62, 36)
         + '<g transform="rotate(-6 86 66)"><rect x="74" y="58" width="26" height="16" rx="2" fill="#f5f5f5"/><rect class="page-flip" x="87" y="60" width="11" height="12" fill="#fde68a"/></g>'
         + '<text class="float-letter" x="104" y="44" font-family="Arial" font-size="17" fill="#facc15">ә</text>'
-        + '<text class="float-letter" style="animation-delay:.7s" x="122" y="34" font-family="Arial" font-size="17" fill="#2fb9ec">ғ</text>'
-        + '<text class="float-letter" style="animation-delay:1.4s" x="140" y="46" font-family="Arial" font-size="17" fill="#f8fafc">қ</text>'
+        + '<text class="float-letter" x="122" y="34" font-family="Arial" font-size="17" fill="#2fb9ec">ғ</text>'
+        + '<text class="float-letter" x="140" y="46" font-family="Arial" font-size="17" fill="#f8fafc">қ</text>'
         + '</svg>';
     }
     if (id === 'history') {
       return open + GROUND
-        + '<circle cx="184" cy="20" r="9" fill="#facc15" opacity=".85"/>'
+        + '<circle class="sun" cx="184" cy="20" r="9" fill="#facc15" opacity=".85"/>'
         + '<circle class="head-bob" cx="64" cy="30" r="8.5" fill="' + SM + '"/>'
         + '<path d="M58,24 L70,24" stroke="#78350f" stroke-width="3" stroke-linecap="round"/>'
         + '<path d="M64,39 L64,62 M64,62 L56,87 M64,62 L72,87" stroke="' + SM + '" stroke-width="5" fill="none" stroke-linecap="round"/>'
@@ -844,14 +843,170 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
         + '<line x1="88" y1="88" x2="88" y2="14" stroke="#a16207" stroke-width="3.5" stroke-linecap="round"/>'
         + '<circle cx="88" cy="12" r="3.5" fill="#facc15"/>'
         + '<path class="flag-wave" d="M88,18 L120,25 L88,34 Z" fill="#d97706"/>'
-        + '<polygon points="142,88 166,88 154,64" fill="#b45309" opacity=".9"/><rect x="146" y="88" width="40" height="0" fill="none"/>'
+        + '<polygon points="142,88 166,88 154,64" fill="#b45309" opacity=".9"/>'
         + '<path d="M150,88 L158,88 L154,74 Z" fill="#451a03"/>'
         + '</svg>';
     }
     return '';
   }
 
-  /* ---------- Motion setting: reduce motion = pause, animate only on press ---------- */
+  /* ---------- GSAP card scene engine (visible-only, exam-pause, reduced-motion aware) ---------- */
+  let sceneEntries = [];
+  let sceneNavigating = false;
+  function refreshScenes() {
+    const reduced = motionIsReduced();
+    sceneEntries.forEach(o => {
+      const active = o.visible && !document.hidden && !sceneNavigating && (!reduced || o.pressed);
+      o.play.forEach(t => { try { if (active) t.play(); } catch (e) { /* ignore */ } });
+      if (!active) o.pause.forEach(t => { try { t.pause(); } catch (e) { /* ignore */ } });
+    });
+  }
+  function buildAlgebraScene(card) {
+    const q = s => card.querySelector(s);
+    const man = q('.alg-man'), legL = q('.leg-l'), legR = q('.leg-r'), arm = q('.alg-arm');
+    if (!man || !legL || !legR || !arm) return null;
+    const legs = gsap.timeline({ paused: true, repeat: -1, yoyo: true });
+    legs.to(legL, { rotation: 17, duration: .17, transformOrigin: '50% 0%', ease: 'sine.inOut' }, 0)
+      .to(legR, { rotation: -17, duration: .17, transformOrigin: '50% 0%', ease: 'sine.inOut' }, 0);
+    const armBob = gsap.to(arm, { rotation: -7, duration: .32, yoyo: true, repeat: -1, transformOrigin: '0% 100%', paused: true, ease: 'sine.inOut' });
+    const legsOn = () => { legs.play(); armBob.play(); };
+    const legsOff = () => { legs.pause(); armBob.pause(); gsap.to([legL, legR], { rotation: 0, duration: .15, overwrite: 'auto' }); };
+    const clips = [q('#algClip1 rect'), q('#algClip2 rect'), q('#algClip3 rect')];
+    const lines = [q('.ul1'), q('.ul2'), q('.ul3')];
+    const widths = [96, 100, 62];
+    const ys = [38, 56, 74];
+    const tl = gsap.timeline({ repeat: -1, paused: true, defaults: { ease: 'none' } });
+    tl.set(man, { x: 12, y: ys[0] })
+      .set(clips, { attr: { width: 0 } })
+      .set(lines, { drawSVG: '0%' });
+    widths.forEach((w, i) => {
+      if (i > 0) tl.to(man, { y: ys[i], duration: .35, ease: 'power2.out' });
+      tl.call(legsOn);
+      const at = 'w' + i;
+      tl.to(man, { x: 12 + w, duration: 2.2 }, at)
+        .fromTo(clips[i], { attr: { width: 0 } }, { attr: { width: w }, duration: 2.2 }, at)
+        .fromTo(lines[i], { drawSVG: '0%' }, { drawSVG: '100%', duration: 2.2 }, at);
+      tl.call(legsOff);
+      if (i < 2) {
+        tl.call(legsOn);
+        tl.to(man, { x: 12, duration: 1.3 });
+        tl.call(legsOff);
+      }
+    });
+    tl.to({}, { duration: 1.4 });
+    tl.call(legsOn);
+    tl.to(man, { x: 12, y: ys[0], duration: 1.4 }, 'erase')
+      .to(clips, { attr: { width: 0 }, duration: .7, stagger: .12 }, 'erase')
+      .to(lines, { drawSVG: '0%', duration: .7, stagger: .12 }, 'erase');
+    tl.call(legsOff);
+    gsap.set(man, { x: 12, y: ys[0] });
+    return { play: [tl], pause: [tl, legs, armBob] };
+  }
+  function buildPhysicsScene(card) {
+    const q = s => card.querySelector(s);
+    const torso = q('.nt-torso'), head = q('.nt-head'), page = q('.nt-page'), apple = q('.nt-apple');
+    if (!torso || !head || !page || !apple) return null;
+    const tl = gsap.timeline({ repeat: -1, paused: true });
+    tl.set(apple, { y: 0, opacity: 1 }, 0);
+    tl.to(torso, { scaleY: 1.05, transformOrigin: '50% 100%', duration: 1.5, yoyo: true, repeat: 7, ease: 'sine.inOut' }, 0);
+    [2, 5.2, 8.4].forEach(t => {
+      tl.fromTo(page, { scaleX: 1 }, { scaleX: -1, duration: .28, yoyo: true, repeat: 1, transformOrigin: '0% 50%', ease: 'power1.inOut' }, t);
+    });
+    tl.to(apple, { y: 46, duration: .55, ease: 'power2.in' }, 6.6);
+    tl.to(apple, { y: 39, duration: .16, yoyo: true, repeat: 1, ease: 'power1.out' }, 7.15);
+    tl.to(apple, { opacity: 0, duration: .3 }, 7.55);
+    tl.set(apple, { y: 0, opacity: 1 }, 11.9);
+    tl.to(head, { rotation: -13, transformOrigin: '50% 90%', duration: .3, ease: 'power1.out' }, 7.0);
+    tl.to(head, { rotation: 0, duration: .5, ease: 'power1.inOut' }, 8.15);
+    return { play: [tl], pause: [tl] };
+  }
+  function buildChemScene(card) {
+    const qa = s => Array.prototype.slice.call(card.querySelectorAll(s));
+    const bubbles = qa('.bubble'), smokes = qa('.smoke'), boom = card.querySelector('.boom'), head = card.querySelector('.chem-head');
+    if (!boom) return null;
+    const tl = gsap.timeline({ repeat: -1, paused: true });
+    bubbles.forEach((b, i) => {
+      tl.fromTo(b, { y: 3, opacity: 0 }, { keyframes: [{ opacity: 1, duration: .35 }, { y: -13, opacity: 0, duration: 1.45 }], duration: 1.8, repeat: 2, delay: i * .55, ease: 'none' }, 0);
+    });
+    if (head) tl.to(head, { y: 1.6, duration: .75, yoyo: true, repeat: 7, ease: 'sine.inOut' }, 0);
+    tl.fromTo(boom, { scale: .2, opacity: 0 }, { scale: 1.15, opacity: 1, duration: .35, transformOrigin: '50% 50%' }, 3.9);
+    tl.to(boom, { scale: 1.4, opacity: 0, duration: .5 }, 4.3);
+    smokes.forEach((sm, i) => {
+      tl.fromTo(sm, { y: 0, opacity: 0 }, { keyframes: [{ opacity: .85, duration: .3 }, { y: -13, opacity: 0, duration: .9 }], duration: 1.2, ease: 'none' }, 4.05 + i * .2);
+    });
+    return { play: [tl], pause: [tl] };
+  }
+  function buildBioScene(card) {
+    const q = s => card.querySelector(s);
+    const qa = s => Array.prototype.slice.call(card.querySelectorAll(s));
+    const sprout = q('.sprout'), bf = q('.butterfly'), wingL = q('.wing-l'), wingR = q('.wing-r');
+    if (!sprout || !bf) return null;
+    const tl = gsap.timeline({ repeat: -1, paused: true });
+    tl.to(sprout, { rotation: 4, transformOrigin: '50% 100%', duration: 1.6, yoyo: true, repeat: 4, ease: 'sine.inOut' }, 0);
+    qa('.drip').forEach((d, i) => {
+      tl.fromTo(d, { y: 0, opacity: 0 }, { keyframes: [{ opacity: 1, duration: .3 }, { y: 15, opacity: 0, duration: 1.4 }], duration: 1.7, repeat: 3, delay: i * .45, ease: 'none' }, 0);
+    });
+    const flight = gsap.to(bf, { motionPath: { path: '#bioFlight', align: '#bioFlight', alignOrigin: [.5, .5] }, duration: 8, repeat: -1, yoyo: true, ease: 'sine.inOut', paused: true });
+    let flutter = null;
+    if (wingL && wingR) {
+      gsap.set(wingL, { transformOrigin: '100% 50%' });
+      gsap.set(wingR, { transformOrigin: '0% 50%' });
+      flutter = gsap.to([wingL, wingR], { scaleX: .45, duration: .32, yoyo: true, repeat: -1, ease: 'sine.inOut', paused: true });
+    }
+    const all = flutter ? [tl, flight, flutter] : [tl, flight];
+    return { play: all, pause: all };
+  }
+  function buildKazScene(card) {
+    const qa = s => Array.prototype.slice.call(card.querySelectorAll(s));
+    const letters = qa('.float-letter'), page = card.querySelector('.page-flip');
+    if (!letters.length) return null;
+    const tl = gsap.timeline({ repeat: -1, paused: true });
+    letters.forEach((l, i) => {
+      tl.fromTo(l, { y: 5, opacity: 0 }, { keyframes: [{ opacity: 1, duration: .6 }, { y: -13, opacity: 0, duration: 1.6 }], duration: 2.6, repeat: 2, delay: i * .7, ease: 'none' }, 0);
+    });
+    if (page) tl.to(page, { scaleX: -1, duration: .35, yoyo: true, repeat: 5, repeatDelay: .9, transformOrigin: '0% 50%', ease: 'power1.inOut' }, 1);
+    return { play: [tl], pause: [tl] };
+  }
+  function buildHistoryScene(card) {
+    const flag = card.querySelector('.flag-wave'), sun = card.querySelector('.sun');
+    if (!flag) return null;
+    const tl = gsap.timeline({ repeat: -1, paused: true });
+    tl.to(flag, { skewY: -5, duration: .9, yoyo: true, repeat: 5, ease: 'sine.inOut', transformOrigin: '0% 50%' }, 0);
+    if (sun) tl.to(sun, { scale: 1.15, transformOrigin: '50% 50%', duration: 1.4, yoyo: true, repeat: 3, ease: 'sine.inOut' }, 0);
+    return { play: [tl], pause: [tl] };
+  }
+  function initScenes() {
+    if (sceneEntries.length) return;
+    if (!window.gsap || !window.DrawSVGPlugin || !window.MotionPathPlugin) return;
+    gsap.registerPlugin(DrawSVGPlugin, MotionPathPlugin);
+    const builders = { algebra: buildAlgebraScene, physics: buildPhysicsScene, chemistry: buildChemScene, biology: buildBioScene, kazakh: buildKazScene, history: buildHistoryScene };
+    document.querySelectorAll('.card[data-scene]').forEach(card => {
+      const b = builders[card.dataset.scene];
+      if (!b) return;
+      let built = null;
+      try { built = b(card); } catch (e) { built = null; }
+      if (!built) return;
+      const entry = { card: card, play: built.play, pause: built.pause, visible: false, pressed: false };
+      sceneEntries.push(entry);
+      card.addEventListener('pointerdown', () => { entry.pressed = true; refreshScenes(); });
+      ['pointerup', 'pointerleave', 'pointercancel'].forEach(ev => card.addEventListener(ev, () => { entry.pressed = false; refreshScenes(); }));
+    });
+    if (!sceneEntries.length) return;
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const o = sceneEntries.find(x => x.card === en.target);
+        if (o) o.visible = en.isIntersecting;
+      });
+      refreshScenes();
+    }, { threshold: 0.15 });
+    sceneEntries.forEach(o => io.observe(o.card));
+    document.addEventListener('visibilitychange', refreshScenes);
+    const grid = document.getElementById('grid');
+    if (grid) grid.addEventListener('click', () => { sceneNavigating = true; refreshScenes(); });
+    refreshScenes();
+  }
+
+/* ---------- Motion setting: reduce motion = pause, animate only on press ---------- */
   const MOTION_KEY = 'kzprep.motion.v1';
   function motionIsReduced() {
     try { const v = localStorage.getItem(MOTION_KEY); if (v !== null) return v === '1'; } catch (e) { /* ignore */ }
@@ -867,7 +1022,7 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
     const t = document.getElementById('reduceMotionToggle');
     if (t) t.addEventListener('change', () => {
       try { localStorage.setItem(MOTION_KEY, t.checked ? '1' : '0'); } catch (e) { /* ignore */ }
-      document.body.classList.toggle('motion-reduced', t.checked);
+      document.body.classList.toggle('motion-reduced', t.checked); refreshScenes();
     });
   })();
 
@@ -878,7 +1033,7 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
       const pct = prog.acc == null ? 0 : prog.acc;
       const countLabel = s.count ? `${s.count} вопросов` : 'материалы не загружены';
       const progressLabel = prog.started ? `точность ${pct}%` : 'не начато';
-      return `<a class="card" href="${esc(s.file)}" data-subject-link
+      return `<a class="card" href="${esc(s.file)}" data-subject-link data-scene="${s.id}"
         style="--card-accent:${esc(s.accent)};--card-accent2:${esc(s.accent2)};--card-soft:${esc(s.soft)}">
         <span class="arrow" aria-hidden="true">→</span>
         <span class="card-icon">${s.icon}</span>
@@ -895,6 +1050,7 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
         </span>
       </a>`;
     }).join('');
+    initScenes();
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     requestAnimationFrame(() => {
       requestAnimationFrame(() => {

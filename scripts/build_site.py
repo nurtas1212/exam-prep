@@ -200,6 +200,9 @@ def main() -> int:
     img_src = BASE / "img"
     if img_src.is_dir():
         shutil.copytree(img_src, DIST / "img", dirs_exist_ok=True)
+    js_src = BASE / "js"
+    if js_src.is_dir():
+        shutil.copytree(js_src, DIST / "js", dirs_exist_ok=True)
     return 0
 
 
