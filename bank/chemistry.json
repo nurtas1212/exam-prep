@@ -947,7 +947,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Typical metallic properties: conduct electricity, are malleable (hammered into sheets) and can be drawn into wires. Brittle means breaking instead of deforming — that is typical of non-metals. Answer: they are brittle.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q22",
@@ -971,7 +971,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Metallurgy is divided by the metal produced: ferrous (iron-based: steel, cast iron) and non-ferrous (all other metals). Answer: ferrous and non-ferrous.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q23",
@@ -995,7 +995,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Cobalt, copper and nickel are all metals. The other groups mix in non-metals (bromine, carbon, sulfur) or name alloys (brass, steel). Answer: cobalt, copper, nickel.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q24",
@@ -1019,7 +1019,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Ca is +2, each O is -2 (x3 = -6). Neutral compound: 2 + C - 6 = 0, so C = +4. Answer: +4.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q25",
@@ -1043,7 +1043,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Homogeneous mixtures of metals (like bronze, brass, steel) are called alloys. Answer: alloys.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q26",
@@ -1067,7 +1067,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Aluminium goes from 0 to +3 in Al2O3 — it loses electrons, so aluminium is oxidized (this is the thermite reaction). Chromium goes from +3 to 0 and is reduced. Answer: aluminum is oxidized.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q27",
@@ -1091,7 +1091,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Reduction is gain of electrons, so the oxidation state (charge) decreases. Oxidation is the opposite. Answer: decreases.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q28",
@@ -1115,7 +1115,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Stainless steel is iron alloyed mainly with chromium (gives corrosion resistance) and nickel (strength and ductility). Answer: chromium, nickel.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q29",
@@ -1139,7 +1139,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "In metals the valence electrons are not tied to one atom: they move freely between positive ions, forming an electron sea (or electron gas). This holds the metallic lattice together. Answer: electron sea.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q30",
@@ -1163,7 +1163,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "The separation of valuable minerals from waste rock by air bubbles is flotation (from 'to float'). Answer: flotation.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q31",
@@ -1187,7 +1187,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "In 2H2 + O2 → 2H2O, hydrogen goes 0→+1 and oxygen 0→-2: oxidation states change, so it is redox. The other reactions are exchange/neutralization without state changes. Answer: 2H2 + O2 → 2H2O.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q32",
@@ -1211,7 +1211,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "All metals conduct electricity thanks to free electrons. Metals are generally NOT soluble in water, not all are light, and not all are magnetic (only Fe, Co, Ni strongly). Answer: they conduct electricity.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q33",
@@ -1235,7 +1235,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Nitrogen changes from +5 to -1: that is a gain of 6 electrons (the oxidation state decreases by 6). Answer: 6 electrons.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q34",
@@ -1259,7 +1259,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Balance: Fe2O3 + 3CO → 2Fe + 3CO2 (Fe: 2=2, O: 3+3=6 vs 6, C: 3=3). Sum of coefficients = 1+3+2+3 = 9. Answer: 9.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q37",
@@ -1283,7 +1283,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Brass is an alloy of copper and zinc. Together copper and zinc form an alloy used in electrical equipment. Answer: copper, zinc, an alloy.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q38",
@@ -1307,7 +1307,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Pure iron = 240*(1 - 0.20) = 240*0.8 = 192 kg. Answer: 192 kg.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q39",
@@ -1331,7 +1331,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Pure iron = 240*(1 - 0.20) = 240*0.8 = 192 kg. (Same calculation as the previous question.) Answer: 192 kg.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2092 Q36",
@@ -1355,7 +1355,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Pure Mg = 64*(1 - 0.25) = 48 g = 2 mol. 2Mg + O2 → 2MgO gives 2 mol MgO; M(MgO) = 24+16 = 40 g/mol, so mass = 2*40 = 80 g. Answer: 80 g.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2092 Q38",
