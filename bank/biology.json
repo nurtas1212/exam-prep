@@ -874,7 +874,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Active transport moves substances against their concentration gradient (low → high concentration), which costs energy — ATP. Passive transport needs no ATP. Answer: it uses energy to move molecules from low to high concentration.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q21",
@@ -898,7 +898,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Leaves lose water vapor through stomata (transpiration). In a sealed bag this vapor cannot escape, so droplets (water vapor condensed) collect inside the bag. Answer: water vapor would collect inside the bag.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q24",
@@ -922,7 +922,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "In light, guard cells open the stomata (for photosynthesis gas exchange), so more water vapor escapes and transpiration increases. In darkness stomata close. Answer: light increases stomatal opening, increasing transpiration.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q25",
@@ -946,7 +946,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Complete aerobic respiration of one glucose gives about 30-32 ATP, while fermentation gives only about 2 ATP — roughly 15-19 times more. Answer: aerobic respiration.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q26",
@@ -970,7 +970,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "C6H12O6 → 2C3H6O3 + energy: glucose is split into two lactic acid molecules (C3H6O3) without oxygen — lactic acid fermentation. Answer: lactic acid fermentation.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q27",
@@ -994,7 +994,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Yeast under low oxygen switches to alcoholic fermentation: glucose → ethanol + CO2 + energy. Aerobic respiration needs oxygen, and yeast does not produce lactic acid. Answer: alcoholic fermentation with ethanol and CO2.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q28",
@@ -1018,7 +1018,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "The glomerulus is a dense capillary tuft with a huge surface area and very thin walls, so filtration into Bowman's capsule is fast and efficient. Answer: large surface area and thin walls.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q30",
@@ -1042,7 +1042,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Untreated streptococcal tonsillitis can trigger an immune reaction that damages the kidneys (glomerulonephritis) — immune complexes deposit in the glomeruli. Answer: infection/inflammation in the kidney.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q32",
@@ -1066,7 +1066,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Enuresis is involuntary urination, commonly known as bedwetting. Answer: bedwetting.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q33",
@@ -1090,7 +1090,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Plenty of water dilutes urine and prevents crystal formation; a balanced (not too salty) diet also helps. Reducing water or adding salt increases stone risk. Answer: drinking water and balanced diet.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q34",
@@ -1114,7 +1114,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Membrane potential is the electrical voltage difference between the inside and outside of a cell membrane (resting potential is about -70 mV in neurons). Answer: the difference in charges between inside and outside of the membrane.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2091kz Q39",
