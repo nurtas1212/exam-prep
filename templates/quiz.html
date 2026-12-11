@@ -1358,6 +1358,30 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     updateSetupNote();
   }
 
+  function questionCluster(q) {
+    const t = String(q.stem || '').toLowerCase();
+    if (/elevator|\blift\b/.test(t)) return 'elevator';
+    if (/ships/.test(t)) return 'ships-gravity';
+    if (/magnitude/.test(t) && /brighter/.test(t)) return 'stellar-brightness';
+    if (/magnitude/.test(t) && /moved|distance|farther|pc\b/.test(t)) return 'stellar-distance';
+    if (/pulley/.test(t)) return 'pulley';
+    if (/tied|rope/.test(t)) return 'rope-tension';
+    if (/orbit/.test(t)) return 'orbit';
+    if (/incline/.test(t)) return 'incline';
+    if (/friction/.test(t) && /(box|sled)/.test(t)) return 'friction-box';
+    if (/constant (velocity|speed)/.test(t)) return 'constant-velocity';
+    return 'topic:' + (q.topic || q.id);
+  }
+  function pickVaried(pool, requested) {
+    const seen = new Set();
+    const firsts = [];
+    const rest = [];
+    pool.forEach(q => {
+      const c = questionCluster(q);
+      if (!seen.has(c)) { seen.add(c); firsts.push(q); } else rest.push(q);
+    });
+    return firsts.concat(rest).slice(0, requested);
+  }
   function startSetup() {
     const pool = setupFiltered();
     if (!pool.length) {
@@ -1373,7 +1397,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     store.settings.minutes = minutes;
     store.settings.shuffle = setup.shuffle;
     saveStore();
-    const picked = (setup.shuffle ? shuffle(pool) : pool).slice(0, requested);
+    const picked = pickVaried(setup.shuffle ? shuffle(pool) : pool, requested);
     const label = setup.chapter === 'all' ? 'Барлық бөлімдер' : setup.chapter;
     startSession(setup.mode, picked, { minutes, label });
   }

@@ -2634,6 +2634,296 @@
     "ref": "authored: two-column matching practice",
     "keySource": "authored"
    }
+  },
+  {
+   "id": "bts2-phys-120",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Relative motion: train and passenger",
+   "difficulty": 2,
+   "stem": "A train moves at 20 m/s. A passenger walks toward the front of the train at 1.5 m/s relative to the train. What is the passenger's speed relative to the ground?",
+   "options": [
+    "21.5 m/s",
+    "18.5 m/s",
+    "20 m/s",
+    "1.5 m/s"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Step 1: speeds in the same direction add: v_ground = v_train + v_walk. Step 2: 20 + 1.5 = 21.5 m/s. Answer: 21.5 m/s.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: variety pack (mixed formats)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-121",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Relative motion: boat and river",
+   "difficulty": 3,
+   "stem": "A boat crosses a river at 3 m/s perpendicular to the bank. The river current flows at 4 m/s downstream. What is the boat's resultant speed relative to the ground?",
+   "options": [
+    "7 m/s",
+    "1 m/s",
+    "5 m/s",
+    "3.5 m/s"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: the boat's own motion and the current are perpendicular. Step 2: resultant speed by Pythagoras: sqrt(3^2 + 4^2) = sqrt(25) = 5 m/s. Answer: 5 m/s.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: variety pack (mixed formats)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-122",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Graph reading: distance-time",
+   "difficulty": 3,
+   "stem": "The distance-time graph shows segment A (0 to 4 s) and then segment B (4 s to 10 s). What is the speed during segment A?",
+   "options": [
+    "10 m/s",
+    "5 m/s",
+    "40 m/s",
+    "2.5 m/s"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Step 1: on a distance-time graph, speed = slope = distance/time. Step 2: segment A goes from 0 to 40 m in 4 s: v = 40/4 = 10 m/s. Step 3: segment B is shallower (30 m in 6 s = 5 m/s), so A is faster. Answer: 10 m/s.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: variety pack (mixed formats)",
+    "keySource": "authored"
+   },
+   "image": "img/st-graph.svg"
+  },
+  {
+   "id": "bts2-phys-123",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Graph reading: velocity-time segments",
+   "difficulty": 3,
+   "stem": "The velocity-time graph rises from 0 to 12 m/s in the first 4 s, then stays at 12 m/s. What is the acceleration during the first segment?",
+   "options": [
+    "12 m/s^2",
+    "3 m/s^2",
+    "0 m/s^2",
+    "48 m/s^2"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: acceleration is the slope of a velocity-time graph. Step 2: a = Δv/Δt = 12/4 = 3 m/s^2. Step 3: in the second segment velocity is constant, so a = 0 there. Answer: 3 m/s^2.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: variety pack (mixed formats)",
+    "keySource": "authored"
+   },
+   "image": "img/vt-two.svg"
+  },
+  {
+   "id": "bts2-phys-124",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Error spotting: friction statements",
+   "difficulty": 3,
+   "stem": "Which statement about friction is WRONG?",
+   "options": [
+    "Kinetic friction equals μ_k*N while sliding",
+    "Static friction can be any value from 0 up to μ_s*N",
+    "Static friction is always equal to μ_s*N",
+    "Friction can point along the motion, like when walking"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: kinetic friction really is f = μ_k*N. Step 2: static friction only adjusts up to a maximum: f ≤ μ_s*N, so it equals whatever push it resists — third statement is wrong. Step 3: walking is pushed forward by friction. Answer: 'Static friction is always equal to μ_s*N'.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: variety pack (mixed formats)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-125",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Impulse concept: airbags",
+   "difficulty": 2,
+   "stem": "A car passenger must lose the same amount of momentum in a crash either way. Why does an airbag reduce the injury force?",
+   "options": [
+    "It increases the momentum change",
+    "It stops the car faster",
+    "It extends the stopping time, so the force F = Δp/Δt is smaller",
+    "It increases the passenger's mass"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: Δp is the same in both cases. Step 2: force from impulse: F = Δp/Δt. Step 3: the airbag stretches Δt, so F becomes smaller. Answer: it extends the stopping time, so the force is smaller.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: variety pack (mixed formats)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-126",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Data table: force vs acceleration",
+   "difficulty": 3,
+   "stem": "For one cart, measurements give: F (N) = 0, 2, 4, 6 and a (m/s^2) = 0, 1, 2, 3. What is the cart's mass?",
+   "options": [
+    "0.5 kg",
+    "2 kg",
+    "6 kg",
+    "3 kg"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: from F = m*a, m = F/a. Step 2: take any row: 4 N / 2 m/s^2 = 2 kg (every row gives 2). Answer: 2 kg.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: variety pack (mixed formats)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-127",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Inertia in a moving bus",
+   "difficulty": 2,
+   "stem": "A passenger drops a ball in a moving bus. Ignoring air, where does the ball land relative to the passenger's feet?",
+   "options": [
+    "Behind the feet",
+    "In front of the feet",
+    "Exactly at the feet",
+    "It depends on the bus colour"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: while held, the ball already moves with the bus's velocity. Step 2: falling straight down does not change its horizontal velocity (inertia). Step 3: the bus also keeps that speed, so the ball lands at the feet. Answer: exactly at the feet.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: variety pack (mixed formats)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-128",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Misconception: force in a turn",
+   "difficulty": 3,
+   "stem": "In a turning car a passenger feels pushed toward the door (outward). Which force REALLY keeps the passenger moving in a circle?",
+   "options": [
+    "A centrifugal force pushing outward",
+    "Gravity pulling down",
+    "Static friction from the seat and door directed toward the centre of the turn",
+    "The engine force forward"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: circular motion needs a net force toward the centre (centripetal). Step 2: that inward force here comes from friction/contact with the seat and door. Step 3: 'centrifugal force' is not a real force in the ground frame — the feeling is inertia. Answer: friction toward the centre of the turn.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: variety pack (mixed formats)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-129",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Estimation: gravity between students",
+   "difficulty": 3,
+   "stem": "Estimate the gravitational attraction between two 60 kg students standing 1 m apart (G = 6.67×10^-11). About how large is it?",
+   "options": [
+    "about 10^3 N",
+    "about 10 N",
+    "about 10^-7 N",
+    "exactly zero"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: F = G*m1*m2/r^2 = 6.67×10^-11 * 60 * 60 / 1^2 ≈ 2.4×10^-7 N. Step 2: that is about 10^-7 N — utterly negligible next to everyday forces, which is why we never feel it. Answer: about 10^-7 N.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: variety pack (mixed formats)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-130",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Vectors: two forces at 120 degrees",
+   "difficulty": 3,
+   "stem": "Two forces of 10 N each act on a point with 120 degrees between them. What is the magnitude of the resultant force?",
+   "options": [
+    "20 N",
+    "0 N",
+    "10 N",
+    "17.3 N"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: put the forces head-to-tail: with equal 10 N forces at 120° they form a rhombus with a 60° angle. Step 2: the diagonal (resultant) equals the side here: R = 10 N (by the cosine law: R^2 = 10^2+10^2+2*10*10*cos120° = 100+100-100 = 100). Answer: 10 N.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: variety pack (mixed formats)",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-131",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Friction direction: walking",
+   "difficulty": 2,
+   "stem": "When a person walks forward, in which direction does the static friction from the ground act on the foot?",
+   "options": [
+    "Backward, opposing the motion",
+    "Forward — it is what propels the walker",
+    "Straight down",
+    "There is no friction when walking"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: the foot pushes backward on the ground. Step 2: by Newton's third law the ground pushes the foot forward. Step 3: that forward static friction is exactly what accelerates and propels the walker. Answer: forward.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: variety pack (mixed formats)",
+    "keySource": "authored"
+   }
   }
  ],
  "meta": {
