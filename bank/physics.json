@@ -1983,6 +1983,174 @@
     "ref": "authored: matching/image practice",
     "keySource": "authored"
    }
+  },
+  {
+   "id": "bts2-phys-083",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Definition: centripetal acceleration",
+   "difficulty": 2,
+   "stem": "Definition check. In uniform circular motion the speed stays constant, but the velocity direction keeps changing. Which acceleration describes this change of direction?",
+   "options": [
+    "Tangential acceleration",
+    "Centripetal acceleration",
+    "Angular speed",
+    "Angular acceleration"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: tangential acceleration changes the size of the speed — here it is zero. Step 2: the direction of velocity changes, and this is caused by an acceleration pointing to the centre of the circle. Step 3: by definition that is centripetal acceleration, a = v^2/R. Answer: centripetal acceleration.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: textbook p.81 style (1.8-1.9), creative variants",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-084",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Definition: angular speed",
+   "difficulty": 2,
+   "stem": "Definition check. Angular speed omega is defined as:",
+   "options": [
+    "the angle turned per unit time, omega = 2pi/T",
+    "the distance travelled per unit time",
+    "the number of centimetres in the radius",
+    "the speed divided by the diameter"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Step 1: angular speed measures rotation, not linear distance. Step 2: in one period T the body turns through a full angle 2pi. Step 3: so omega = 2pi/T (radians per second). Answer: the angle turned per unit time.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: textbook p.81 style (1.8-1.9), creative variants",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-085",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Definition: circumference",
+   "difficulty": 2,
+   "stem": "Definition check. The circumference of a circle of radius R is:",
+   "options": [
+    "C = pi*R",
+    "C = 2R",
+    "C = 2pi*R",
+    "C = R^2"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: the length of one full turn is the circumference. Step 2: it is 2pi times the radius (as shown on textbook p.81: circumference/diameter = pi). Step 3: diameter = 2R, so C = pi*2R = 2pi*R. Answer: C = 2pi*R.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: textbook p.81 style (1.8-1.9), creative variants",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-086",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Circular motion: roundabout cyclist",
+   "difficulty": 3,
+   "stem": "A cyclist rides around a roundabout of radius 20 m and makes one full circle in 40 s. What is the centripetal acceleration of the cyclist?",
+   "options": [
+    "0.5 m/s^2",
+    "5 m/s^2",
+    "0.05 m/s^2",
+    "3.14 m/s^2"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Step 1: speed v = circumference/time = 2pi*R/T = 2*3.14*20/40 = 3.14 m/s. Step 2: a = v^2/R = 3.14^2/20 = 9.87/20 ≈ 0.49 m/s^2. Answer: about 0.5 m/s^2.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: textbook p.81 style (1.8-1.9), creative variants",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-087",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Circular motion: washing machine",
+   "difficulty": 3,
+   "stem": "In a washing machine the clothes stick to the drum wall at radius 0.25 m. The speed of the clothes is 8 m/s. What centripetal acceleration do they experience?",
+   "options": [
+    "32 m/s^2",
+    "2 m/s^2",
+    "256 m/s^2",
+    "64 m/s^2"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: use a = v^2/R. Step 2: v^2 = 64, divide by R = 0.25 m: 64/0.25 = 256. Answer: 256 m/s^2 (about 26 times g — that is why water is squeezed out).",
+   "source": {
+    "type": "custom",
+    "ref": "authored: textbook p.81 style (1.8-1.9), creative variants",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-088",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Circular motion: bus on curved bridge",
+   "difficulty": 3,
+   "stem": "A bus crosses a curved bridge section of radius 100 m at 36 km/h. What is its centripetal acceleration?",
+   "options": [
+    "10 m/s^2",
+    "0.1 m/s^2",
+    "3.6 m/s^2",
+    "1 m/s^2"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Step 1: convert speed: 36 km/h = 10 m/s. Step 2: a = v^2/R = 10^2/100 = 100/100 = 1. Answer: 1 m/s^2.",
+   "source": {
+    "type": "custom",
+    "ref": "authored: textbook p.81 style (1.8-1.9), creative variants",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-089",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Angular speed: ferris wheel",
+   "difficulty": 3,
+   "stem": "A ferris wheel makes one full revolution in 120 s. Through what angle does a cabin turn in 30 s?",
+   "options": [
+    "2pi rad",
+    "pi rad",
+    "pi/2 rad",
+    "30 rad"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: 30 s is one quarter of the 120 s period. Step 2: in one full period the wheel turns 2pi rad, so in a quarter it turns 2pi/4 = pi/2 rad. Answer: pi/2 rad (90 degrees).",
+   "source": {
+    "type": "custom",
+    "ref": "authored: textbook p.81 style (1.8-1.9), creative variants",
+    "keySource": "authored"
+   }
   }
  ]
 }
