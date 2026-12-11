@@ -1122,17 +1122,17 @@
    }
   },
   {
-   "stem": "Match the items. Column I: I — mitochondrion, II — ribosome, III — chloroplast. Column II: a — photosynthesis in plant cells, b — protein synthesis, c — ATP energy production. Choose the correct combination.",
+   "stem": "Match each organelle to its function. Choose the correct combination.",
    "options": [
-    "I-a, II-b, III-c",
-    "I-c, II-b, III-a",
-    "I-c, II-a, III-b",
-    "I-b, II-c, III-a"
+    "1-a, 2-b, 3-c",
+    "1-c, 2-b, 3-a",
+    "1-c, 2-a, 3-b",
+    "1-b, 2-c, 3-a"
    ],
    "answers": [
     1
    ],
-   "explanation": "Step 1: mitochondria produce ATP, so I-c. Step 2: ribosomes build proteins, so II-b. Step 3: chloroplasts carry out photosynthesis, so III-a. Combination: I-c, II-b, III-a.",
+   "explanation": "Step 1: mitochondria produce ATP, so 1-c. Step 2: ribosomes build proteins, so 2-b. Step 3: chloroplasts carry out photosynthesis, so 3-a. Combination: 1-c, 2-b, 3-a.",
    "id": "bts2-bio-047",
    "book": "biology",
    "grade": 9,
@@ -1143,20 +1143,32 @@
     "type": "custom",
     "ref": "authored: matching/image practice",
     "keySource": "authored"
+   },
+   "match": {
+    "left": [
+     "mitochondrion",
+     "ribosome",
+     "chloroplast"
+    ],
+    "right": [
+     "photosynthesis in plant cells",
+     "protein synthesis",
+     "ATP energy production"
+    ]
    }
   },
   {
-   "stem": "Match the items. Column I: I — insulin, II — adrenaline, III — thyroxine. Column II: a — lowers blood glucose, b — raises heart rate under stress, c — sets the metabolic rate. Choose the correct combination.",
+   "stem": "Match each hormone to its action. Choose the correct combination.",
    "options": [
-    "I-a, II-b, III-c",
-    "I-b, II-a, III-c",
-    "I-a, II-c, III-b",
-    "I-c, II-b, III-a"
+    "1-a, 2-b, 3-c",
+    "1-b, 2-a, 3-c",
+    "1-a, 2-c, 3-b",
+    "1-c, 2-b, 3-a"
    ],
    "answers": [
     0
    ],
-   "explanation": "Step 1: insulin lowers blood glucose, so I-a. Step 2: adrenaline raises heart rate in stress, so II-b. Step 3: thyroxine controls metabolic rate, so III-c.",
+   "explanation": "Step 1: insulin lowers blood glucose, so 1-a. Step 2: adrenaline raises heart rate in stress, so 2-b. Step 3: thyroxine controls metabolic rate, so 3-c.",
    "id": "bts2-bio-048",
    "book": "biology",
    "grade": 9,
@@ -1167,6 +1179,18 @@
     "type": "custom",
     "ref": "authored: matching/image practice",
     "keySource": "authored"
+   },
+   "match": {
+    "left": [
+     "insulin",
+     "adrenaline",
+     "thyroxine"
+    ],
+    "right": [
+     "lowers blood glucose",
+     "raises heart rate under stress",
+     "sets the metabolic rate"
+    ]
    }
   },
   {
@@ -1218,6 +1242,85 @@
     "keySource": "authored"
    },
    "image": "img/bio-leaf.svg"
+  },
+  {
+   "id": "bts2-bio-051",
+   "book": "biology",
+   "grade": 9,
+   "chapter": "Cell biology and regulation",
+   "topic": "Matching (two-column): organelles",
+   "difficulty": 2,
+   "stem": "Match each organelle to its function.",
+   "options": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: nucleus — d. Step 2: mitochondrion — b. Step 3: ribosome — a. Step 4: chloroplast — c. Combination: 1-d, 2-b, 3-a, 4-c.",
+   "match": {
+    "left": [
+     "nucleus",
+     "mitochondrion",
+     "ribosome",
+     "chloroplast"
+    ],
+    "right": [
+     "protein synthesis",
+     "ATP energy production",
+     "photosynthesis",
+     "stores DNA and controls the cell"
+    ]
+   },
+   "source": {
+    "type": "custom",
+    "ref": "authored: two-column matching practice",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-bio-052",
+   "book": "biology",
+   "grade": 9,
+   "chapter": "Cell biology and regulation",
+   "topic": "Matching (two-column): processes and places",
+   "difficulty": 3,
+   "stem": "Match each process to where or how it happens.",
+   "options": [
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-a, 2-d, 3-c, 4-b"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: filtration in the nephron — d. Step 2: reabsorption in the nephron — c. Step 3: glycolysis — b. Step 4: completion of aerobic respiration — a. Combination: 1-d, 2-c, 3-b, 4-a.",
+   "match": {
+    "left": [
+     "filtration in the nephron",
+     "reabsorption in the nephron",
+     "glycolysis",
+     "completion of aerobic respiration"
+    ],
+    "right": [
+     "in mitochondria",
+     "glucose splitting in the cytoplasm",
+     "useful substances pass back to the blood",
+     "small molecules pass from blood to the capsule"
+    ]
+   },
+   "source": {
+    "type": "custom",
+    "ref": "authored: two-column matching practice",
+    "keySource": "authored"
+   }
   }
- ]
+ ],
+ "meta": {
+  "guideHtml": "<div style=\"border:1px solid var(--line,#888);border-radius:14px;padding:18px 20px;margin-top:18px;background:var(--surface,#fff)\">\n<h2 style=\"margin:0 0 6px;color:var(--accent,#2563eb)\">Биология: ключевые темы БТС-2</h2>\n<p style=\"margin:0 0 14px\">Банк делится на пять блоков: дыхание, почки, нервная регуляция, транспорт у растений, клетка. Ниже — суть каждого одной таблицей.</p>\n\n<h3>Клетка и дыхание</h3>\n<table>\n<tr><th>Структура</th><th>Работа</th></tr>\n<tr><td>Ядро</td><td>хранение ДНК, управление клеткой</td></tr>\n<tr><td>Митохондрии</td><td>аэробное дыхание → ATP</td></tr>\n<tr><td>Рибосомы</td><td>синтез белков</td></tr>\n<tr><td>Хлоропласты</td><td>фотосинтез (только растения)</td></tr>\n</table>\n<ul>\n<li>Аэробное дыхание: глюкоза + O<sub>2</sub> → CO<sub>2</sub> + H<sub>2</sub>O + ~30–32 ATP. Продукты: CO<sub>2</sub> и вода.</li>\n<li>Гликолиз идёт в цитоплазме всегда. Без кислорода: молочнокислое брожение (мышцы, эритроциты) и спиртовое (дрожжи) — всего ~2 ATP.</li>\n<li>Эритроциты без ядра и митохондрий живут на гликолизе в цитоплазме.</li>\n<li>Усталость мышц при нагрузке = накопление молочной кислоты.</li>\n</ul>\n\n<h3>Почки и нефрон</h3>\n<ul>\n<li>Нефрон — в почках. Образование мочи по порядку: <b>фильтрация → реабсорбция → секреция</b>.</li>\n<li>Фильтр пропускает воду, глюкозу, соли, мочевину. Белки и клетки крови не проходят — остаются в крови.</li>\n<li>Вред почкам: избыток соли и минералов (камни), лекарства, красители, инфекции снизу вверх (уретра → мочевой пузырь → почки).</li>\n<li>Цистит — воспаление мочевого пузыря; пиелонефрит — почек; энурез — недержание (bedwetting).</li>\n<li>Плюс почкам: вода, диета, физкультура, гигиена.</li>\n</ul>\n\n<h3>Азотистые отходы (кто что выделяет)</h3>\n<table>\n<tr><th>Группа</th><th>Продукт</th><th>Почему</th></tr>\n<tr><td>Рыбы, земноводные</td><td>аммиак</td><td>воды много, токсин уходит с водой</td></tr>\n<tr><td>Млекопитающие</td><td>мочевина</td><td>растворима, умеренно токсична, есть почки</td></tr>\n<tr><td>Пресмыкающиеся, птицы, насекомые</td><td>мочевая кислота</td><td>сухие условия: почти без воды</td></tr>\n</table>\n<p>Азот берут из белков и нуклеиновых кислот (других N-содержащих макромолекул в пище нет).</p>\n\n<h3>Нервная система и регуляция</h3>\n<ul>\n<li>Нейроны + глиальные клетки (поддержка и защита, без импульсов).</li>\n<li>Мембранный потенциал — разница зарядов внутри/снаружи клетки (−70 mV в покое).</li>\n<li>Pacemaker сердца — синоатриальный узел (SA), импульс идёт от него по сердцу.</li>\n<li>Нервная регуляция — быстрая (импульсы). Гуморальная — гормонами через кровь: медленная, долгая, повсеместная.</li>\n<li>Адреналин (эпинефрин) при стрессе: учащает сердце, поднимает давление, мобилизует глюкозу.</li>\n<li>Холод: сосуды рук/ног сужаются → больше крови в ядре → давление растёт.</li>\n</ul>\n\n<h3>Транспорт у растений</h3>\n<ul>\n<li>Ксилема: вода и минералы вверх от корней. Флоэма: органика (сахара) от листьев к корням, плодам, цветкам.</li>\n<li>Аналогия: флоэма ≈ кровеносная система человека (переносит вещества между органами).</li>\n<li>Свет открывает устьица → транспирация растёт; пакет на лист собирает водяной пар с листьев.</li>\n</ul>\n</div>\n"
+ }
 }

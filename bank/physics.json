@@ -182,7 +182,7 @@
    "chapter": "3.5 Applications",
    "topic": "3.5 Applications",
    "difficulty": 2,
-   "stem": "If the distance between two ships, one weighing 8×105 tons and the other 3×105 tons is 2 km. Find the gravitational force between these ships. (Take G = 6.67×10–11 N·m2 /kg2 )",
+   "stem": "If the distance between two ships, one weighing 8×10^5 tons and the other 3×10^5 tons is 2 km. Find the gravitational force between these ships. (Take G = 6.67×10^-11 N·m2 /kg2 )",
    "options": [
     "≈ 2 N",
     "≈ 4 N",
@@ -645,7 +645,7 @@
    "chapter": "3.5 Applications",
    "topic": "3.5 Applications",
    "difficulty": 2,
-   "stem": "Two ships are 6 kilometers apart. One ship weighs 8×105 tons, and the other weighs 3×106 tons. What is the gravitational force between them? ( G=6,6×10−11 Nm2 /kg2 ).",
+   "stem": "Two ships are 6 kilometers apart. One ship weighs 8×10^5 tons, and the other weighs 3×10^6 tons. What is the gravitational force between them? ( G=6,6×10^-11 N·m^2/kg^2 ).",
    "options": [
     "1,1 N",
     "2,2 N",
@@ -1701,21 +1701,33 @@
    "chapter": "Сабит ағайдың деңгейі",
    "topic": "Matching: Newton's laws",
    "difficulty": 3,
-   "stem": "Matching. I. A body keeps its velocity when the net force is zero. II. Acceleration is proportional to the net force. III. Action and reaction are equal and opposite.\nMatch the laws: a) Newton's second law, b) Newton's third law, c) Newton's first law.",
+   "stem": "Matching. Match each description to a law.",
    "options": [
-    "I-a, II-b, III-c",
-    "I-c, II-a, III-b",
-    "I-b, II-c, III-a",
-    "I-c, II-b, III-a"
+    "1-a, 2-b, 3-c",
+    "1-c, 2-a, 3-b",
+    "1-b, 2-c, 3-a",
+    "1-c, 2-b, 3-a"
    ],
    "answers": [
     1
    ],
-   "explanation": "Step by step: I describes inertia / velocity unchanged with zero net force = FIRST law (c). II is a proportional to F = SECOND law (a). III is action-reaction pairs = THIRD law (b). So I-c, II-a, III-b.",
+   "explanation": "Step by step: 1 describes inertia / velocity unchanged with zero net force = FIRST law (c). 2 is a proportional to F = SECOND law (a). 3 is action-reaction pairs = THIRD law (b). So 1-c, 2-a, 3-b.",
    "source": {
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
     "keySource": "authored"
+   },
+   "match": {
+    "left": [
+     "A body keeps its velocity when the net force is zero.",
+     "Acceleration is proportional to the net force.",
+     "Action and reaction are equal and opposite."
+    ],
+    "right": [
+     "Newton's second law",
+     "Newton's third law",
+     "Newton's first law"
+    ]
    }
   },
   {
@@ -1725,21 +1737,33 @@
    "chapter": "Сабит ағайдың деңгейі",
    "topic": "Matching: laws in life situations",
    "difficulty": 3,
-   "stem": "Matching situations to laws. I. A passenger lurches forward when the bus brakes sharply. II. A loaded cart accelerates more when pushed harder. III. A rocket moves up by pushing gas down.\nMatch: a) Newton's first law (inertia), b) Newton's second law, c) Newton's third law.",
+   "stem": "Matching situations to laws. Match each situation to a law.",
    "options": [
-    "I-b, II-c, III-a",
-    "I-a, II-b, III-c",
-    "I-c, II-a, III-b",
-    "I-a, II-c, III-b"
+    "1-b, 2-c, 3-a",
+    "1-a, 2-b, 3-c",
+    "1-c, 2-a, 3-b",
+    "1-a, 2-c, 3-b"
    ],
    "answers": [
     1
    ],
-   "explanation": "Step by step: I — the body tends to keep its motion (inertia) = FIRST law (a). II — bigger force, bigger acceleration = SECOND law (b). III — rocket pushes gas, gas pushes rocket back = THIRD law (c). So I-a, II-b, III-c.",
+   "explanation": "Step by step: 1 — the body tends to keep its motion (inertia) = FIRST law (a). 2 — bigger force, bigger acceleration = SECOND law (b). 3 — rocket pushes gas, gas pushes rocket back = THIRD law (c). So 1-a, 2-b, 3-c.",
    "source": {
     "type": "custom",
     "ref": "authored: Сабит ағайдың деңгейі (critical thinking)",
     "keySource": "authored"
+   },
+   "match": {
+    "left": [
+     "A passenger lurches forward when the bus brakes sharply.",
+     "A loaded cart accelerates more when pushed harder.",
+     "A rocket moves up by pushing gas down."
+    ],
+    "right": [
+     "Newton's first law (inertia)",
+     "Newton's second law",
+     "Newton's third law"
+    ]
    }
   },
   {
@@ -1887,17 +1911,17 @@
    }
   },
   {
-   "stem": "Match the items. Column I: I — velocity, II — force, III — energy. Column II: a — m/s, b — N (newton), c — J (joule). Choose the correct combination.",
+   "stem": "Match each quantity to its unit. Choose the correct combination.",
    "options": [
-    "I-a, II-b, III-c",
-    "I-b, II-a, III-c",
-    "I-a, II-c, III-b",
-    "I-c, II-b, III-a"
+    "1-a, 2-b, 3-c",
+    "1-b, 2-a, 3-c",
+    "1-a, 2-c, 3-b",
+    "1-c, 2-b, 3-a"
    ],
    "answers": [
     0
    ],
-   "explanation": "Step 1: velocity is measured in m/s, so I-a. Step 2: force is measured in newtons, so II-b. Step 3: energy (and work) is measured in joules, so III-c. Combination: I-a, II-b, III-c.",
+   "explanation": "Step 1: velocity is measured in m/s, so 1-a. Step 2: force is measured in newtons, so 2-b. Step 3: energy (and work) is measured in joules, so 3-c. Combination: 1-a, 2-b, 3-c.",
    "id": "bts2-phys-079",
    "book": "physics",
    "grade": 9,
@@ -1908,20 +1932,32 @@
     "type": "custom",
     "ref": "authored: matching/image practice",
     "keySource": "authored"
+   },
+   "match": {
+    "left": [
+     "velocity",
+     "force",
+     "energy"
+    ],
+    "right": [
+     "m/s",
+     "N (newton)",
+     "J (joule)"
+    ]
    }
   },
   {
-   "stem": "Match the items. Column I: I — Newton's first law, II — Newton's second law, III — Newton's third law. Column II: a — a body keeps its velocity when the net force is zero, b — acceleration is proportional to the net force (F = ma), c — forces act in equal opposite pairs. Choose the correct combination.",
+   "stem": "Match each law to its statement. Choose the correct combination.",
    "options": [
-    "I-b, II-a, III-c",
-    "I-a, II-c, III-b",
-    "I-a, II-b, III-c",
-    "I-c, II-b, III-a"
+    "1-b, 2-a, 3-c",
+    "1-a, 2-c, 3-b",
+    "1-a, 2-b, 3-c",
+    "1-c, 2-b, 3-a"
    ],
    "answers": [
     2
    ],
-   "explanation": "Step 1: the first law is inertia — velocity stays constant without net force, so I-a. Step 2: the second law gives F = ma, so II-b. Step 3: the third law is action–reaction pairs, so III-c. Combination: I-a, II-b, III-c.",
+   "explanation": "Step 1: the first law is inertia — velocity stays constant without net force, so 1-a. Step 2: the second law gives F = ma, so 2-b. Step 3: the third law is action–reaction pairs, so 3-c. Combination: 1-a, 2-b, 3-c.",
    "id": "bts2-phys-080",
    "book": "physics",
    "grade": 9,
@@ -1932,6 +1968,18 @@
     "type": "custom",
     "ref": "authored: matching/image practice",
     "keySource": "authored"
+   },
+   "match": {
+    "left": [
+     "Newton's first law",
+     "Newton's second law",
+     "Newton's third law"
+    ],
+    "right": [
+     "a body keeps its velocity when the net force is zero",
+     "acceleration is proportional to the net force (F = ma)",
+     "forces act in equal opposite pairs"
+    ]
    }
   },
   {
@@ -2487,6 +2535,85 @@
     "ref": "authored: from teacher lesson slides (Telegram Desktop)",
     "keySource": "authored"
    }
+  },
+  {
+   "id": "bts2-phys-118",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Matching (two-column): situations and laws",
+   "difficulty": 3,
+   "stem": "Match each situation to its explanation.",
+   "options": [
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-d, 2-c, 3-a, 4-b"
+   ],
+   "answers": [
+    1
+   ],
+   "explanation": "Step 1: A passenger lurches forward when the bus brakes sharply — c. Step 2: A loaded cart accelerates more when pushed harder — a. Step 3: A rocket moves up by pushing gas down — b. Step 4: Scales in an accelerating lift read more than usual — d. Combination: 1-c, 2-a, 3-b, 4-d.",
+   "match": {
+    "left": [
+     "A passenger lurches forward when the bus brakes sharply",
+     "A loaded cart accelerates more when pushed harder",
+     "A rocket moves up by pushing gas down",
+     "Scales in an accelerating lift read more than usual"
+    ],
+    "right": [
+     "Newton's second law",
+     "Newton's third law",
+     "Newton's first law (inertia)",
+     "apparent weight increases: N = m(g+a)"
+    ]
+   },
+   "source": {
+    "type": "custom",
+    "ref": "authored: two-column matching practice",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-phys-119",
+   "book": "physics",
+   "grade": 9,
+   "chapter": "Сабит ағайдың деңгейі",
+   "topic": "Matching (two-column): quantities and units",
+   "difficulty": 2,
+   "stem": "Match each physical quantity to its unit.",
+   "options": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "answers": [
+    2
+   ],
+   "explanation": "Step 1: velocity — b. Step 2: force — d. Step 3: energy — a. Step 4: power — c. Combination: 1-b, 2-d, 3-a, 4-c.",
+   "match": {
+    "left": [
+     "velocity",
+     "force",
+     "energy",
+     "power"
+    ],
+    "right": [
+     "joule (J)",
+     "m/s",
+     "watt (W)",
+     "newton (N)"
+    ]
+   },
+   "source": {
+    "type": "custom",
+    "ref": "authored: two-column matching practice",
+    "keySource": "authored"
+   }
   }
- ]
+ ],
+ "meta": {
+  "guideHtml": "<div style=\"border:1px solid var(--line,#888);border-radius:14px;padding:18px 20px;margin-top:18px;background:var(--surface,#fff)\">\n<h2 style=\"margin:0 0 6px;color:var(--accent,#2563eb)\">Физика: шпаргалка по темам БТС-2</h2>\n<p style=\"margin:0 0 14px\">Все формулы главы 1–3 в одном месте. На экзамене: сначала определись, какой раздел, потом бери формулу из его строки.</p>\n\n<h3>1.8–1.9 Угловая скорость и центростремительное ускорение</h3>\n<table>\n<tr><th>Величина</th><th>Формула</th><th>Смысл</th></tr>\n<tr><td>Угловая скорость ω</td><td>ω = 2π/T = 2πν</td><td>угол в радианах за секунду</td></tr>\n<tr><td>Линейная скорость v</td><td>v = 2πR/T = ωR</td><td>скорость по окружности</td></tr>\n<tr><td>Центростремительное a</td><td>a = v²/R = ω²R</td><td>всегда к центру окружности</td></tr>\n</table>\n<p>Пример: v = 10 m/s, R = 100 m → a = 100/100 = 1 m/s². Двойная скорость → ускорение ×4 (зависит от v²).</p>\n\n<h3>2.1 Звёздные величины</h3>\n<ul>\n<li>Яркость: разница в 5 величин = в 100 раз ярче. Отношение = 2.5<sup>Δm</sup> (Δm=1 → 2.5 раза, Δm=6−1=5 → 100 раз).</li>\n<li>Меньшее число = ярче звезда (Солнце −27, Сириус −1, Полярная +2).</li>\n<li>Расстояние ×2 → в 4 раза тусклее (+1.5m); ×4 → в 16 раз (+3m).</li>\n<li>10 пк (pc = парсек) — стандарт: там видимая величина равна абсолютной.</li>\n</ul>\n\n<h3>2.2 Небесные объекты и UTC</h3>\n<ul>\n<li>UTC — всемирное время (Гринвич). Местное = UTC + смещение города. Астана = UTC+6.</li>\n<li>Пример: Токио (UTC+9) 19:00 → Астана = 19 − (9−6) = 16:00.</li>\n<li>Широта по кульминации звезды: φ = 90° + δ − h (δ — склонение, h — высота в кульминации).</li>\n<li>На полюсе звёзды кружат параллельно горизонту и не заходят; на экваторе восходят и заходят вертикально.</li>\n</ul>\n\n<h3>3.1–3.4 Сила и законы Ньютона</h3>\n<ul>\n<li><b>1 закон:</b> без net force скорость не меняется (инерция).</li>\n<li><b>2 закон:</b> F = ma, ускорение — в сторону net force. Единица: 1 Н = 1 кг·м/с².</li>\n<li><b>3 закон:</b> действие = противодействие, силы приложены к РАЗНЫМ телам (нога — земля, пуля — ружьё).</li>\n<li>Net force = 0 ⇔ a = 0 ⇔ скорость постоянна (в т.ч. покой).</li>\n</ul>\n\n<h3>3.5 Применение: трение, наклонная, лифт</h3>\n<ul>\n<li>Трение покоя: f ≤ μ<sub>s</sub>N (держится, «подстраивается» под толчок). Трение скольжения: f = μ<sub>k</sub>N.</li>\n<li>Постоянная скорость по горизонтали → трение = толкающая сила (баланс).</li>\n<li>Наклонная без трения: a = g·sinα, N = mg·cosα.</li>\n<li>Ящик в покое под толчком меньше μ<sub>s</sub>N не сдвинется: трение = толчку.</li>\n</ul>\n\n<h3>3.7–3.8 Вес и ускорение, невесомость</h3>\n<ul>\n<li>Вес покоя: W = mg. Лифт вверх с ускорением a: весы покажут N = m(g+a) — тяжелее.</li>\n<li>Лифт вниз: N = m(g−a) — легче. Свободное падение (a=g): N=0 — невесомость.</li>\n<li>Пример: 80 кг, вверх a=3 m/s² → 80·13 = 1040 Н.</li>\n</ul>\n\n<h3>3.9–3.13 Гравитация и спутники</h3>\n<ul>\n<li>Всемирное тяготение: F = G·m<sub>1</sub>m<sub>2</sub>/r², G = 6.67×10<sup>−11</sup> Н·м²/кг². Расстояние ×3 → сила ÷9.</li>\n<li>g на высоте h: g′ = g·(R/(R+h))². На высоте радиуса Земли (r=2R): g/4.</li>\n<li>Точка нулевой гравитации Земля–Луна: дистанции относятся как √81:1 = 9:1 от Земли (ближе к Луне).</li>\n<li>Круговая орбита: v = √(GM/r), период T = 2π√(r³/(GM)). Выше орбита → скорость меньше, период больше.</li>\n<li>Скорость убегания Земли ≈ 11 km/s: 5 km/s — недостаточно, ракета вернётся.</li>\n</ul>\n</div>\n"
+ }
 }

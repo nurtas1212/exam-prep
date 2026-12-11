@@ -107,6 +107,8 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
 .motion-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px;color:var(--muted);font-size:12px}
 .motion-row label{display:inline-flex;gap:7px;align-items:center;cursor:pointer;color:var(--ink);font-weight:600}
 .motion-hint{opacity:.75}
+.exam-countdown{margin-top:16px;font-size:13px;color:var(--muted)}
+.exam-countdown b{color:var(--gold)}
 .page-flip,.boom,.sway,.wing-l,.wing-r,.flag-wave{transform-box:fill-box}
 .page-flip{transform-origin:left center}
 .boom{transform-origin:center}
@@ -250,7 +252,8 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
     <p class="lb-status" id="ownerStatus" role="status"></p>
   </section>
 
-<div class="motion-row">
+<div class="exam-countdown" id="examCountdown" role="status"></div>
+  <div class="motion-row">
     <label><input type="checkbox" id="reduceMotionToggle"> Уменьшить движение</label>
     <span class="motion-hint">вкл — анимации на карточках остановлены и играют только при нажатии; выкл — анимируются сами</span>
   </div>
@@ -1157,6 +1160,21 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
     });
   })();
 
+  function updateCountdown() {
+    const el = document.getElementById('examCountdown');
+    if (!el) return;
+    const now = new Date();
+    const fmt = (d, label) => {
+      const diff = d - now;
+      if (diff <= 0) return label + ': <b>сегодня</b>';
+      const days = Math.floor(diff / 864e5);
+      const hrs = Math.floor((diff % 864e5) / 36e5);
+      return label + ': <b>' + days + ' дн. ' + hrs + ' ч.</b>';
+    };
+    el.innerHTML = fmt(new Date(2026, 11, 14, 9, 0), '14 декабря') + ' &nbsp;·&nbsp; ' + fmt(new Date(2026, 11, 15, 9, 0), '15 декабря');
+  }
+  updateCountdown();
+  setInterval(updateCountdown, 60000);
   function renderCards() {
     const grid = $('#grid');
     grid.innerHTML = SUBJECTS.map(s => {

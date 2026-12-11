@@ -841,7 +841,7 @@
    "chapter": "metal",
    "topic": "metal",
    "difficulty": 2,
-   "stem": "Which one of the following statements describes environmental effect of mining processes? Mining factories give majority of income to Kazakhstan by selling metals and their ores...",
+   "stem": "Which one of the following statements describes environmental effect of mining processes?",
    "options": [
     "While extracting metal factories produce chemical pollutants only to air.",
     "While extracting metal factories produce chemical pollutants which are recycled thus factories are environmentally safe.",
@@ -1771,17 +1771,17 @@
    }
   },
   {
-   "stem": "Match the items. Column I: I — H2O, II — CO2, III — NaCl. Column II: a — sodium chloride, table salt, b — carbon dioxide, the gas plants absorb, c — water. Choose the correct combination.",
+   "stem": "Match each formula to its substance name. Choose the correct combination.",
    "options": [
-    "I-a, II-b, III-c",
-    "I-c, II-b, III-a",
-    "I-c, II-a, III-b",
-    "I-b, II-c, III-a"
+    "1-a, 2-b, 3-c",
+    "1-c, 2-b, 3-a",
+    "1-c, 2-a, 3-b",
+    "1-b, 2-c, 3-a"
    ],
    "answers": [
     1
    ],
-   "explanation": "Step 1: H2O is water, so I-c. Step 2: CO2 is carbon dioxide, absorbed by plants, so II-b. Step 3: NaCl is sodium chloride (table salt), so III-a.",
+   "explanation": "Step 1: H2O is water, so 1-c. Step 2: CO2 is carbon dioxide, absorbed by plants, so 2-b. Step 3: NaCl is sodium chloride (table salt), so 3-a.",
    "id": "bts2-chem-075",
    "book": "chemistry",
    "grade": 9,
@@ -1792,20 +1792,32 @@
     "type": "custom",
     "ref": "authored: matching/image practice",
     "keySource": "authored"
+   },
+   "match": {
+    "left": [
+     "H2O",
+     "CO2",
+     "NaCl"
+    ],
+    "right": [
+     "sodium chloride, table salt",
+     "carbon dioxide, the gas plants absorb",
+     "water"
+    ]
    }
   },
   {
-   "stem": "Match the items. Column I: I — acidic oxide, II — basic oxide, III — amphoteric oxide. Column II: a — SO2, b — CaO, c — Al2O3. Choose the correct combination.",
+   "stem": "Match each oxide class to its example. Choose the correct combination.",
    "options": [
-    "I-a, II-b, III-c",
-    "I-b, II-a, III-c",
-    "I-a, II-c, III-b",
-    "I-c, II-b, III-a"
+    "1-a, 2-b, 3-c",
+    "1-b, 2-a, 3-c",
+    "1-a, 2-c, 3-b",
+    "1-c, 2-b, 3-a"
    ],
    "answers": [
     0
    ],
-   "explanation": "Step 1: SO2 is an acidic oxide (forms an acid with water), so I-a. Step 2: CaO is a basic oxide (forms a base), so II-b. Step 3: Al2O3 is amphoteric — reacts with both acids and bases — so III-c.",
+   "explanation": "Step 1: SO2 is an acidic oxide (forms an acid with water), so 1-a. Step 2: CaO is a basic oxide (forms a base), so 2-b. Step 3: Al2O3 is amphoteric — reacts with both acids and bases — so 3-c.",
    "id": "bts2-chem-076",
    "book": "chemistry",
    "grade": 9,
@@ -1816,6 +1828,18 @@
     "type": "custom",
     "ref": "authored: matching/image practice",
     "keySource": "authored"
+   },
+   "match": {
+    "left": [
+     "acidic oxide",
+     "basic oxide",
+     "amphoteric oxide"
+    ],
+    "right": [
+     "SO2",
+     "CaO",
+     "Al2O3"
+    ]
    }
   },
   {
@@ -1867,6 +1891,82 @@
     "keySource": "authored"
    },
    "image": "img/chem-fe-tile.svg"
+  },
+  {
+   "id": "bts2-chem-079",
+   "book": "chemistry",
+   "grade": 9,
+   "chapter": "Chemistry basics",
+   "topic": "Matching (two-column): symbols",
+   "difficulty": 2,
+   "stem": "Match each chemical symbol to the element name.",
+   "options": [
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-a, 2-c, 3-d, 4-b"
+   ],
+   "answers": [
+    0
+   ],
+   "explanation": "Step 1: Fe — c. Step 2: Cu — d. Step 3: Zn — b. Step 4: Ag — a. Combination: 1-c, 2-d, 3-b, 4-a.",
+   "match": {
+    "left": [
+     "Fe",
+     "Cu",
+     "Zn",
+     "Ag"
+    ],
+    "right": [
+     "silver",
+     "zinc",
+     "iron",
+     "copper"
+    ]
+   },
+   "source": {
+    "type": "custom",
+    "ref": "authored: two-column matching practice",
+    "keySource": "authored"
+   }
+  },
+  {
+   "id": "bts2-chem-080",
+   "book": "chemistry",
+   "grade": 9,
+   "chapter": "Chemistry basics",
+   "topic": "Matching (two-column): substance classes",
+   "difficulty": 2,
+   "stem": "Match each substance to its class.",
+   "options": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "answers": [
+    3
+   ],
+   "explanation": "Step 1: SO2 — c. Step 2: CaO — d. Step 3: HCl — b. Step 4: NaCl — a. Combination: 1-c, 2-d, 3-b, 4-a.",
+   "match": {
+    "left": [
+     "SO2",
+     "CaO",
+     "HCl",
+     "NaCl"
+    ],
+    "right": [
+     "salt",
+     "acid",
+     "acidic oxide",
+     "basic oxide"
+    ]
+   },
+   "source": {
+    "type": "custom",
+    "ref": "authored: two-column matching practice",
+    "keySource": "authored"
+   }
   }
  ],
  "meta": {
