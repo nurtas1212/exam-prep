@@ -18,7 +18,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "An arithmetic sequence has the same difference between consecutive terms. In -2, -4, -6, -8 the difference is always -2. In the others the differences change (1,2,4,6: +1,+2,+2). Answer: -2, -4, -6, -8.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q1",
@@ -43,7 +43,7 @@
    "answers": [
     4
    ],
-   "explanation": "Correct answer: E.",
+   "explanation": "a1 = 0, d = 2. The 10th term a10 = 0 + 9*2 = 18. Sum S10 = 10/2*(0 + 18) = 90. Answer: 90.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q2",
@@ -68,7 +68,7 @@
    "answers": [
     4
    ],
-   "explanation": "Correct answer: E.",
+   "explanation": "One table seats 4, each extra table adds 2 seats: n tables seat 2n + 2. For 20 tables: 2*20 + 2 = 42. Answer: 42.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q3",
@@ -93,7 +93,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "After inserting 43 numbers we get 45 terms with a1 = 3 and a45 = 25. S45 = 45/2*(3 + 25) = 45*14 = 630. Answer: 630.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q4",
@@ -118,7 +118,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "d = (a20 - a11)/9 = (35 - 8)/9 = 3. Going back from a11 to a3 is 8 steps: a3 = 8 - 8*3 = -16. Answer: -16.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q5",
@@ -143,7 +143,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Each row has 2 seats more: d = 2. The last (30th) row: a30 = 70 + 29*2 = 128 seats. Answer: 128.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q6",
@@ -168,7 +168,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "The terms are 0.5, a, b, c, 2.5 with d = (2.5 - 0.5)/4 = 0.5. So a = 1.0, b = 1.5, c = 2.0 and a + b + c = 4.5. Answer: 4.5.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q7",
@@ -193,7 +193,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "The recurrence a_n = 2 + a_(n-1) means each term is 2 more than the previous: 1, 3, 5, 7. Sum of the first four: 1+3+5+7 = 16. Answer: 16.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q8",
@@ -218,7 +218,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Differences: 4.5-1 = 3.5, 9.5-4.5 = 5, 16.5-9.5 = 7. They are not equal, so the sequence is not arithmetic. Answer: not arithmetic.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q10",
@@ -243,7 +243,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "a5 = a1 + 4d, so 45 = 5 + 4d, hence d = 40/4 = 10. Answer: 10.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q11",
@@ -268,7 +268,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "80 = -1 + (n-1)*9 gives (n-1)*9 = 81, so n-1 = 9 and n = 10. Answer: 10th.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q12",
@@ -293,7 +293,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "d = (28 - 8)/5 = 4. Then a7 = 8 + 6*4 = 32, and S7 = 7/2*(8 + 32) = 140. Answer: 140.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q13",
@@ -318,7 +318,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "b4 = b1*q^3 = 2*3^3 = 2*27 = 54. Answer: 54.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q14",
@@ -343,7 +343,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "In a geometric sequence x^2 = 1*4 = 4, so x = 2 (x = -2 gives a sum not in the options). Terms: 1, 2, 4, 8; sum of the first four = 15. Answer: 15.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q15",
@@ -368,7 +368,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "New cases double daily starting from 2: day 1: 2, day 2: 4, day 3: 8, day 4: 16, day 5: 32. Total over 5 days = 2+4+8+16+32 = 62. Answer: 62.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q16",
@@ -393,7 +393,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "After n days the remaining distance is 1200/2^n km, so covered = 1200 - 1200/2^n. Set equal to 1125: 1200/2^n = 75, 2^n = 16, n = 4. Answer: 4 days.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q17",
@@ -418,7 +418,7 @@
    "answers": [
     4
    ],
-   "explanation": "Correct answer: E.",
+   "explanation": "S4 = b1*(q^4 - 1)/(q - 1) = 2*(81 - 1)/(-3 - 1) = 2*80/(-4) = -40. Check directly: 2 - 6 + 18 - 54 = -40. Answer: -40.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q18",
