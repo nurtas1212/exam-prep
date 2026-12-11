@@ -18,7 +18,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Aerobic respiration: glucose + oxygen → carbon dioxide + water + energy. Glucose and oxygen are reactants (input), water is a product (output). Answer: water.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q24",
@@ -43,7 +43,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Fermentation (II lactic acid and III alcoholic) takes place entirely in the cytoplasm. Aerobic respiration starts there but is completed inside mitochondria, so it is not cytoplasm-only. Answer: II and III.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q25",
@@ -68,7 +68,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "When oxygen supply cannot keep up during hard exercise, muscles switch to anaerobic glycolysis — lactic acid fermentation — which produces ATP without oxygen (and lactate as a by-product). Answer: lactic acid fermentation.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q26",
@@ -93,7 +93,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Working muscles demand far more ATP than the incoming oxygen can support through aerobic respiration, so cells switch to fermentation. Answer: muscles work so hard that incoming oxygen is not enough.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q27",
@@ -118,7 +118,7 @@
    "answers": [
     4
    ],
-   "explanation": "Correct answer: E.",
+   "explanation": "Nephrons are the microscopic filtering units of the kidneys — each kidney contains about a million of them. Answer: in kidneys.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q28",
@@ -143,7 +143,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "In filtration water, glucose, amino acids, salts and urea pass into Bowman's capsule, but large protein molecules and blood cells stay in the blood. Answer: proteins.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q29",
@@ -168,7 +168,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Eating watermelon is harmless (it even helps flush the kidneys). Excess salt, many medications, food colorings and bacteria harm the kidneys. Answer: eating watermelon.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q30",
@@ -193,7 +193,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Cold causes vasoconstriction in limbs: blood vessels narrow, less blood volume in the periphery, so blood pressure rises. Answer: increased blood pressure.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q31",
@@ -218,7 +218,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Excess mineral salts can crystallize in the kidneys and form kidney stones. Answer: kidney stones.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q32",
@@ -243,7 +243,7 @@
    "answers": [
     4
    ],
-   "explanation": "Correct answer: E.",
+   "explanation": "Most urinary infections ascend: bacteria travel from the urethra through the urinary bladder and ureters up to the kidneys. Answer: from urethra and urinary bladder.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q33",
@@ -268,7 +268,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "In dry habitats insects and reptiles excrete uric acid: it is nearly non-toxic and needs very little water (it leaves as a paste/solid). Ammonia is toxic and needs lots of water. Answer: uric acid.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q34",
@@ -293,7 +293,7 @@
    "answers": [
     4
    ],
-   "explanation": "Correct answer: E.",
+   "explanation": "Nitrogen is contained in proteins and nucleic acids (DNA/RNA). Carbohydrates and lipids contain no nitrogen. Answer: proteins and nucleic acids.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q35",
@@ -318,7 +318,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "The charge difference between the inside and outside of a cell membrane is the membrane potential (resting potential about -70 mV). Answer: membrane potential.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q36",
@@ -368,7 +368,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "The sino-atrial (SA) node is the heart's natural pacemaker: the impulse starts there and spreads through the atria, then the ventricles. Answer: heart.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q38",
@@ -393,7 +393,7 @@
    "answers": [
     4
    ],
-   "explanation": "Correct answer: E.",
+   "explanation": "Humoral regulation (by hormones through blood) is widespread but SLOW — hormones travel with blood and act over minutes to hours. 'Signals travel very fast' is false (that describes nervous regulation). Answer: signals travel very fast.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q39",
@@ -418,7 +418,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Epinephrine (adrenaline) is the stress hormone: it speeds up the heart rate, raises blood pressure and mobilizes glucose for quick energy. Answer: it speeds up the heart rate.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q40",
@@ -442,7 +442,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Phloem transports organic substances (sugars) from leaves to other organs. In humans the same transport job is done by the circulatory system (blood). Answer: circulatory system.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2091 Q21",
