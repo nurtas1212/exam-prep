@@ -18,7 +18,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "The tendency of a body to keep its state of rest or motion unchanged is called inertia. Mass only measures inertia numerically, torque and tension are other quantities. Answer: inertia.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q1",
@@ -43,7 +43,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "This statement describes the first law: without a net force the velocity (including zero) does not change. The second law gives F = ma, the third talks about action-reaction pairs. Answer: Newton's 1st law.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q2",
@@ -93,7 +93,7 @@
    "answers": [
     4
    ],
-   "explanation": "Correct answer: E.",
+   "explanation": "Net force is zero when acceleration is zero, i.e. when the velocity does not change. On the velocity-time graph that is the horizontal section. In the graph this happens from 10 s to 16 s. Answer: 10 s - 16 s.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q4",
@@ -118,7 +118,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Resolve each force into components using cos 60° = 0.5 and sin 60° = √3/2. The components along one axis cancel each other, and the components along the other axis add up. The magnitude of the remaining resultant is 4 N. Answer: 4 N.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q5",
@@ -143,7 +143,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "A released object falls toward the centre of the Earth. The force pulling it down is gravity — the gravitational force. Answer: gravitational force.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q6",
@@ -168,7 +168,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Acceleration directly proportional to net force and inversely proportional to mass is exactly Newton's second law: a = F/m. Answer: Newton's 2nd law.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q8",
@@ -193,7 +193,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Convert masses: 8*10^5 tons = 8*10^8 kg, 3*10^5 tons = 3*10^8 kg, distance 2 km = 2000 m. F = G*m1*m2/d^2 = 6.67*10^-11 * 8*10^8 * 3*10^8 / 2000^2 ≈ 4 N. Answer: ≈ 4 N.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q11",
@@ -218,7 +218,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "The feeling of zero gravity is weightlessness: it happens in free fall, when gravity does not produce a supporting reaction. Answer: weightlessness.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q12",
@@ -243,7 +243,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "The elevator accelerates upward, so the normal reaction grows: N = m*(g + a) = 75*(10 + 2) = 900 N. Answer: 900 N.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q13",
@@ -268,7 +268,7 @@
    "answers": [
     4
    ],
-   "explanation": "Correct answer: E.",
+   "explanation": "Balance condition: G*81m/r1^2 = G*m/r2^2, so r1 = 9*r2. The zero point divides the Earth-Moon distance 9:1 counting from the Earth, i.e. it lies close to the Moon (point E in the figure). Answer: E.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q15",
@@ -293,7 +293,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "The force with which the Earth pulls an object toward itself is its weight: W = m*g. Answer: weight.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q18",
@@ -318,7 +318,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Acceleration a = (5 - 0)/0.5 = 10 m/s^2. Net force F = m*a = 2*10 = 20 N. Answer: 20 N.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q19",
@@ -343,7 +343,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "At rest the scale would read 70 kg. Rising, it reads 105 kg: m*(g + a)/g = 105, so (g + a) = 1.5g and a = g/2. Answer: g/2.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q20",
@@ -367,7 +367,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Take forces to the right as positive and add all forces from the figure with their signs. The rightward forces exceed the leftward ones by 6 N, so the resultant is 6 N to the right. Answer: 6N to right.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q21",
@@ -391,7 +391,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "At terminal velocity the speed is constant, so the resultant force is zero. Weight = 70*10 = 700 N down, air resistance = 700 N up, they balance. Answer: 700 N down, 700 N up, Zero.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q22",
@@ -415,7 +415,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Inertia is measured by mass: the more massive the body, the harder it is to change its velocity. Answer: mass.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q23",
@@ -439,7 +439,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Without net force a body keeps moving in the same direction with the same speed, i.e. along a straight path — that is inertia. Answer: in a straight path.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q24",
@@ -463,7 +463,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "By Newton's third law, in each pair the forces are equal and opposite: the Earth pulls the Moon as strongly as the Moon pulls the Earth, and the same holds for the Sun. Answer: I-d; II-d (equal in both cases).",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q25",
@@ -487,7 +487,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Constant speed means the spring force balances friction: F = μ*m*g = 0.3*2*10 = 6 N. Extension x = F/k = 6/100 = 0.06 m = 6 cm. Answer: 6 cm.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q27",
@@ -511,7 +511,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "At height equal to the Earth's radius the distance from the centre is 2R. Gravity falls with distance squared, so g' = g/2^2 = g/4. Answer: g/4.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q29",
@@ -530,12 +530,12 @@
     "990 N",
     "980 N",
     "970 N",
-    "10 N Questions 31-32 Two boxes having masses of 3 kg and 6 kg, attached to each other by a rope, rest on a horizontal smooth surface. If the 3-kg box is pulled by a force of 18 N, as shown in the figure, find"
+    "10 N"
    ],
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Lifting upward with acceleration: tension T = m*(g + a) = 100*(9.8 + 0.1) = 990 N. Answer: 990 N.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q30",
@@ -559,7 +559,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "In case I both people pull with F, so the tension is F through the rope. In case III the wall anchors one end and the pull is F, so the tension is also F. In case II the free end offers no resistance — the rope accelerates itself, so its tension is smaller. Answer: I = III > II.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q37",
@@ -578,12 +578,12 @@
     "22 cm",
     "1.6 cm",
     "7.6 cm",
-    "16 cm Questions 39-40 The body of mass m=2 kg is pulled up an inclined plane at an angle 370 with force F= 20N. (sin 370 =0.6 ; cos370 = 0.8)"
+    "16 cm"
    ],
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Spring constant k = F1/ΔL = 50/0.004 = 12500 N/m. Under 200 N the extension is 200/12500 = 0.016 m = 1.6 cm. New length L2 = 6 + 1.6 = 7.6 cm (1.6 cm is only the extension, not the length). Answer: 7.6 cm.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q38",
@@ -607,7 +607,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "By Newton's first law, with no external forces the velocity does not change: the object keeps moving at the same constant speed. Answer: continue moving at a constant speed.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q22",
@@ -631,7 +631,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "a = F/m = 10/5 = 2. The unit N/kg is the same as m/s^2. Answer: 2 N/kg.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q24",
@@ -655,7 +655,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Masses: 8*10^8 kg and 3*10^9 kg, distance 6000 m. F = 6.6*10^-11 * 8*10^8 * 3*10^9 / 6000^2 ≈ 4.4 N. Answer: 4.4 N.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q28",
@@ -679,7 +679,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Elevator starting upward: N = m*(g + a) = 80*(10 + 2) = 960 N. Answer: 960 N.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q29",
@@ -703,7 +703,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "Dynamics as the science of motion under forces was founded on Newton's three laws. Answer: Newton.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q30",
@@ -722,12 +722,12 @@
     "Yes, because 5 km/s is the escape velocity.",
     "No, because 5 km/s is less than the escape velocity.",
     "Yes, because it is fast enough.",
-    "None of them For questions 32-33 use this example. A frictionless system consisting of masses m1=2 kg and m2=3 kg is shown in the figure. (sin 370 =0.6, cos 370 =0.8, g=10 m/s2 )"
+    "None of them"
    ],
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Escape velocity for Earth is about 11 km/s. A rocket at 5 km/s is slower, so gravity will pull it back. Answer: No, because 5 km/s is less than the escape velocity.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q31",
@@ -751,7 +751,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "Acceleration a = (10 - 0)/5 = 2 m/s^2. Net force F = m*a = 2*2 = 4 N. Answer: 4 N.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q39",
@@ -775,7 +775,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Weight = m*g = 50*10 = 500 N. (50 is the mass in kg, not the weight in newtons.) Answer: 500 N.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q40",
