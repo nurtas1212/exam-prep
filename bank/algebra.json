@@ -443,7 +443,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "With 7 inserted numbers we get 9 terms: b1 = 16, b9 = 1/16. q^8 = (1/16)/16 = 1/256, monotone decreasing, so q = 1/2. Fourth term b4 = 16*(1/2)^3 = 2. Answer: 2.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q19",
@@ -468,7 +468,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "This is an infinite geometric sequence with b1 = 20 and q = 1/2. Infinite sum S = b1/(1 - q) = 20/(1 - 1/2) = 40. Answer: 40.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q20",
@@ -495,7 +495,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "a_n = (-1)^n + 3: for odd n, (-1)^n = -1 so a_n = 2; for even n, (-1)^n = 1 so a_n = 4. Hence a1 = 2, a5 = 2, a42 = 4. Answer: a1=2; a5=2; a42=4.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2091 Q1",
@@ -519,7 +519,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Difference d = 2, so a_n = 7 + (n-1)*2 = 2n + 5. Check n=1: 7 ✓, n=2: 9 ✓. Answer: 2n+5.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2091 Q3",
@@ -543,7 +543,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "d = 1 - 6 = -5. Fifth term: a5 = 6 + 2*(-5) = -14. Answer: -14.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2091 Q4",
@@ -567,7 +567,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "a6 = a1 + 5d: 30 = 5 + 5d, so d = 5. Answer: d = 5.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2091 Q5",
@@ -591,7 +591,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "b4 = b1*q^3: 12 = b1*(1/3)^3 = b1/27, so b1 = 12*27 = 324. Answer: 324.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2091 Q7",
@@ -615,7 +615,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "d = 2, a8 = 1 + 7*2 = 15. S8 = 8/2*(1 + 15) = 64. Answer: 64.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2091 Q8",
@@ -639,7 +639,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "S4 = b1*(q^4 - 1)/(q - 1) = (-3/2)*(16 - 1)/(2 - 1) = (-3/2)*15 = -45/2. Answer: -45/2.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2091 Q9",
@@ -663,7 +663,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "d = 25 - 32 = -7. Continuing: a6 = -3, a7 = -10, a8 = -17. Answer: -17.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2091 Q10",
@@ -687,7 +687,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "S20 = 20/2*(2*3 + 19*4) = 10*(6 + 76) = 820. Answer: 820.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2091 Q11",
@@ -711,7 +711,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "Work backwards with (n+2)*a_(n-1) = 3*a_n. n=5: 7*a4 = 3*6 = 18, so a4 = 18/7. n=4: 6*a3 = 3*a4 = 54/7, so a3 = 9/7. Answer: 9/7.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2091 Q12",
@@ -735,7 +735,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "Let a1 = x, difference d. Then a2 = x + d = 7 and S4 = 2*(2x + 3d) = 12, i.e. 2x + 3d = 6. From d = 7 - x: 2x + 3(7 - x) = 6, so x = 15. Check: 15, 7, -1, -9 sum to 12. Answer: 15.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2091 Q13",
@@ -759,7 +759,7 @@
    "answers": [
     3
    ],
-   "explanation": "Correct answer: D.",
+   "explanation": "b4 = b1*q^3 = b1/8 = 8, so b1 = 64. S6 = 64*(1 - (1/2)^6)/(1 - 1/2) = 128*(63/64) = 126. Answer: 126.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2091 Q14",
@@ -783,7 +783,7 @@
    "answers": [
     0
    ],
-   "explanation": "Correct answer: A.",
+   "explanation": "b7/b3 = q^4 = 128/8 = 16, so q = 2. Then b6 = b3*q^3 = 8*8 = 64. Answer: 64.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2091 Q15",
@@ -807,7 +807,7 @@
    "answers": [
     2
    ],
-   "explanation": "Correct answer: C.",
+   "explanation": "q = b5/b4 = (-6)/(-12) = 1/2. Going back from b4 = -12: b3 = -24, b2 = -48, b1 = -96. Sum of the first three terms: -96 - 48 - 24 = -168. Answer: -168.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2091 Q16",
@@ -831,7 +831,7 @@
    "answers": [
     1
    ],
-   "explanation": "Correct answer: B.",
+   "explanation": "(b4 - b2)/(b3 - b1) = q = 18/9 = 2. Also b3 - b1 = b1(q^2 - 1) = 3*b1 = 9, so b1 = 3. Fifth term b5 = 3*2^4 = 48. Answer: 48.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2022 2091 Q17",
