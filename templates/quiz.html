@@ -1564,7 +1564,17 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
   }
 
   function fmtMath(s) {
-    return String(s).replace(/([A-Za-z])_(\d{1,2}|[a-zA-Z])/g, '$1<sub>$2</sub>').replace(/\b(S|a|b|c|d|x|y|z|A|B|C|D|X|Y|Z)(\d{1,2})\b/g, '$1<sub>$2</sub>').replace(/\^(-?\d{1,2})/g, '<sup>$1</sup>').replace(/(\d+)\s*\/\s*(\d+)/g, '<span class="frac"><span class="num">$1</span><span class="den">$2</span></span>');
+    const EL = '(?:He|Li|Be|Ne|Na|Mg|Al|Si|Cl|Ar|Ca|Sc|Ti|Cr|Mn|Fe|Co|Ni|Cu|Zn|Ga|Ge|As|Se|Br|Kr|Rb|Sr|Zr|Nb|Mo|Tc|Ru|Rh|Pd|Ag|Cd|In|Sn|Sb|Te|Xe|Cs|Ba|La|Ce|Pr|Nd|Pm|Sm|Eu|Gd|Tb|Dy|Ho|Er|Tm|Yb|Lu|Hf|Ta|Re|Os|Ir|Pt|Au|Hg|Tl|Pb|Bi|Po|At|Rn|Fr|Ra|Ac|Th|Pa|Np|Pu|Am|Cm|Bk|Cf|Es|Fm|Md|No|Lr|Rf|Db|Sg|Bh|Hs|Mt|Ds|Rg|Cn|Nh|Fl|Mc|Lv|Ts|Og|H|B|C|N|O|F|P|S|K|V|Y|I|W|U)';
+    const formulaTok = new RegExp('(?<![A-Za-z])(?:' + EL + '\\d*(?:\\([^)]*\\)\\d*)?)+[+-]?', 'g');
+    const formulaSub = tok => {
+      if (!/\d/.test(tok)) return tok;
+      const charge = /[+-]$/.test(tok) ? tok.slice(-1) : '';
+      const core = charge ? tok.slice(0, -1) : tok;
+      const m = charge ? /^(.*?)(\d+)$/.exec(core) : null;
+      if (charge && m) return m[1].replace(/(\d+)/g, '<sub>$1</sub>') + '<sup>' + m[2] + charge + '</sup>';
+      return core.replace(/(\d+)/g, '<sub>$1</sub>') + charge;
+    };
+    return String(s).replace(formulaTok, formulaSub).replace(/\)(\d{1,2})(?![+-])/g, ')<sub>$1</sub>').replace(/([A-Za-z])_(\d{1,2}|[a-zA-Z])/g, '$1<sub>$2</sub>').replace(/\b(S|a|b|c|d|x|y|z|A|B|C|D|X|Y|Z)(\d{1,2})\b/g, '$1<sub>$2</sub>').replace(/\^(-?\d{1,2})/g, '<sup>$1</sup>').replace(/(\d+)\s*\/\s*(\d+)/g, '<span class="frac"><span class="num">$1</span><span class="den">$2</span></span>');
   }
   function renderQuiz() {
     if (!session) return;
