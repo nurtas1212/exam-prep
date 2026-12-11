@@ -100,6 +100,10 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
 .card-foot{margin-top:auto; display:flex; flex-direction:column; gap:8px}
 .card-scene{display:block;height:96px}
 .card-scene svg{width:100%;height:96px;display:block}
+.card-scene--full{position:absolute;inset:0;height:auto;z-index:0;pointer-events:none}
+.card-scene--full svg{width:100%;height:100%}
+.card>*:not(.card-scene){position:relative;z-index:1}
+.card .arrow{z-index:2}
 .motion-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px;color:var(--muted);font-size:12px}
 .motion-row label{display:inline-flex;gap:7px;align-items:center;cursor:pointer;color:var(--ink);font-weight:600}
 .motion-hint{opacity:.75}
@@ -754,18 +758,27 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
   function sceneSVG(id) {
     const open = '<svg class="scene-anim" viewBox="0 0 220 96" aria-hidden="true" focusable="false">';
     if (id === 'physics') {
-      return open + GROUND
-        + '<path d="M132,88 L136,52 M136,56 L118,44" stroke="#8b5e34" stroke-width="5" fill="none" stroke-linecap="round"/>'
-        + '<circle cx="112" cy="42" r="12" fill="#2e7d32"/><circle cx="146" cy="42" r="12" fill="#2e7d32"/><circle cx="129" cy="32" r="17" fill="#388e3c"/>'
-        + '<circle cx="138" cy="36" r="3.5" fill="#e53935"/><circle cx="120" cy="30" r="3.5" fill="#e53935"/>'
-        + '<circle class="nt-apple" cx="118" cy="40" r="4" fill="#e53935"/>'
-        + '<g class="nt-torso">'
-        + '<path d="M64,43 L66,64 L84,64 L84,84" fill="none" stroke="' + SM + '" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
-        + '<path d="M65,50 L80,58" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
-        + '<path d="M64,50 L58,62" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
-        + '<g transform="rotate(-6 88 62)"><rect x="76" y="54" width="26" height="16" rx="2" fill="#f5f5f5"/><rect class="nt-page" x="89" y="56" width="11" height="12" fill="#bfdbfe"/></g>'
+      const openFull = '<svg class="scene-anim" viewBox="0 0 360 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">';
+      return openFull
+        + '<path d="M0,290 Q60,282 120,289 T240,288 T360,290" stroke="rgba(255,255,255,.18)" stroke-width="2" fill="none"/>'
+        + '<ellipse cx="305" cy="289" rx="58" ry="8" fill="rgba(255,255,255,.05)"/>'
+        + '<path d="M305,300 C300,220 295,150 305,84 M303,122 C282,102 256,92 232,98" stroke="#8b5e34" stroke-width="9" fill="none" stroke-linecap="round"/>'
+        + '<circle cx="255" cy="55" r="42" fill="#2e7d32" opacity=".92"/><circle cx="305" cy="40" r="48" fill="#388e3c" opacity=".92"/><circle cx="335" cy="72" r="38" fill="#2e7d32" opacity=".92"/><circle cx="215" cy="70" r="30" fill="#43a047" opacity=".92"/><circle cx="285" cy="86" r="34" fill="#388e3c" opacity=".92"/><circle cx="330" cy="112" r="26" fill="#43a047" opacity=".92"/>'
+        + '<circle cx="240" cy="74" r="5" fill="#e53935"/><circle cx="300" cy="58" r="5" fill="#e53935"/><circle cx="322" cy="92" r="5" fill="#e53935"/><circle cx="268" cy="102" r="5" fill="#e53935"/>'
+        + '<circle class="nt-apple" cx="228" cy="108" r="6" fill="#e53935"/>'
+        + '<path class="fall-leaf" d="M70,60 q10,-6 16,2 q-8,8 -16,-2" fill="#4ade80" opacity=".85"/>'
+        + '<path class="fall-leaf" d="M140,44 q10,-6 16,2 q-8,8 -16,-2" fill="#22c55e" opacity=".85"/>'
+        + '<path class="fall-leaf" d="M196,150 q10,-6 16,2 q-8,8 -16,-2" fill="#4ade80" opacity=".85"/>'
+        + '<path class="fall-leaf" d="M96,160 q9,-5 14,2 q-7,7 -14,-2" fill="#22c55e" opacity=".85"/>'
+        + '<path class="fall-leaf" d="M250,140 q9,-5 14,2 q-7,7 -14,-2" fill="#4ade80" opacity=".85"/>'
+        + '<path class="fall-leaf" d="M40,120 q9,-5 14,2 q-7,7 -14,-2" fill="#86efac" opacity=".8"/>'
+        + '<g transform="translate(0,-18)"><g class="nt-torso">'
+        + '<path d="M278,235 L268,268 L232,280 L196,286" fill="none" stroke="' + SM + '" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'
+        + '<path d="M270,272 L238,286 L212,292" fill="none" stroke="' + SM + '" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>'
+        + '<path d="M274,248 L254,262 M276,252 L260,268" stroke="' + SM + '" stroke-width="5" stroke-linecap="round"/>'
+        + '<g transform="rotate(-8 245 258)"><rect x="228" y="248" width="36" height="22" rx="3" fill="#facc15"/><rect class="nt-page" x="246" y="251" width="16" height="16" fill="#fef9c3"/></g>'
         + '</g>'
-        + '<g class="nt-head"><circle cx="62" cy="34" r="9" fill="' + SM + '"/><polygon points="51,32 48,24 55,27 54,19 60,24 63,17 66,24 72,19 71,27 78,24 75,32 69,28 63,30 57,28" fill="#e8e8e8"/></g>'
+        + '<g class="nt-head"><circle cx="278" cy="222" r="13" fill="' + SM + '"/><polygon points="262,219 255,205 265,209 263,196 273,205 277,192 283,205 293,196 292,209 302,205 299,219 288,213 278,215 268,213" fill="#e8e8e8"/></g></g>'
         + '</svg>';
     }
     if (id === 'chemistry') {
@@ -912,13 +925,19 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
     [2, 5.2, 8.4].forEach(t => {
       tl.fromTo(page, { scaleX: 1 }, { scaleX: -1, duration: .28, yoyo: true, repeat: 1, transformOrigin: '0% 50%', ease: 'power1.inOut' }, t);
     });
-    tl.to(apple, { y: 46, duration: .55, ease: 'power2.in' }, 6.6);
-    tl.to(apple, { y: 39, duration: .16, yoyo: true, repeat: 1, ease: 'power1.out' }, 7.15);
-    tl.to(apple, { opacity: 0, duration: .3 }, 7.55);
+    tl.to(apple, { y: 164, duration: .8, ease: 'power2.in' }, 6.6);
+    tl.to(apple, { y: 156, duration: .16, yoyo: true, repeat: 1, ease: 'power1.out' }, 7.4);
+    tl.to(apple, { opacity: 0, duration: .3 }, 7.85);
     tl.set(apple, { y: 0, opacity: 1 }, 11.9);
-    tl.to(head, { rotation: -13, transformOrigin: '50% 90%', duration: .3, ease: 'power1.out' }, 7.0);
-    tl.to(head, { rotation: 0, duration: .5, ease: 'power1.inOut' }, 8.15);
-    return { play: [tl], pause: [tl] };
+    tl.to(head, { rotation: -13, transformOrigin: '50% 90%', duration: .3, ease: 'power1.out' }, 7.3);
+    tl.to(head, { rotation: 0, duration: .5, ease: 'power1.inOut' }, 8.45);
+    const extras = [];
+    card.querySelectorAll('.fall-leaf').forEach((leaf, i) => {
+      const fall = gsap.fromTo(leaf, { y: -24, opacity: 0 }, { keyframes: [{ opacity: .9, duration: .6 }, { y: 150, rotation: 50, opacity: 0, duration: 3.4 }], duration: 4, repeat: -1, delay: i * .85, ease: 'none', paused: true });
+      const sway = gsap.to(leaf, { x: i % 2 ? 10 : -10, duration: 1.1 + i * .13, yoyo: true, repeat: -1, ease: 'sine.inOut', paused: true });
+      extras.push(fall, sway);
+    });
+    return { play: [tl].concat(extras), pause: [tl].concat(extras) };
   }
   function buildChemScene(card) {
     const qa = s => Array.prototype.slice.call(card.querySelectorAll(s));
@@ -1041,7 +1060,7 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
           <h2 class="card-name">${esc(s.name)}</h2>
           <p class="card-sub">${esc(s.nameEn)} · 9 класс</p>
         </span>
-        <span class="card-scene" aria-hidden="true">${sceneSVG(s.id)}</span>
+        <span class="card-scene${s.id === 'physics' ? ' card-scene--full' : ''}" aria-hidden="true">${sceneSVG(s.id)}</span>
         <span class="card-foot">
           <span class="bar"><i data-pct="${pct}"></i></span>
           <span class="meta-row"><span class="tag exam">${esc(humanDate(s.exam))}</span><span>${esc(daysLabel(s.exam))}</span></span>
