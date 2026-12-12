@@ -9,7 +9,7 @@
 <style>
 :root{
   --bg:#e8e3d8; --surface:#fbf9f2; --surface2:#efe6d3; --surface3:#e6dbbe;
-  --ink:#1c2924; --muted:#6e7d76; --line:#d8cfbd;
+  --ink:#1c2924; --muted:#5d6d66; --line:#d8cfbd;
   --accent:#12695b; --accent-ink:#f7fffc; --accent-soft:#dcece7;
   --gold:#a87922; --gold-soft:#f3e6c8;
   --good:#1f7a4f; --good-soft:#dcefe3; --bad:#b13b3b; --bad-soft:#f6dede;
@@ -21,7 +21,7 @@
 }
 [data-theme="dark"]{
   --bg:#080c0c; --surface:#0f1919; --surface2:#172525; --surface3:#1f3030;
-  --ink:#e7eeea; --muted:#8b9b96; --line:#263a39;
+  --ink:#e7eeea; --muted:#a9bcb4; --line:#263a39;
   --accent:#6fd2bd; --accent-ink:#08201b; --accent-soft:#17332e;
   --gold:#d9b34a; --gold-soft:#332b18;
   --good:#3fd994; --good-soft:#143024; --bad:#ff6b6b; --bad-soft:#3a1f1f;
@@ -321,6 +321,11 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
 .guide-lang-row{display:flex;gap:8px;margin-bottom:12px}
 .guide-lang-row button{border:1px solid var(--line);background:var(--surface2);color:var(--muted);border-radius:999px;padding:5px 14px;font-size:12px;font-weight:800;cursor:pointer}
 .guide-lang-row button.active{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.weak-box{margin-top:18px}
+.weak-row{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.weak-bar{flex:1;height:8px;border-radius:999px;background:var(--surface2);overflow:hidden;border:1px solid var(--line)}
+.weak-bar i{display:block;height:100%;background:linear-gradient(90deg,#e11d48,#f59e0b)}
+@media print{body *{visibility:hidden} body.printing-guide #guideBox,body.printing-guide #guideBox *{visibility:visible} body.printing-mistakes #printBox,body.printing-mistakes #printBox *{visibility:visible} #guideBox,#printBox{position:absolute;left:0;top:0;width:100%;border:0;background:#fff;color:#111}}
 .frac{display:inline-flex;flex-direction:column;text-align:center;vertical-align:middle;margin:0 .1em;font-size:.92em}
 .frac .num{border-bottom:1.5px solid currentColor;padding:0 .35em;line-height:1.2}
 .frac .den{padding:0 .35em;line-height:1.2}
@@ -491,6 +496,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
           <h3>Қателермен жұмыс</h3>
           <p>Қате жауап берген сұрақтарды қайталап, әлсіз жерді жабу.</p>
           <button class="btn btn-soft btn-sm" data-action="mistakes">Қайталау → <span class="chip" id="mistakeCount" style="padding:2px 7px;margin-left:2px">0</span></button>
+          <button class="btn btn-ghost btn-sm" data-action="print-mistakes">Қателерді басып шығару</button>
         </article>
         <article class="mode-card">
           <div class="mode-icon good">
@@ -557,6 +563,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
             </div>
           </div>
           <div class="setup-note" id="setupNote"></div>
+          <div id="printBox" class="guide-box" hidden></div>
           <div id="guideBox" class="guide-box" hidden></div>
           <div id="subjectStats" class="subject-stats" hidden></div>
           <div id="resumeBox" class="resume-box" hidden></div>
@@ -1957,6 +1964,25 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
     showScreen('result');
   }
 
+  function printMistakes() {
+    const box = document.getElementById('printBox');
+    if (!box) return;
+    const ids = Object.keys(store.mistakes || {}).filter(id => byId.has(id) && store.mistakes[id] > 0)
+      .sort((a, b) => store.mistakes[b] - store.mistakes[a]);
+    if (!ids.length) { toast(LANG === 'en' ? 'No mistakes yet.' : 'Қате жоқ. Алдымен жаттығудан өт.'); return; }
+    const title = LANG === 'en' ? 'My mistakes to review' : 'Қайталауға арналған қателерім';
+    const ansLab = LANG === 'en' ? 'Correct answer: ' : 'Дұрыс жауап: ';
+    box.innerHTML = '<h2>' + esc(title) + '</h2>' + ids.slice(0, 100).map((id, i) => {
+      const q = byId.get(id);
+      const ans = (q.answers || []).map(oi => q.options[oi] || '').join('; ');
+      return '<div class="weak-row" style="align-items:flex-start"><b style="min-width:26px">' + (i + 1) + '.</b><div><div>' + fmtMath(esc(q.stem)) + '</div><div style="margin-top:4px"><b>' + esc(ansLab) + '</b>' + fmtMath(esc(ans)) + ' <span style="opacity:.7">×' + store.mistakes[id] + '</span></div></div></div>';
+    }).join('');
+    box.hidden = false;
+    document.body.classList.add('printing-mistakes');
+    box.scrollIntoView({ block: 'start' });
+    setTimeout(() => { window.print(); document.body.classList.remove('printing-mistakes'); }, 60);
+  }
+
   function renderResult(info = {}) {
     if (!session) return;
     const s = session;
@@ -1986,6 +2012,42 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
         unlockList.innerHTML = unlocks.map(a =>
           `<span class="ach-chip unlocked">${a.icon}<span>${esc(a.title)}</span></span>`
         ).join('');
+      }
+    }
+
+    let weakBox = document.getElementById('weakTopics');
+    if (!weakBox) {
+      weakBox = document.createElement('div');
+      weakBox.id = 'weakTopics';
+      weakBox.className = 'weak-box';
+      const rl = document.getElementById('reviewList');
+      if (rl && rl.parentNode) rl.parentNode.insertBefore(weakBox, rl);
+    }
+    if (weakBox) {
+      const byTopic = {};
+      s.questions.forEach((q, i) => {
+        const key = q.topic || chapterKey(q);
+        const it = byTopic[key] || (byTopic[key] = { total: 0, correct: 0 });
+        it.total += 1;
+        if (s.correct[i]) it.correct += 1;
+      });
+      const weak = Object.keys(byTopic).map(key => {
+        const it = byTopic[key];
+        return { key: key, total: it.total, correct: it.correct, acc: it.total ? Math.round(it.correct / it.total * 100) : 100 };
+      }).filter(r => r.correct < r.total).sort((a, b) => a.acc - b.acc || b.total - a.total).slice(0, 3);
+      weakBox.hidden = !weak.length;
+      if (weak.length) {
+        const wTitle = LANG === 'en' ? 'Weak topics in this session' : 'Осы сессиядағы әлсіз тақырыптар';
+        const wBtn = LANG === 'en' ? 'Repeat topic' : 'Тақырыпты қайталау';
+        weakBox.innerHTML = '<h3 style="margin:0 0 6px">' + esc(wTitle) + '</h3>' + weak.map(r =>
+          '<div class="weak-row"><div style="min-width:170px"><b>' + esc(r.key) + '</b><div style="opacity:.75;font-size:12px">' + r.correct + '/' + r.total + ' · ' + r.acc + '%</div></div>' +
+          '<div class="weak-bar"><i style="width:' + r.acc + '%"></i></div>' +
+          '<button type="button" class="btn btn-soft btn-sm" data-weak-topic="' + esc(r.key) + '">' + esc(wBtn) + '</button></div>'
+        ).join('');
+        weakBox.querySelectorAll('[data-weak-topic]').forEach(btn => btn.addEventListener('click', () => {
+          const pool = QUESTIONS.filter(q => (q.topic || chapterKey(q)) === btn.dataset.weakTopic);
+          if (pool.length) startSession('practice', shuffle(pool.slice()), { label: btn.dataset.weakTopic });
+        }));
       }
     }
 
@@ -2268,7 +2330,8 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
       if (action) {
         event.preventDefault();
         const kind = action.dataset.action;
-        if (kind === 'mistakes') startMistakes();
+        if (kind === 'print-mistakes') printMistakes();
+        else if (kind === 'mistakes') startMistakes();
         else if (kind === 'srs') startSrs();
         else if (kind === 'sabit') startSabit();
         else openSetup(kind);
@@ -2293,6 +2356,11 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
       const srs = event.target.closest('[data-srs]');
       if (srs && session) {
         gradeSrs(session.questions[session.index].id, srs.dataset.srs === 'know');
+        return;
+      }
+      if (event.target.closest('[data-guide-print]')) {
+        document.body.classList.add('printing-guide');
+        setTimeout(() => { window.print(); document.body.classList.remove('printing-guide'); }, 60);
         return;
       }
       if (event.target.closest('#themeBtn')) { toggleTheme(); return; }
@@ -2398,7 +2466,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
           try { gl = localStorage.getItem('kzprep.guideLang') || LANG; } catch (e) { /* ignore */ }
           const html = guidesAll[gl] || guidesAll[LANG] || guidesAll.ru || guidesAll.en || guidesAll.kk || '';
           const langRow = Object.keys(guidesAll).length > 1
-            ? '<div class="guide-lang-row">' + ['kk', 'ru', 'en'].filter(x => guidesAll[x]).map(x => '<button type="button" data-guide-lang="' + x + '" class="' + (x === gl ? 'active' : '') + '">' + x.toUpperCase() + '</button>').join('') + '</div>'
+            ? '<div class="guide-lang-row">' + ['kk', 'ru', 'en'].filter(x => guidesAll[x]).map(x => '<button type="button" data-guide-lang="' + x + '" class="' + (x === gl ? 'active' : '') + '">' + x.toUpperCase() + '</button>').join('') + '<button type="button" data-guide-print>' + ({ kk: 'Басып шығару', ru: 'Печать', en: 'Print' }[gl] || 'Print') + '</button></div>'
             : '';
           gb.innerHTML = langRow + html;
           gb.hidden = !html;
