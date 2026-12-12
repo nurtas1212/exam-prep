@@ -12,8 +12,7 @@
     "Hydrogen(H) has an oxidation state -2 in compounds",
     "Oxidation state of an individual atom is 0",
     "The total oxidation state of all atoms in a neutral compound is 1",
-    "The total oxidation state of all atoms in ion is equal to 0",
-    "Oxygen(O) generally has an oxidation state +2 in compounds"
+    "The total oxidation state of all atoms in ion is equal to 0"
    ],
    "answers": [
     1
@@ -37,8 +36,7 @@
     "+7",
     "+6",
     "+5",
-    "+4",
-    "+3"
+    "+4"
    ],
    "answers": [
     1
@@ -62,8 +60,7 @@
     "Fe(s) = Fe2+ (aq) + 2e-",
     "Fe2+ (aq) = Fe(s) + 2e-",
     "Fe(s) + 2e- = Fe2+ (aq)",
-    "Fe2+ (aq) + 2e- = Fe(s)",
-    "Fe(s) - 3e- = Fe2+ (aq)"
+    "Fe2+ (aq) + 2e- = Fe(s)"
    ],
    "answers": [
     0
@@ -87,8 +84,7 @@
     "C+O2 = CO2",
     "KMnO4 + K2SO3 + H2O = MnO2 + K2SO4 + KOH",
     "KOH +HCl =KCl+H2O",
-    "Na + FeCl2 = NaCl + Fe",
-    "Cu + HNO3 = Cu(NO3)2 + NO + H2O"
+    "Na + FeCl2 = NaCl + Fe"
    ],
    "answers": [
     2
@@ -112,8 +108,7 @@
     "Loss of protons",
     "Gain of protons",
     "Loss of electrons",
-    "Gain of electrons",
-    "Transfer of electrons"
+    "Gain of electrons"
    ],
    "answers": [
     3
@@ -137,8 +132,7 @@
     "Cl",
     "O",
     "H",
-    "Na",
-    "Cl and O"
+    "Na"
    ],
    "answers": [
     0
@@ -160,13 +154,12 @@
    "stem": "According to the following reaction KClO3 (aq) + H2S(g) = KCl(aq) + S(s) + H2O(l) What is the sum of coefficients?",
    "options": [
     "14",
-    "12",
+    "11",
     "13",
-    "7",
-    "11"
+    "7"
    ],
    "answers": [
-    4
+    1
    ],
    "explanation": "Balance the reaction: Cl goes from +5 in KClO3 to -1 in KCl (gains 6 electrons); S goes from -2 in H2S to 0 in S (loses 2 electrons). Ratio 1:3, so KClO3 + 3H2S → KCl + 3S + 3H2O. Sum of coefficients = 1+3+1+3+3 = 11. Answer: 11. (Archive key said 14, which contradicts this equation; corrected to the balanced sum.)",
    "source": {
@@ -187,8 +180,7 @@
     "Only I",
     "I, II and III",
     "II, III and IV",
-    "I, III and IV",
-    "All of the above"
+    "I, III and IV"
    ],
    "answers": [
     3
@@ -212,8 +204,7 @@
     "The free movement of electrons",
     "The quantity of electrons of metal",
     "The valance electrons of metal",
-    "Formation of metallic lattice",
-    "Stability of electrons"
+    "Formation of metallic lattice"
    ],
    "answers": [
     0
@@ -237,8 +228,7 @@
     "II and III",
     "I and III",
     "IV and II",
-    "1 and II",
-    "All of them"
+    "1 and II"
    ],
    "answers": [
     3
@@ -262,8 +252,7 @@
     "Copper and Tin",
     "Copper and Zinc",
     "Iron and Nickel",
-    "Iron and Chromiun",
-    "Nickel and Titanium"
+    "Iron and Chromiun"
    ],
    "answers": [
     0
@@ -287,8 +276,7 @@
     "950 kg",
     "955 kg",
     "960 kg",
-    "965 kg",
-    "970 kg"
+    "965 kg"
    ],
    "answers": [
     2
@@ -312,8 +300,7 @@
     "Using magnetic properties of certain ferromagnetic metals",
     "Separation of dirrerent minerals using their tendency to sink",
     "Reduction process with more active metals",
-    "Using electrodes to get pure metal",
-    "None of the above"
+    "Using electrodes to get pure metal"
    ],
    "answers": [
     1
@@ -337,8 +324,7 @@
     "23 kg",
     "46 kg",
     "31 kg",
-    "11,5 kg",
-    "62 kg"
+    "11,5 kg"
    ],
    "answers": [
     0
@@ -362,8 +348,7 @@
     "30",
     "25",
     "20",
-    "40",
-    "50"
+    "40"
    ],
    "answers": [
     2
@@ -387,8 +372,7 @@
     "Li < Na < K < Rb < Cs",
     "Na < K < Li < Cs < Rb",
     "Li < Rb < Cs < K < Na",
-    "Cs < Rb < K < Na < Li",
-    "Li< Na < K < Cs < Rb"
+    "Cs < Rb < K < Na < Li"
    ],
    "answers": [
     0
@@ -412,8 +396,7 @@
     "H2 and violet",
     "H2 and colorless",
     "H2 and blue",
-    "O2 and red",
-    "O2 and blue"
+    "O2 and red"
    ],
    "answers": [
     0
@@ -435,13 +418,12 @@
    "stem": "I. Cannot be found in elemental form in nature II. Have one valence electron III. Can react with amphoteric base solution IV. Can react with water Which of statement(s) is/are true for alkali metals?",
    "options": [
     "I only",
-    "II and III",
+    "All of them",
     "I, II, and IV",
-    "II and IV",
-    "All of them"
+    "II and IV"
    ],
    "answers": [
-    4
+    1
    ],
    "explanation": "Alkali metals (Li, Na, K, Rb, Cs): I — too reactive to occur free in nature, always in compounds. II — one valence electron (group 1). III — they react violently with water and aqueous solutions (including base solutions), releasing hydrogen. IV — they react with water. All statements are true. Answer: all of them.",
    "source": {

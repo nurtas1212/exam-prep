@@ -12,8 +12,7 @@
     "-2, -4, -6, -8 …",
     "1, 2, 4, 6…",
     "-2, -6, -12, -18…",
-    "2, -2, 0, -2…",
-    "1, 1, 2, 3..."
+    "2, -2, 0, -2…"
    ],
    "answers": [
     0
@@ -35,13 +34,12 @@
    "stem": "What is the sum of the first 10 terms in the arithmetic sequence that begins with: 0, 2, 4, …",
    "options": [
     "110",
-    "72",
+    "90",
     "80",
-    "50",
-    "90"
+    "50"
    ],
    "answers": [
-    4
+    1
    ],
    "explanation": "a1 = 0, d = 2. The 10th term a10 = 0 + 9*2 = 18. Sum S10 = 10/2*(0 + 18) = 90. Answer: 90.",
    "source": {
@@ -60,13 +58,12 @@
    "stem": "A restaurant has square tables, for four people. When two tables are placed together, six people can be seated. If 20 square tables are placed together to form one long table, how many people can be seated?",
    "options": [
     "36",
-    "40",
+    "42",
     "46",
-    "44",
-    "42"
+    "44"
    ],
    "answers": [
-    4
+    1
    ],
    "explanation": "One table seats 4, each extra table adds 2 seats: n tables seat 2n + 2. For 20 tables: 2*20 + 2 = 42. Answer: 42.",
    "source": {
@@ -87,8 +84,7 @@
     "572",
     "600",
     "630",
-    "607",
-    "605"
+    "607"
    ],
    "answers": [
     2
@@ -112,8 +108,7 @@
     "22",
     "-26",
     "-16",
-    "-3",
-    "-22"
+    "-3"
    ],
    "answers": [
     2
@@ -137,8 +132,7 @@
     "128",
     "122",
     "130",
-    "148",
-    "126"
+    "148"
    ],
    "answers": [
     0
@@ -162,8 +156,7 @@
     "2.5",
     "5.5",
     "3.5",
-    "4.5",
-    "1.5"
+    "4.5"
    ],
    "answers": [
     3
@@ -187,8 +180,7 @@
     "13",
     "10",
     "12",
-    "16",
-    "7"
+    "16"
    ],
    "answers": [
     3
@@ -212,8 +204,7 @@
     "not arithmetic",
     "arithmetic, d=1.5",
     "arithmetic, d=3.5",
-    "arithmetic, d=4.5",
-    "arithmetic, d=5"
+    "arithmetic, d=4.5"
    ],
    "answers": [
     0
@@ -237,8 +228,7 @@
     "8",
     "12",
     "10",
-    "9",
-    "5"
+    "9"
    ],
    "answers": [
     2
@@ -262,8 +252,7 @@
     "11th",
     "10th",
     "9th",
-    "15th",
-    "21st"
+    "15th"
    ],
    "answers": [
     1
@@ -287,8 +276,7 @@
     "120",
     "126",
     "148",
-    "140",
-    "128"
+    "140"
    ],
    "answers": [
     3
@@ -312,8 +300,7 @@
     "18",
     "164",
     "23",
-    "54",
-    "27"
+    "54"
    ],
    "answers": [
     3
@@ -337,8 +324,7 @@
     "13",
     "7",
     "15",
-    "2",
-    "18"
+    "2"
    ],
    "answers": [
     2
@@ -362,8 +348,7 @@
     "62",
     "60",
     "64",
-    "32",
-    "30"
+    "32"
    ],
    "answers": [
     0
@@ -387,8 +372,7 @@
     "20",
     "4",
     "2",
-    "10",
-    "6"
+    "10"
    ],
    "answers": [
     1
@@ -410,13 +394,12 @@
    "stem": "Given a geometric sequence with b1 = 2 and q = –3, find S4.",
    "options": [
     "32",
-    "-32",
+    "-40",
     "-30",
-    "40",
-    "-40"
+    "40"
    ],
    "answers": [
-    4
+    1
    ],
    "explanation": "S4 = b1*(q^4 - 1)/(q - 1) = 2*(81 - 1)/(-3 - 1) = 2*80/(-4) = -40. Check directly: 2 - 6 + 18 - 54 = -40. Answer: -40.",
    "source": {
@@ -437,8 +420,7 @@
     "2",
     "0",
     "1",
-    "1/2",
-    "4"
+    "1/2"
    ],
    "answers": [
     0
@@ -462,8 +444,7 @@
     "35",
     "40",
     "45",
-    "-35",
-    "-40"
+    "-35"
    ],
    "answers": [
     1

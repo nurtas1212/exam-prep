@@ -312,6 +312,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
 .q-img{max-width:min(520px,100%);height:auto;display:block;margin:12px auto;border-radius:12px;background:#fff}
 .match-table{display:grid;grid-template-columns:1fr 1fr;gap:2px 26px;margin:12px 0 16px}
 .match-table .m-item{display:flex;gap:9px;align-items:baseline;padding:6px 0;border-bottom:1px dashed rgba(127,127,127,.28)}
+@media (max-width:560px){.match-table{grid-template-columns:1fr}}
 .m-lab{font-weight:800;color:var(--accent);min-width:22px}
 .guide-box table{border-collapse:collapse;margin:8px 0}
 .guide-box td,.guide-box th{border:1px solid var(--line);padding:5px 10px;text-align:left}
@@ -435,7 +436,7 @@ dialog::backdrop{background:rgba(5,12,11,.55);backdrop-filter:blur(3px)}
         <div class="hero-main">
           <p class="eyebrow" id="heroEyebrow">8–9 сынып · олимпиадаға дайындық</p>
           <h1 id="heroTitle">Тарихты жаттамай,<br>түсініп дайындал.</h1>
-          <p id="heroIntro">Нақты дереккөзге сүйенген сұрақтар, бірден түсіндірме және қателермен жұмыс. Барлығы бір файлда, интернетсіз.</p>
+          <p id="heroIntro">Нақты дереккөзге сүйенген сұрақтар, бірден түсіндірме және қателермен жұмыс. Барлығы бір файлда, интернетсіз (лидерлер кестесі интернетпен жұмыс істейді).</p>
           <div class="hero-actions">
             <button class="btn btn-primary" data-action="practice">Жаттығуды бастау <span>→</span></button>
             <button class="btn btn-ghost" data-action="exam">Емтихан тапсыру</button>

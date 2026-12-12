@@ -12,8 +12,7 @@
     "mass",
     "inertia",
     "torque",
-    "gravity",
-    "tension"
+    "gravity"
    ],
    "answers": [
     1
@@ -37,8 +36,7 @@
     "Newton’s 1st law",
     "Newton’s 2nd law",
     "Newton’s 3rd law",
-    "Universal law of gravity",
-    "Archimedes’ principle"
+    "Universal law of gravity"
    ],
    "answers": [
     0
@@ -62,8 +60,7 @@
     "0",
     "15 N",
     "30 N",
-    "60 N",
-    "120 N"
+    "60 N"
    ],
    "answers": [
     2
@@ -86,13 +83,12 @@
    "stem": "At which time interval net force acting on object is equal to zero?",
    "options": [
     "16 s – 24 s",
-    "0 – 24 s",
+    "10 s – 16 s",
     "0 – 10 s",
-    "10 s – 24 s",
-    "10 s – 16 s"
+    "10 s – 24 s"
    ],
    "answers": [
-    4
+    1
    ],
    "explanation": "Net force is zero when acceleration is zero, i.e. when the velocity does not change. On the velocity-time graph that is the horizontal section. In the graph this happens from 10 s to 16 s. Answer: 10 s - 16 s.",
    "source": {
@@ -113,8 +109,7 @@
     "0",
     "2 N",
     "2√3 N",
-    "4 N",
-    "8 N"
+    "4 N"
    ],
    "answers": [
     3
@@ -138,8 +133,7 @@
     "tension force",
     "normal force",
     "friction force",
-    "gravitational force",
-    "elastic force"
+    "gravitational force"
    ],
    "answers": [
     3
@@ -163,8 +157,7 @@
     "Newton’s 1st law",
     "Newton’s 2nd law",
     "Newton’s 3rd law",
-    "Universal law of gravity",
-    "Archimedes’ principle"
+    "Universal law of gravity"
    ],
    "answers": [
     1
@@ -188,8 +181,7 @@
     "≈ 2 N",
     "≈ 4 N",
     "≈ 8 N",
-    "≈ 16 N",
-    "≈ 32 N"
+    "≈ 16 N"
    ],
    "answers": [
     1
@@ -213,8 +205,7 @@
     "weightlessness",
     "equilibrium",
     "inertia",
-    "potential",
-    "eclipse"
+    "potential"
    ],
    "answers": [
     0
@@ -238,8 +229,7 @@
     "900 N",
     "825 N",
     "750 N",
-    "675 N",
-    "600 N"
+    "675 N"
    ],
    "answers": [
     0
@@ -262,15 +252,14 @@
    "stem": "The mass of the Earth is 81 times greater than that of the Moon. At which point the gravitational force acting on an object between the Earth and the Moon is zero?",
    "options": [
     "A",
-    "B",
+    "E",
     "C",
-    "D",
-    "E"
+    "D"
    ],
    "answers": [
-    4
+    1
    ],
-   "explanation": "Balance condition: G*81m/r1^2 = G*m/r2^2, so r1 = 9*r2. The zero point divides the Earth-Moon distance 9:1 counting from the Earth, i.e. it lies close to the Moon (point E in the figure). Answer: E.",
+   "explanation": "Balance condition: G*81m/r1^2 = G*m/r2^2, so r1 = 9*r2. The zero point divides the Earth-Moon distance 9:1 counting from the Earth, i.e. it lies close to the Moon (point E in the figure). Answer: B.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q15",
@@ -289,8 +278,7 @@
     "energy",
     "pressure",
     "inertia",
-    "weight",
-    "speed"
+    "weight"
    ],
    "answers": [
     3
@@ -314,8 +302,7 @@
     "5 N",
     "10 N",
     "20 N",
-    "25 N",
-    "40 N"
+    "25 N"
    ],
    "answers": [
     2
@@ -339,8 +326,7 @@
     "g/4",
     "g/2",
     "g",
-    "2g",
-    "4g"
+    "2g"
    ],
    "answers": [
     1

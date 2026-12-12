@@ -78,6 +78,7 @@ h1{font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font
 .day-pill{display:flex; align-items:center; gap:10px; background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:9px 15px; font-size:12.5px; box-shadow:var(--shadow-sm)}
 .day-pill b{font-weight:800; color:var(--ink)}
 .day-pill .sep{width:4px;height:4px;border-radius:50%;background:var(--line)}
+.day-heading{grid-column:1/-1;font-family:var(--font-display);font-size:20px;font-weight:700;margin-top:8px}
 .grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:22px}
 .card{
   position:relative; overflow:hidden; display:flex; flex-direction:column; gap:12px;
@@ -201,7 +202,7 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
     <div class="brand-strip">
       <p class="eyebrow">9 класс · шесть предметов</p>
       <h1>БТС-Чалышма</h1>
-      <p class="lead">Один тренажёр на все шесть предметов: алгебра, физика, биология, химия, казахский язык и история Казахстана. Работает офлайн, прогресс хранится в браузере.</p>
+      <p class="lead">Один тренажёр на все шесть предметов: алгебра, физика, биология, химия, казахский язык и история Казахстана. Тренажёр работает офлайн, прогресс хранится в браузере; таблица лидеров — с интернетом.</p>
     </div>
     <div class="header-meta">
       <div class="level-pill"><span class="dot" aria-hidden="true"></span>Уровень <b id="headerLevel">1</b></div>
@@ -262,7 +263,7 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
 
   <footer class="foot">
     <span>БТС-Чалышма · личный тренажёр</span>
-    <span>Офлайн · без рекламы · прогресс в браузере</span>
+    <span>Тренажёр офлайн · без рекламы · таблица лидеров с интернетом</span>
   </footer>
 </div>
 
@@ -1178,12 +1179,15 @@ body.nick-locked .grid{opacity:.5;filter:saturate(.55)}
   setInterval(updateCountdown, 60000);
   function renderCards() {
     const grid = $('#grid');
-    grid.innerHTML = SUBJECTS.map(s => {
+    let lastExam = null;
+    grid.innerHTML = SUBJECTS.slice().sort((a, b) => String(a.exam).localeCompare(String(b.exam))).map(s => {
       const prog = readProgress(s);
       const pct = prog.acc == null ? 0 : prog.acc;
       const countLabel = s.count ? `${s.count} вопросов` : 'материалы не загружены';
       const progressLabel = prog.started ? `точность ${pct}%` : 'не начато';
-      return `<a class="card" href="${esc(s.file)}" data-subject-link data-scene="${s.id}"
+      const heading = s.exam !== lastExam ? `<div class="day-heading">${esc(humanDate(s.exam))}</div>` : '';
+      lastExam = s.exam;
+      return heading + `<a class="card" href="${esc(s.file)}" data-subject-link data-scene="${s.id}"
         style="--card-accent:${esc(s.accent)};--card-accent2:${esc(s.accent2)};--card-soft:${esc(s.soft)}">
         <span class="arrow" aria-hidden="true">→</span>
         <span class="card-icon">${s.icon}</span>

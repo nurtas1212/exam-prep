@@ -12,8 +12,7 @@
     "glucose",
     "water",
     "oxygen",
-    "table salt",
-    "lactic acid"
+    "table salt"
    ],
    "answers": [
     1
@@ -37,8 +36,7 @@
     "only I",
     "I and II",
     "I and III",
-    "II and III",
-    "only III"
+    "II and III"
    ],
    "answers": [
     3
@@ -62,8 +60,7 @@
     "photosynthesis",
     "alcoholic fermentation",
     "anabolism",
-    "lactic acid fermentation",
-    "glycogen synthesis"
+    "lactic acid fermentation"
    ],
    "answers": [
     3
@@ -87,8 +84,7 @@
     "muscles work so hard, that incoming oxygen is not enough for aerobic respiration",
     "aerobic respiration produces a lot of lactic acid, which is toxic for muscle cells",
     "during intense physical exercises muscles don't need energy",
-    "aerobic respiration produces a lot of methane, which is toxic for muscle cells",
-    "aerobic respiration produces a lot of ethanol, which is toxic for muscle cells"
+    "aerobic respiration produces a lot of methane, which is toxic for muscle cells"
    ],
    "answers": [
     0
@@ -110,13 +106,12 @@
    "stem": "Nephrons are microscopic structures. They filter our blood and regulate water balance. Where nephrons are located?",
    "options": [
     "in stomach",
-    "in liver",
+    "in kidneys",
     "in large intestine",
-    "in small intestine",
-    "in kidneys"
+    "in small intestine"
    ],
    "answers": [
-    4
+    1
    ],
    "explanation": "Nephrons are the microscopic filtering units of the kidneys — each kidney contains about a million of them. Answer: in kidneys.",
    "source": {
@@ -137,8 +132,7 @@
     "water",
     "proteins",
     "minerals",
-    "urea",
-    "glucose"
+    "urea"
    ],
    "answers": [
     1
@@ -162,8 +156,7 @@
     "eating watermelon",
     "using medications",
     "eating salty food",
-    "bacteria of tooth decay",
-    "color dyes in fizzy drinks"
+    "bacteria of tooth decay"
    ],
    "answers": [
     0
@@ -187,8 +180,7 @@
     "increased blood pressure.",
     "kidney infections.",
     "production of ammonia.",
-    "increase of the Na concentration in the blood.",
-    "increase in sweating."
+    "increase of the Na concentration in the blood."
    ],
    "answers": [
     0
@@ -212,8 +204,7 @@
     "pyelonephritis",
     "cystitis",
     "enuresis",
-    "kidney stones",
-    "diabetes insipidus"
+    "kidney stones"
    ],
    "answers": [
     3
@@ -235,13 +226,12 @@
    "stem": "Sometimes our kidneys get bacterial infections. How do these bacteria reach the kidneys?",
    "options": [
     "through the food",
-    "through the blood",
+    "they come from urethra and urinary bladder",
     "they come from small intestine",
-    "they come from skin",
-    "they come from urethra and urinary bladder"
+    "they come from skin"
    ],
    "answers": [
-    4
+    1
    ],
    "explanation": "Most urinary infections ascend: bacteria travel from the urethra through the urinary bladder and ureters up to the kidneys. Answer: from urethra and urinary bladder.",
    "source": {
@@ -262,8 +252,7 @@
     "ammonia, which has high toxicity and high water solubility",
     "urea, which has moderate toxicity and moderate water solubility",
     "uric acid, which has low toxicity and low water solubility",
-    "amino acids, they have different toxicity and water solubility",
-    "proteins, which have low toxicity and high water solubility"
+    "amino acids, they have different toxicity and water solubility"
    ],
    "answers": [
     2
@@ -285,13 +274,12 @@
    "stem": "Nitrogenous waste products are produced by breakdown of N-containing macromolecules. These macromolecules are …",
    "options": [
     "carbohydrates",
-    "lipids",
+    "proteins and nucleic acids",
     "proteins and lipids",
-    "nucleic acids and carbohydrates",
-    "proteins and nucleic acids"
+    "nucleic acids and carbohydrates"
    ],
    "answers": [
-    4
+    1
    ],
    "explanation": "Nitrogen is contained in proteins and nucleic acids (DNA/RNA). Carbohydrates and lipids contain no nitrogen. Answer: proteins and nucleic acids.",
    "source": {
@@ -312,8 +300,7 @@
     "plasma membrane",
     "membrane potential",
     "repolarization",
-    "action potential",
-    "lipid bilayer"
+    "action potential"
    ],
    "answers": [
     1
@@ -337,8 +324,7 @@
     "electroreceptors",
     "fins",
     "electricity",
-    "jaws",
-    "sting"
+    "jaws"
    ],
    "answers": [
     2
@@ -362,8 +348,7 @@
     "brain",
     "liver",
     "skeletal muscles",
-    "heart",
-    "eyes"
+    "heart"
    ],
    "answers": [
     3
@@ -385,13 +370,12 @@
    "stem": "Which one of these statements is FALSE about humoral regulation?",
    "options": [
     "regulation by hormones is an example",
-    "mostly, this regulation have a widespread effect on different tissues",
+    "signals travel very fast",
     "responses take long periods of time",
-    "signals are transported by blood",
-    "signals travel very fast"
+    "signals are transported by blood"
    ],
    "answers": [
-    4
+    1
    ],
    "explanation": "Humoral regulation (by hormones through blood) is widespread but SLOW — hormones travel with blood and act over minutes to hours. 'Signals travel very fast' is false (that describes nervous regulation). Answer: signals travel very fast.",
    "source": {
@@ -412,8 +396,7 @@
     "it lowers blood glucose level",
     "it lowers blood calcium level",
     "it stimulates your bones to elongate, making us taller",
-    "it speeds up the heart rate",
-    "it makes you sleepy"
+    "it speeds up the heart rate"
    ],
    "answers": [
     3
