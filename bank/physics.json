@@ -95,7 +95,8 @@
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q4",
     "key": "xlsx"
-   }
+   },
+   "image": "img/vt-interval.svg"
   },
   {
    "id": "bts2-phys-005",
@@ -119,7 +120,8 @@
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q5",
     "key": "xlsx"
-   }
+   },
+   "image": "img/forces-60.svg"
   },
   {
    "id": "bts2-phys-006",
@@ -264,7 +266,8 @@
     "type": "bts",
     "ref": "BTS-2 2021 2093 Q15",
     "key": "xlsx"
-   }
+   },
+   "image": "img/earth-moon.svg"
   },
   {
    "id": "bts2-phys-012",
@@ -361,7 +364,8 @@
     "type": "bts",
     "ref": "BTS-2 2022 2093 Q21",
     "key": "xlsx"
-   }
+   },
+   "image": "img/resultant-box.svg"
   },
   {
    "id": "bts2-phys-016",
@@ -625,8 +629,7 @@
     "type": "bts",
     "ref": "BTS-2 2024 2093kz Q24",
     "key": "derived"
-   },
-   "image": "img/friction-box.svg"
+   }
   },
   {
    "id": "bts2-phys-027",

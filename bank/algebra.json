@@ -1474,7 +1474,7 @@
    "chapter": "Geometric sequence",
    "topic": "Geometric sequence",
    "difficulty": 2,
-   "stem": "Sum of n terms of geometric sequence is given by formula S_n = 2(3n − 1), find 4th term of this sequence.",
+   "stem": "Sum of n terms of geometric sequence is given by formula S_n = 2(3^n − 1), find 4th term of this sequence.",
    "options": [
     "108",
     "36",
@@ -1498,7 +1498,7 @@
    "chapter": "Arithmetic sequence",
    "topic": "Arithmetic sequence",
    "difficulty": 2,
-   "stem": "Sum of n terms of arithmetic sequence is given by formula S_n = 2n2 + n, find common difference of this sequence.",
+   "stem": "Sum of n terms of arithmetic sequence is given by formula S_n = 2n^2 + n, find common difference of this sequence.",
    "options": [
     "3",
     "4",
@@ -1546,7 +1546,7 @@
    "chapter": "Arithmetic sequence",
    "topic": "Arithmetic sequence",
    "difficulty": 2,
-   "stem": "Given three consecutive positive elements of arithmetic sequence: x2 − 1,2x + 1,x2 + 3. Find x.",
+   "stem": "Given three consecutive positive elements of arithmetic sequence: x^2 − 1,2x + 1,x^2 + 3. Find x.",
    "options": [
     "0",
     "1",

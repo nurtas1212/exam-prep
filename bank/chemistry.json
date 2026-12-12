@@ -127,7 +127,7 @@
    "chapter": "reaction",
    "topic": "reaction",
    "difficulty": 2,
-   "stem": "6NaOH +3Cl2 = 5NaCl + NaClO2 + 3H2O In the given reaction, which element (s) is/are both oxidized and reduced at the same time?",
+   "stem": "6NaOH +3Cl2 = 5NaCl + NaClO3 + 3H2O In the given reaction, which element (s) is/are both oxidized and reduced at the same time?",
    "options": [
     "Cl",
     "O",
@@ -137,7 +137,7 @@
    "answers": [
     0
    ],
-   "explanation": "Chlorine starts at 0 in Cl2. In the products part of chlorine becomes Cl- (-1, reduction) and part becomes chlorite ClO2- (Cl +3, oxidation). The same element is both oxidized and reduced — disproportionation. Answer: Cl.",
+   "explanation": "Chlorine starts at 0 in Cl2. In the products part of chlorine becomes Cl- (-1, reduction) and part becomes chlorate ClO3- (Cl +5, oxidation). The same element is both oxidized and reduced — disproportionation. Answer: Cl.",
    "source": {
     "type": "bts",
     "ref": "BTS-2 2021 2091 Q27",
@@ -319,7 +319,7 @@
    "chapter": "electrolysis",
    "topic": "electrolysis",
    "difficulty": 2,
-   "stem": "How many grams of Sodium (Na) can be obtained from electrolysis of 62 kg of Na2O? The mass percentage of impurities in Na2O is 50%. 2Na2O(molten) → 4Na(s) + O2(g)",
+   "stem": "How many kilograms of Sodium (Na) can be obtained from electrolysis of 62 kg of Na2O? The mass percentage of impurities in Na2O is 50%. 2Na2O(molten) → 4Na(s) + O2(g)",
    "options": [
     "23 kg",
     "46 kg",
@@ -1269,30 +1269,6 @@
    "source": {
     "type": "bts",
     "ref": "BTS-2 2023 2091 Q38",
-    "key": "xlsx"
-   }
-  },
-  {
-   "id": "bts2-chem-055",
-   "book": "bts2",
-   "grade": 9,
-   "chapter": "Calculations",
-   "topic": "Purity and mass fraction",
-   "difficulty": 2,
-   "stem": "How many grams of pure iron (Fe) can be obtained from a 240 kg of sample which contains 20% impurities.",
-   "options": [
-    "220 kg",
-    "92 kg",
-    "192 kg",
-    "48 kg"
-   ],
-   "answers": [
-    2
-   ],
-   "explanation": "Pure iron = 240*(1 - 0.20) = 240*0.8 = 192 kg. Answer: 192 kg.",
-   "source": {
-    "type": "bts",
-    "ref": "BTS-2 2023 2091 Q39",
     "key": "xlsx"
    }
   },
