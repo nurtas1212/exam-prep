@@ -485,7 +485,7 @@
    "chapter": "Sequences (general term / sum)",
    "topic": "Sequences (general term / sum)",
    "difficulty": 2,
-   "stem": "Given the sequence with general term a_n = (−1)n + 3, find a1, a5, a42?",
+   "stem": "Given the sequence with general term a_n = (−1)^n + 3, find a1, a5, a42?",
    "options": [
     "a1=2; a5=8; a42=-39",
     "a1=2; a5= -2; a42=-39",
@@ -941,7 +941,7 @@
    "chapter": "Sequences (general term / sum)",
    "topic": "Sequences (general term / sum)",
    "difficulty": 2,
-   "stem": "Given the sequence with general term a_n = (−1)n + 5, find a1, a5, a42?",
+   "stem": "Given the sequence with general term a_n = (−1)^n + 5, find a1, a5, a42?",
    "options": [
     "a1 = 4; a5 = 6; a42 = 47",
     "a1 = 4; a5 = 4; a42 = 6",

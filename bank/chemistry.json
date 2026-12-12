@@ -332,7 +332,7 @@
    "chapter": "electrolysis",
    "topic": "electrolysis",
    "difficulty": 2,
-   "stem": "How many grams of Sodium (Na) can be obtained from electrolysis of 62 kg of Na2O? The mass percentage of impurities in Na2O is 50%. 2Na2O(molten)  4Na(s) + O2(g)",
+   "stem": "How many grams of Sodium (Na) can be obtained from electrolysis of 62 kg of Na2O? The mass percentage of impurities in Na2O is 50%. 2Na2O(molten) → 4Na(s) + O2(g)",
    "options": [
     "23 kg",
     "46 kg",
@@ -357,7 +357,7 @@
    "chapter": "Calculations",
    "topic": "Purity and mass fraction",
    "difficulty": 2,
-   "stem": "CaCO3(s)  CaO(s) + CO2(g) Find percentage of impurities in 125 g of CaCO3, if 22,4 L of CO2 gas at STP might be produced from the decomposition of CaCO3.",
+   "stem": "CaCO3(s) → CaO(s) + CO2(g) Find percentage of impurities in 125 g of CaCO3, if 22,4 L of CO2 gas at STP might be produced from the decomposition of CaCO3.",
    "options": [
     "30",
     "25",
@@ -601,7 +601,7 @@
    "chapter": "reaction",
    "topic": "reaction",
    "difficulty": 2,
-   "stem": "Find oxidizing agent in the following reaction Cu(NO3)2 + Zn  Zn(NO3)2 + Cu",
+   "stem": "Find oxidizing agent in the following reaction Cu(NO3)2 + Zn → Zn(NO3)2 + Cu",
    "options": [
     "Zn",
     "Cu",
@@ -651,10 +651,10 @@
    "difficulty": 2,
    "stem": "What is the change in oxidation state of nitrogen (N) in the following redox reaction? 4NH3 + 5O2 → 4NO + 6H2O",
    "options": [
-    "N0  N-3",
-    "N-3  N+2",
-    "N+3  N+2",
-    "N+4  N+2"
+    "N0 → N-3",
+    "N-3 → N+2",
+    "N+3 → N+2",
+    "N+4 → N+2"
    ],
    "answers": [
     1
@@ -865,7 +865,7 @@
    "chapter": "acid",
    "topic": "acid",
    "difficulty": 2,
-   "stem": "Calculate the volume of a gas (at STP) obtained at the end of reaction of 100 g of CaCO3 containing 20% impurities in reaction with excess hydrochloric acid HCl CaCO3 + 2HCl  CaCl2 + H2O + CO2",
+   "stem": "Calculate the volume of a gas (at STP) obtained at the end of reaction of 100 g of CaCO3 containing 20% impurities in reaction with excess hydrochloric acid HCl CaCO3 + 2HCl → CaCl2 + H2O + CO2",
    "options": [
     "22.4 L",
     "11,2 L",
@@ -889,7 +889,7 @@
    "chapter": "oxide",
    "topic": "oxide",
    "difficulty": 2,
-   "stem": "When 40 g of iron is reacted with excess oxygen. 40 g of iron (III) oxide (Fe2O3) is formed. What is percent of impurities in iron sample ? Fe = 56, O = 16. 4Fe + 3O2  2Fe2O3",
+   "stem": "When 40 g of iron is reacted with excess oxygen. 40 g of iron (III) oxide (Fe2O3) is formed. What is percent of impurities in iron sample ? Fe = 56, O = 16. 4Fe + 3O2 → 2Fe2O3",
    "options": [
     "10",
     "20",
