@@ -2098,7 +2098,7 @@
    "chapter": "Sequences / Binomial",
    "topic": "Newton's binomial",
    "difficulty": 2,
-   "stem": "Find C(8,0) + C(8,1) + C(8,2) + ... + C(8,8).",
+   "stem": "Find C(8,0) + C(8,1) + C(8,2) + ... + C(8,8), where C(n,k) is the binomial coefficient. Use the binomial theorem: (1+1)^8 = C(8,0) + C(8,1) + C(8,2) + ... + C(8,8).",
    "options": [
     "64",
     "128",
@@ -2108,7 +2108,7 @@
    "answers": [
     2
    ],
-   "explanation": "The sum of all binomial coefficients for n = 8 is (1+1)^8 = 2^8 = 256 (put a = b = 1 in Newton's binomial).",
+   "explanation": "Step 1: by the binomial theorem, (a+b)^8 expands into terms with coefficients C(8,0), C(8,1), ..., C(8,8). Step 2: put a = 1 and b = 1: (1+1)^8 = C(8,0) + C(8,1) + ... + C(8,8) — exactly our sum. Step 3: (1+1)^8 = 2^8 = 256. Answer: 256.",
    "source": {
     "type": "custom",
     "ref": "Algebra.pdf §2.3 properties"
